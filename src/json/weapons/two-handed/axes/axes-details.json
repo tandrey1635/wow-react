@@ -5929,77 +5929,274 @@
 
 	{
 		"id": "ViciousGladiatorsDecapitator",
-		"type": "two-handed-weapons",
+		"type": "epic",
 		"path": "",
 		"weaponType": "Двуручный Топор",
-		"label": "Эпический",
+		"label": "Эпическое",
 		"img": "/src/assets/img/weapons/bg/two-handed/axes/Vicious-Gladiators-Decapitator.png",
+		"model3d": "/src/assets/img/weapons/bg/two-handed/axes/model3d/Vicious-Gladiators-Decapitator.glb",
 		"objectFit": false,
 		"title": "Лабрисса Яростного Гладиатора",
-		"description": "9-й сезон Уровень предмета: 49 Становится персональным при получении Двуручное Топор Урон: 7 - 15 Скорость 3.60 (7.4 ед. урона в секунду) +10 к силе +15 к выносливости +10 к критическому удару (0.22% на 90 ур.) +10 к универсальности (0.19% на 90 ур.) Прочность: 120 / 120 Требуется 35-й ур. Цена продажи: 8 7 83",
-		"dmg": 1000,
-		"speed": 2.6,
-		"price": 300
+		"description": "Двуручный Топор, сокрушительная сила, проверенная веками. Рубит, сокрушает, уничтожает. Каждый взмах несет смерть. Никто не устоит перед его мощью.",
+		"stats": {
+			"general": [
+				{"value": "19", "name": "Уровень предмета"},
+				{"value": "7 - 15 (3.1 ед. урона в секунду)", "name": "Урон"},
+				{"value": 35, "name": "Требуется уровень"},
+				{"value": 3.6, "name": "Скорость"}
+			],
+			"main": [
+				{"value": "+5", "name": "к силе"},
+				{"value": "+8", "name": "к выносливости"}
+			],
+			"secondary": [
+				{"value": "+5", "name": "к критическому удару"},
+				{"value": "+5", "name": "к универсальности"}
+			]
+		},
+		"price": 300,
+		"settings": {
+			"cameraPosition": [0, 0, 4.4],
+			"centerPosition": [0, -0.3, 0]
+		}
+	},
+
+	{
+		"id": "ViciousGladiatorsDecapitatorRecolor",
+		"type": "epic",
+		"path": "",
+		"weaponType": "Двуручный Топор",
+		"label": "Эпическое",
+		"img": "/src/assets/img/weapons/bg/two-handed/axes/Vicious-Gladiators-Decapitator-recolor.png",
+		"model3d": "/src/assets/img/weapons/bg/two-handed/axes/model3d/Vicious-Gladiators-Decapitator-recolor.glb",
+		"objectFit": false,
+		"title": "Лабрисса Яростного Гладиатора из Другого Мира",
+		"description": "Двуручный Топор, сокрушительная сила, проверенная веками. Рубит, сокрушает, уничтожает. Каждый взмах несет смерть. Никто не устоит перед его мощью.",
+		"stats": {
+			"general": [
+				{"value": "19", "name": "Уровень предмета"},
+				{"value": "7 - 15 (3.1 ед. урона в секунду)", "name": "Урон"},
+				{"value": 35, "name": "Требуется уровень"},
+				{"value": 3.6, "name": "Скорость"}
+			],
+			"main": [
+				{"value": "+5", "name": "к силе"},
+				{"value": "+8", "name": "к выносливости"}
+			],
+			"secondary": [
+				{"value": "+5", "name": "к критическому удару"},
+				{"value": "+5", "name": "к универсальности"}
+			]
+		},
+		"price": 300,
+		"settings": {
+			"cameraPosition": [0, 0, 4.4],
+			"centerPosition": [0, -0.3, 0]
+		}
 	},
 
 	{
 		"id": "ViciousGladiatorsDecapitatorElite",
-		"type": "two-handed-weapons",
+		"type": "epic",
 		"path": "",
 		"weaponType": "Двуручный Топор",
-		"label": "Эпический",
+		"version": "Элитный",
+		"label": "Эпическое",
 		"img": "/src/assets/img/weapons/bg/two-handed/axes/Vicious-Gladiators-Decapitator-elite.png",
+		"model3d": "/src/assets/img/weapons/bg/two-handed/axes/model3d/Vicious-Gladiators-Decapitator-elite.glb",
 		"objectFit": false,
-		"title": "Лабрисса Яростного Гладиатора (Элитный)",
-		"description": "9-й сезон (элитный) Уровень предмета: 49 Становится персональным при получении Двуручное Топор Урон: 7 - 15 Скорость 3.60 (7.4 ед. урона в секунду) +10 к силе +15 к выносливости +10 к критическому удару (0.22% на 90 ур.) +10 к универсальности (0.19% на 90 ур.) Прочность: 120 / 120 Требуется 35-й ур. Цена продажи: 7 84 55",
-		"dmg": 1000,
-		"speed": 2.6,
-		"price": 300
+		"title": "Лабрисса Яростного Гладиатора",
+		"description": "Двуручный Топор, сокрушительная сила, проверенная веками. Рубит, сокрушает, уничтожает. Каждый взмах несет смерть. Никто не устоит перед его мощью.",
+		"stats": {
+			"general": [
+				{"value": "20", "name": "Уровень предмета"},
+				{"value": "8 - 16 (3.4 ед. урона в секунду)", "name": "Урон"},
+				{"value": 35, "name": "Требуется уровень"},
+				{"value": 3.6, "name": "Скорость"}
+			],
+			"main": [
+				{"value": "+8", "name": "к силе"},
+				{"value": "+8", "name": "к выносливости"}
+			],
+			"secondary": [
+				{"value": "+8", "name": "к критическому удару"},
+				{"value": "+8", "name": "к универсальности"}
+			]
+		},
+		"price": 300,
+		"settings": {
+			"cameraPosition": [0, 0, 4.4],
+			"centerPosition": [0, -0.3, 0]
+		}
+	},
+
+	{
+		"id": "ViciousGladiatorsDecapitatorEliteRecolor",
+		"type": "epic",
+		"path": "",
+		"weaponType": "Двуручный Топор",
+		"version": "Элитный",
+		"label": "Эпическое",
+		"img": "/src/assets/img/weapons/bg/two-handed/axes/Vicious-Gladiators-Decapitator-elite-recolor.png",
+		"model3d": "/src/assets/img/weapons/bg/two-handed/axes/model3d/Vicious-Gladiators-Decapitator-elite-recolor.glb",
+		"objectFit": false,
+		"title": "Лабрисса Яростного Гладиатора из Другого Мира",
+		"description": "Двуручный Топор, сокрушительная сила, проверенная веками. Рубит, сокрушает, уничтожает. Каждый взмах несет смерть. Никто не устоит перед его мощью.",
+		"stats": {
+			"general": [
+				{"value": "20", "name": "Уровень предмета"},
+				{"value": "8 - 16 (3.4 ед. урона в секунду)", "name": "Урон"},
+				{"value": 35, "name": "Требуется уровень"},
+				{"value": 3.6, "name": "Скорость"}
+			],
+			"main": [
+				{"value": "+8", "name": "к силе"},
+				{"value": "+8", "name": "к выносливости"}
+			],
+			"secondary": [
+				{"value": "+8", "name": "к критическому удару"},
+				{"value": "+8", "name": "к универсальности"}
+			]
+		},
+		"price": 300,
+		"settings": {
+			"cameraPosition": [0, 0, 4.4],
+			"centerPosition": [0, -0.3, 0]
+		}
 	},
 
 	{
 		"id": "OverseersFinalWord",
-		"type": "two-handed-weapons",
+		"type": "epic",
 		"path": "",
 		"weaponType": "Двуручный Топор",
-		"label": "Эпический",
+		"label": "Эпическое",
 		"img": "/src/assets/img/weapons/bg/two-handed/axes/Overseers-Final-Word.png",
+		"model3d": "/src/assets/img/weapons/bg/two-handed/axes/model3d/Overseers-Final-Word.glb",
 		"objectFit": false,
 		"title": "Последнее Слово Надзирателя",
-		"description": "Героический Уровень предмета: 43 Становится персональным при получении Двуручное Топор Урон: 7 - 16 Скорость 3.60 (6.7 ед. урона в секунду) +9 к силе +13 к выносливости +10 к критическому удару (0.22% на 90 ур.) +8 к скорости (0.18% на 90 ур.) Прочность: 100 / 100 Цена продажи: 3 28 41",
-		"dmg": 1000,
-		"speed": 2.6,
-		"price": 300
+		"description": "Двуручный Топор, сокрушительная сила, проверенная веками. Рубит, сокрушает, уничтожает. Каждый взмах несет смерть. Никто не устоит перед его мощью.",
+		"stats": {
+			"general": [
+				{"value": "17", "name": "Уровень предмета"},
+				{"value": "7 - 16 (3.2 ед. урона в секунду)", "name": "Урон"},
+				{"value": 3.6, "name": "Скорость"}
+			],
+			"main": [
+				{"value": "+5", "name": "к силе"},
+				{"value": "+7", "name": "к выносливости"}
+			],
+			"secondary": [
+				{"value": "+5", "name": "к критическому удару"},
+				{"value": "+4", "name": "к скорости"}
+			]
+		},
+		"price": 300,
+		"settings": {
+			"cameraPosition": [0, 0, 3.6],
+			"centerPosition": [-0.1, -0.2, 0]
+		}
 	},
 
 	{
 		"id": "OverseersFinalWordHeroic",
-		"type": "two-handed-weapons",
+		"type": "epic",
 		"path": "",
 		"weaponType": "Двуручный Топор",
-		"label": "Эпический",
+		"version": "Героический",
+		"label": "Эпическое",
 		"img": "/src/assets/img/weapons/bg/two-handed/axes/Overseers-Final-Word-heroic.png",
+		"model3d": "/src/assets/img/weapons/bg/two-handed/axes/model3d/Overseers-Final-Word-heroic.glb",
 		"objectFit": false,
-		"title": "Последнее Слово Надзирателя (Героический)",
-		"description": "Героический Уровень предмета: 43 Становится персональным при получении Двуручное Топор Урон: 7 - 16 Скорость 3.60 (6.7 ед. урона в секунду) +9 к силе +13 к выносливости +10 к критическому удару (0.22% на 90 ур.) +8 к скорости (0.18% на 90 ур.) Прочность: 100 / 100 Цена продажи: 3 28 41",
-		"dmg": 1000,
-		"speed": 2.6,
-		"price": 300
+		"title": "Последнее Слово Надзирателя",
+		"description": "Двуручный Топор, сокрушительная сила, проверенная веками. Рубит, сокрушает, уничтожает. Каждый взмах несет смерть. Никто не устоит перед его мощью.",
+		"stats": {
+			"general": [
+				{"value": "18", "name": "Уровень предмета"},
+				{"value": "8 - 18 (3.6 ед. урона в секунду)", "name": "Урон"},
+				{"value": 3.6, "name": "Скорость"}
+			],
+			"main": [
+				{"value": "+7", "name": "к силе"},
+				{"value": "+7", "name": "к выносливости"}
+			],
+			"secondary": [
+				{"value": "+7", "name": "к критическому удару"},
+				{"value": "+7", "name": "к скорости"}
+			]
+		},
+		"price": 300,
+		"settings": {
+			"cameraPosition": [0, 0, 3.6],
+			"centerPosition": [-0.1, -0.2, 0]
+		}
+	},
+
+	{
+		"id": "OverseersFinalWordHeroicRecolor",
+		"type": "epic",
+		"path": "",
+		"weaponType": "Двуручный Топор",
+		"version": "Героический",
+		"label": "Эпическое",
+		"img": "/src/assets/img/weapons/bg/two-handed/axes/Overseers-Final-Word-heroic-recolor.png",
+		"model3d": "/src/assets/img/weapons/bg/two-handed/axes/model3d/Overseers-Final-Word-heroic-recolor.glb",
+		"objectFit": false,
+		"title": "Последнее Слово Надзирателя из Другого Мира",
+		"description": "Двуручный Топор, сокрушительная сила, проверенная веками. Рубит, сокрушает, уничтожает. Каждый взмах несет смерть. Никто не устоит перед его мощью.",
+		"stats": {
+			"general": [
+				{"value": "18", "name": "Уровень предмета"},
+				{"value": "8 - 18 (3.6 ед. урона в секунду)", "name": "Урон"},
+				{"value": 3.6, "name": "Скорость"}
+			],
+			"main": [
+				{"value": "+7", "name": "к силе"},
+				{"value": "+7", "name": "к выносливости"}
+			],
+			"secondary": [
+				{"value": "+7", "name": "к критическому удару"},
+				{"value": "+7", "name": "к скорости"}
+			]
+		},
+		"price": 300,
+		"settings": {
+			"cameraPosition": [0, 0, 3.6],
+			"centerPosition": [-0.1, -0.2, 0]
+		}
 	},
 
 	{
 		"id": "GreataxeOfTrials",
-		"type": "two-handed-weapons",
+		"type": "rare",
 		"path": "",
 		"weaponType": "Двуручный Топор",
-		"label": "Эпический",
+		"label": "Редкое",
 		"img": "/src/assets/img/weapons/bg/two-handed/axes/Greataxe-of-Trials.png",
+		"model3d": "/src/assets/img/weapons/bg/two-handed/axes/model3d/Greataxe-of-Trials.glb",
 		"objectFit": false,
 		"title": "Большой Топор Испытаний",
-		"description": "Уровень предмета: 80 Становится персональным при получении Двуручное Топор Урон: 7 - 16 Скорость 3.60 (13.3 ед. урона в секунду) +18 к силе +28 к выносливости +18 к критическому удару (0.39% на 90 ур.) +17 к искусности (0.37% на 90 ур.) Прочность: 100 / 100 Цена продажи: 62 83 79",
-		"dmg": 1000,
-		"speed": 2.6,
-		"price": 300
+		"description": "Двуручный Топор, сокрушительная сила, проверенная веками. Рубит, сокрушает, уничтожает. Каждый взмах несет смерть. Никто не устоит перед его мощью.",
+		"stats": {
+			"general": [
+				{"value": "18", "name": "Уровень предмета"},
+				{"value": "7 - 16 (3.2 ед. урона в секунду)", "name": "Урон"},
+				{"value": 3.6, "name": "Скорость"}
+			],
+			"main": [
+				{"value": "+9", "name": "к силе"},
+				{"value": "+12", "name": "к выносливости"}
+			],
+			"secondary": [
+				{"value": "+9", "name": "к критическому удару"},
+				{"value": "+8", "name": "к скорости"}
+			]
+		},
+		"price": 300,
+		"settings": {
+			"cameraPosition": [0, 0, 3.6],
+			"centerPosition": [-0.1, -0.2, 0]
+		}
 	},
 
 	{
@@ -6084,6 +6281,7 @@
 		"weaponType": "Двуручный Топор",
 		"label": "Эпический",
 		"img": "/src/assets/img/weapons/bg/two-handed/axes/Iron-Horde-Waraxe.png",
+		"model3d": "/src/assets/img/weapons/bg/two-handed/axes/model3d/nosite/Iron-Horde-Waraxe.glb",
 		"objectFit": false,
 		"title": "Боевая Секира Железной Орды",
 		"description": "Уровень предмета: 80 Становится персональным при получении Двуручное Топор Урон: 7 - 15 Скорость 3.60 (13.3 ед. урона в секунду) +18 к силе +28 к выносливости +18 к критическому удару (0.39% на 90 ур.) +17 к искусности (0.37% на 90 ур.) Прочность: 100 / 100 Цена продажи: 64 40 75",

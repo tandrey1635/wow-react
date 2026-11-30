@@ -2013,12 +2013,34 @@
 	},
 
 	{
+		"id": "ViciousGladiatorsDecapitatorRecolor",
+		"type": "weapons",
+		"path": "ViciousGladiatorsDecapitatorRecolor",
+		"img": "/src/assets/img/weapons/bg/two-handed/axes/Vicious-Gladiators-Decapitator-recolor.png",
+		"objectFit": false,
+		"title": "Лабрисса Яростного Гладиатора из Другого Мира",
+		"description": "Двуручный Топор, сокрушительная сила, проверенная веками. Рубит, сокрушает, уничтожает. Каждый взмах несет смерть. Никто не устоит перед его мощью.",
+		"price": 300
+	},
+
+	{
 		"id": "ViciousGladiatorsDecapitatorElite",
 		"type": "weapons",
 		"path": "ViciousGladiatorsDecapitatorElite",
 		"img": "/src/assets/img/weapons/bg/two-handed/axes/Vicious-Gladiators-Decapitator-elite.png",
 		"objectFit": false,
 		"title": "Лабрисса Яростного Гладиатора (Элитный)",
+		"description": "Двуручный Топор, сокрушительная сила, проверенная веками. Рубит, сокрушает, уничтожает. Каждый взмах несет смерть. Никто не устоит перед его мощью.",
+		"price": 300
+	},
+
+	{
+		"id": "ViciousGladiatorsDecapitatorEliteRecolor",
+		"type": "weapons",
+		"path": "ViciousGladiatorsDecapitatorEliteRecolor",
+		"img": "/src/assets/img/weapons/bg/two-handed/axes/Vicious-Gladiators-Decapitator-elite-recolor.png",
+		"objectFit": false,
+		"title": "Лабрисса Яростного Гладиатора из Другого Мира (Элитный)",
 		"description": "Двуручный Топор, сокрушительная сила, проверенная веками. Рубит, сокрушает, уничтожает. Каждый взмах несет смерть. Никто не устоит перед его мощью.",
 		"price": 300
 	},
@@ -2041,6 +2063,17 @@
 		"img": "/src/assets/img/weapons/bg/two-handed/axes/Overseers-Final-Word-heroic.png",
 		"objectFit": false,
 		"title": "Последнее Слово Надзирателя (Героический)",
+		"description": "Двуручный Топор, сокрушительная сила, проверенная веками. Рубит, сокрушает, уничтожает. Каждый взмах несет смерть. Никто не устоит перед его мощью.",
+		"price": 300
+	},
+
+	{
+		"id": "OverseersFinalWordHeroicRecolor",
+		"type": "weapons",
+		"path": "OverseersFinalWordHeroicRecolor",
+		"img": "/src/assets/img/weapons/bg/two-handed/axes/Overseers-Final-Word-heroic-recolor.png",
+		"objectFit": false,
+		"title": "Последнее Слово Надзирателя из Другого Мира (Героический)",
 		"description": "Двуручный Топор, сокрушительная сила, проверенная веками. Рубит, сокрушает, уничтожает. Каждый взмах несет смерть. Никто не устоит перед его мощью.",
 		"price": 300
 	},
