@@ -6276,62 +6276,111 @@
 
 	{
 		"id": "IronHordeWaraxe",
-		"type": "two-handed-weapons",
+		"type": "rare",
 		"path": "",
 		"weaponType": "Двуручный Топор",
-		"label": "Эпический",
+		"label": "Редкое",
 		"img": "/src/assets/img/weapons/bg/two-handed/axes/Iron-Horde-Waraxe.png",
-		"model3d": "/src/assets/img/weapons/bg/two-handed/axes/model3d/nosite/Iron-Horde-Waraxe.glb",
+		"model3d": "/src/assets/img/weapons/bg/two-handed/axes/model3d/Iron-Horde-Waraxe.glb",
 		"objectFit": false,
 		"title": "Боевая Секира Железной Орды",
-		"description": "Уровень предмета: 80 Становится персональным при получении Двуручное Топор Урон: 7 - 15 Скорость 3.60 (13.3 ед. урона в секунду) +18 к силе +28 к выносливости +18 к критическому удару (0.39% на 90 ур.) +17 к искусности (0.37% на 90 ур.) Прочность: 100 / 100 Цена продажи: 64 40 75",
-		"dmg": 1000,
-		"speed": 2.6,
+		"description": "Двуручный Топор, сокрушительная сила, проверенная веками. Рубит, сокрушает, уничтожает. Каждый взмах несет смерть. Никто не устоит перед его мощью.",
+		"stats": {
+			"general": [
+				{"value": "18", "name": "Уровень предмета"},
+				{"value": "7 - 15 (3.1 ед. урона в секунду)", "name": "Урон"},
+				{"value": 3.6, "name": "Скорость"}
+			],
+			"main": [
+				{"value": "+9", "name": "к силе"},
+				{"value": "+12", "name": "к выносливости"}
+			],
+			"secondary": [
+				{"value": "+9", "name": "к критическому удару"},
+				{"value": "+8", "name": "к искусности"}
+			]
+		},
 		"price": 300
 	},
 
 	{
 		"id": "VinewrappedBroadaxe",
-		"type": "two-handed-weapons",
+		"type": "common",
 		"path": "",
 		"weaponType": "Двуручный Топор",
-		"label": "Эпический",
+		"label": "Необычное",
 		"img": "/src/assets/img/weapons/bg/two-handed/axes/Vinewrapped-Broadaxe.png",
+		"model3d": "/src/assets/img/weapons/bg/two-handed/axes/model3d/Vinewrapped-Broadaxe.glb",
 		"objectFit": false,
 		"title": "Опутанный Лозами Широкий Топор",
-		"description": "Уровень предмета: 15 Становится персональным при надевании Двуручное Топор Урон: 7 - 15 Скорость 3.60 (3.1 ед. урона в секунду) +4 к силе +6 к выносливости Прочность: 85 / 85 Требуется 36-й ур. Цена продажи: 1 85",
-		"dmg": 1000,
-		"speed": 2.6,
+		"description": "Двуручный Топор, сокрушительная сила, проверенная веками. Рубит, сокрушает, уничтожает. Каждый взмах несет смерть. Никто не устоит перед его мощью.",
+		"stats": {
+			"general": [
+				{"value": "15", "name": "Уровень предмета"},
+				{"value": "7 - 15 (3.1 ед. урона в секунду)", "name": "Урон"},
+				{"value": 36, "name": "Требуется уровень"},
+				{"value": 3.6, "name": "Скорость"}
+			],
+			"main": [
+				{"value": "+4", "name": "к силе"},
+				{"value": "+6", "name": "к выносливости"}
+			]
+		},
 		"price": 300
 	},
 
 	{
 		"id": "LunarglowBroadaxe",
-		"type": "two-handed-weapons",
+		"type": "common",
 		"path": "",
 		"weaponType": "Двуручный Топор",
-		"label": "Эпический",
+		"label": "Необычное",
 		"img": "/src/assets/img/weapons/bg/two-handed/axes/Lunarglow-Broadaxe.png",
+		"model3d": "/src/assets/img/weapons/bg/two-handed/axes/model3d/Lunarglow-Broadaxe.glb",
 		"objectFit": false,
 		"title": "Широкий Топор Лунного Света",
-		"description": "Уровень предмета: 15 Становится персональным при надевании Двуручное Топор Урон: 7 - 15 Скорость 3.60 (3.1 ед. урона в секунду) +4 к силе +6 к выносливости Прочность: 85 / 85 Требуется 35-й ур. Цена продажи: 1 87",
-		"dmg": 1000,
-		"speed": 2.6,
+		"description": "Двуручный Топор, сокрушительная сила, проверенная веками. Рубит, сокрушает, уничтожает. Каждый взмах несет смерть. Никто не устоит перед его мощью.",
+		"stats": {
+			"general": [
+				{"value": "15", "name": "Уровень предмета"},
+				{"value": "7 - 15 (3.1 ед. урона в секунду)", "name": "Урон"},
+				{"value": 35, "name": "Требуется уровень"},
+				{"value": 3.6, "name": "Скорость"}
+			],
+			"main": [
+				{"value": "+4", "name": "к силе"},
+				{"value": "+6", "name": "к выносливости"}
+			]
+		},
 		"price": 300
 	},
 
 	{
 		"id": "AbandonedDarkIronGreataxe",
-		"type": "two-handed-weapons",
+		"type": "common",
 		"path": "",
 		"weaponType": "Двуручный Топор",
-		"label": "Эпический",
+		"label": "Необычное",
 		"img": "/src/assets/img/weapons/bg/two-handed/axes/Abandoned-Dark-Iron-Greataxe.png",
+		"model3d": "/src/assets/img/weapons/bg/two-handed/axes/model3d/Abandoned-Dark-Iron-Greataxe.glb",
 		"objectFit": false,
 		"title": "Брошенный Большой Топор из Черного Железа",
-		"description": "Уровень предмета: 80 Становится персональным при получении Двуручное Топор Урон: 7 - 16 Скорость 3.60 (13.3 ед. урона в секунду) +18 к силе +28 к выносливости +18 к критическому удару (0.39% на 90 ур.) +17 к искусности (0.37% на 90 ур.) Прочность: 85 / 85 Цена продажи: 50 35 25",
-		"dmg": 1000,
-		"speed": 2.6,
+		"description": "Двуручный Топор, сокрушительная сила, проверенная веками. Рубит, сокрушает, уничтожает. Каждый взмах несет смерть. Никто не устоит перед его мощью.",
+		"stats": {
+			"general": [
+				{"value": "18", "name": "Уровень предмета"},
+				{"value": "7 - 15 (3.1 ед. урона в секунду)", "name": "Урон"},
+				{"value": 3.6, "name": "Скорость"}
+			],
+			"main": [
+				{"value": "+9", "name": "к силе"},
+				{"value": "+12", "name": "к выносливости"}
+			],
+			"secondary": [
+				{"value": "+9", "name": "к критическому удару"},
+				{"value": "+8", "name": "к искусности"}
+			]
+		},
 		"price": 300
 	},
 
@@ -6352,11 +6401,12 @@
 
 	{
 		"id": "HonorboundDecapitator",
-		"type": "two-handed-weapons",
+		"type": "epic",
 		"path": "",
 		"weaponType": "Двуручный Топор",
 		"label": "Эпический",
 		"img": "/src/assets/img/weapons/bg/two-handed/axes/Honorbound-Decapitator.png",
+		"model3d": "/src/assets/img/weapons/bg/two-handed/axes/model3d/nosite/Honorbound-Decapitator.glb",
 		"objectFit": false,
 		"title": "Обезглавливатель Армии Чести",
 		"description": "Фракция: Орда Уровень предмета: 22 Становится персональным при получении Двуручное Топор Урон: 9 - 20 Скорость 3.60 (4.6 ед. урона в секунду) +7 к силе +10 к выносливости +4 к критическому удару (0.46% на 60 ур.) +9 к скорости (1.09% на 60 ур.) Расы: Орк, Нежить, Таурен, Тролль, Гоблин, Эльф крови, Пандарен, Ночнорожденный, Таурен Крутогорья, Зандалар, Вульпера, Маг'хар, Драктир,Земельник, Харанир Цена продажи: 20",
@@ -6375,6 +6425,21 @@
 		"objectFit": false,
 		"title": "Лабрисса Ужасающего Претендента",
 		"description": "Фракция: Орда Уровень предмета: 19 Становится персональным при получении Двуручное Топор  Урон: 9 - 20 Скорость 3.60 (4.0 ед. урона в секунду) +6 к силе +9 к выносливости +5 к критическому удару (0.11% на 90 ур.) +6 к искусности (0.13% на 90 ур.) Прочность: 100 / 100 Требуется 45-й ур. Цена продажи: 20 83 44",
+		"dmg": 1000,
+		"speed": 2.6,
+		"price": 300
+	},
+
+	{
+		"id": "DreadGladiatorsDecapitator",
+		"type": "two-handed-weapons",
+		"path": "",
+		"weaponType": "Двуручный Топор",
+		"label": "Эпический",
+		"img": "/src/assets/img/weapons/bg/two-handed/axes/Dread-Gladiators-Decapitator.png",
+		"objectFit": false,
+		"title": "Лабрисса Ужасающего Гладиатора",
+		"description": "Фракция: Орда Урон: 9 - 20 Скорость 3.60 (4.0 ед. урона в секунду) +6 к силе +9 к выносливости +7 к скорости (0.16% на 90 ур.) +5 к универсальности (0.09% на 90 ур.)  рочность: 120 / 120 Требуется 50-й ур.",
 		"dmg": 1000,
 		"speed": 2.6,
 		"price": 300
@@ -6427,11 +6492,12 @@
 
 	{
 		"id": "PrimalGladiatorsDecapitatorHorde",
-		"type": "two-handed-weapons",
+		"type": "epic",
 		"path": "",
 		"weaponType": "Двуручный Топор",
 		"label": "Эпический",
 		"img": "/src/assets/img/weapons/bg/two-handed/axes/Primal-Gladiators-Decapitator-horde.png",
+		"model3d": "/src/assets/img/weapons/bg/two-handed/axes/model3d/nosite/Primal-Gladiators-Decapitator-horde.glb",
 		"objectFit": false,
 		"title": "Лабрисса Необузданного Гладиатора (Орда)",
 		"description": "Фракция: Орда Warlords of Draenor: 1-й сезон Уровень предмета: 53 Становится персональным при получении Двуручное Топор Урон: 7 - 16 Скорость 3.60 (7.9 ед. урона в секунду) +11 к силе +16 к выносливости +11 к критическому удару (0.24% на 90 ур.) +11 к искусности (0.24% на 90 ур.) Прочность: 120 / 120 Расы: Орк, Нежить, Таурен, Тролль, Гоблин, Эльф крови, Пандарен, Ночнорожденный, Таурен Крутогорья, Зандалар, Вульпера, Маг'хар, Драктир, Земельник, Харанир Требуется 40-й ур. Цена продажи: 15 2 92",
@@ -6517,11 +6583,12 @@
 
 	{
 		"id": "CrescentOfLivingMagma",
-		"type": "two-handed-weapons",
+		"type": "epic",
 		"path": "",
 		"weaponType": "Двуручный Топор",
 		"label": "Эпический",
 		"img": "/src/assets/img/weapons/bg/two-handed/axes/Crescent-of-Living-Magma.png",
+		"model3d": "/src/assets/img/weapons/bg/two-handed/axes/model3d/nosite/Crescent-of-Living-Magma.glb",
 		"objectFit": false,
 		"title": "Секира Живой Магмы",
 		"description": "Уровень предмета: 49 Становится персональным при получении Двуручное Топор Урон: 7 - 16 Скорость 3.60 (7.4 ед. урона в секунду) +10 к силе +15 к выносливости +11 к критическому удару (0.24% на 90 ур.) +9 к скорости (0.20% на 90 ур.) Прочность: 120 / 120 Требуется 40-й ур. Цена продажи: 7 68 84",
@@ -6607,11 +6674,12 @@
 
 	{
 		"id": "HellrenderNormal",
-		"type": "two-handed-weapons",
+		"type": "epic",
 		"path": "",
 		"weaponType": "Двуручный Топор",
 		"label": "Эпический",
 		"img": "/src/assets/img/weapons/bg/two-handed/axes/Hellrender-normal.png",
+		"model3d": "/src/assets/img/weapons/bg/two-handed/axes/model3d/nosite/Iron-Horde-Waraxe.glb",
 		"objectFit": false,
 		"title": "Рассекатель Преисподней",
 		"description": "Уровень предмета: 50 Становится персональным при получении Двуручное Топор Урон: 7 - 16 Скорость 3.60 (7.5 ед. урона в секунду) +10 к силе +15 к выносливости +13 к критическому удару (0.28% на 90 ур.) +8 к искусности (0.17% на 90 ур.) Прочность: 120 / 120 Требуется 40-й ур. Цена продажи: 8 47 9",
@@ -6652,11 +6720,12 @@
 
 	{
 		"id": "DrakkariHeadSplitter",
-		"type": "two-handed-weapons",
+		"type": "epic",
 		"path": "",
 		"weaponType": "Двуручный Топор",
 		"label": "Эпический",
 		"img": "/src/assets/img/weapons/bg/two-handed/axes/Drakkari-Head-Splitter.png",
+		"model3d": "/src/assets/img/weapons/bg/two-handed/axes/model3d/nosite/Drakkari-Head-Splitter.glb",
 		"objectFit": false,
 		"title": "Раскалыватель Черепов Драккари",
 		"description": "Декоративный эффект Уровень предмета: 1 Привязывается к отряду Двуручное Топор Урон: 1 - 3 Скорость 3.60 (0.6 ед. урона в секунду) Использование: добавляет эту иллюзию для трансмогрификации в коллекцию вашего отряда. Цена продажи: 37",
