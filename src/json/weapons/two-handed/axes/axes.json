@@ -1917,7 +1917,7 @@
 		"id": "XalatohDesecratedImageOfGorehowlRaidFinder",
 		"type": "weapons",
 		"path": "XalatohDesecratedImageOfGorehowlRaidFinder",
-		"img": "/src/assets/img/weapons/bg/two-handed/axes/Xalatoh-Desecrated-Image-of-Gorehowl.png",
+		"img": "/src/assets/img/weapons/bg/two-handed/axes/Xalatoh-Desecrated-Image-of-Gorehowl-raid-finder.png",
 		"objectFit": false,
 		"title": "Ксал'ато, Оскверненный Образ Кровавого Воя\n (Поиск Рейда)",
 		"description": "Двуручный Топор, сокрушительная сила, проверенная веками. Рубит, сокрушает, уничтожает. Каждый взмах несет смерть. Никто не устоит перед его мощью.",
@@ -1936,23 +1936,23 @@
 	},
 
 	{
-		"id": "XalatohMalformedImageOfGorehowlHeroic",
+		"id": "XalatohDesecratedImageOfGorehowlHeroic",
 		"type": "weapons",
-		"path": "XalatohMalformedImageOfGorehowlHeroic",
-		"img": "/src/assets/img/weapons/bg/two-handed/axes/Xalatoh-Malformed-Image-of-Gorehowl-heroic.png",
+		"path": "XalatohDesecratedImageOfGorehowlHeroic",
+		"img": "/src/assets/img/weapons/bg/two-handed/axes/Xalatoh-Desecrated-Image-of-Gorehowl-heroic.png",
 		"objectFit": false,
-		"title": "Ксал'ато, Искаженный Образ Кровавого Воя (Героический)",
+		"title": "Ксал'ато, Оскверненный Образ Кровавого Воя (Героический)",
 		"description": "Двуручный Топор, сокрушительная сила, проверенная веками. Рубит, сокрушает, уничтожает. Каждый взмах несет смерть. Никто не устоит перед его мощью.",
 		"price": 300
 	},
 
 	{
-		"id": "XalatohMalformedImageOfGorehowlMythic",
+		"id": "XalatohDesecratedImageOfGorehowlMythic",
 		"type": "weapons",
-		"path": "XalatohMalformedImageOfGorehowlMythic",
-		"img": "/src/assets/img/weapons/bg/two-handed/axes/Xalatoh-Malformed-Image-of-Gorehowl-mythic.png",
+		"path": "XalatohDesecratedImageOfGorehowlMythic",
+		"img": "/src/assets/img/weapons/bg/two-handed/axes/Xalatoh-Desecrated-Image-of-Gorehowl-mythic.png",
 		"objectFit": false,
-		"title": "Ксал'ато, Искаженный Образ Кровавого Воя (Эпохальный)",
+		"title": "Ксал'ато, Оскверненный Образ Кровавого Воя (Эпохальный)",
 		"description": "Двуручный Топор, сокрушительная сила, проверенная веками. Рубит, сокрушает, уничтожает. Каждый взмах несет смерть. Никто не устоит перед его мощью.",
 		"price": 300
 	},

@@ -5737,60 +5737,148 @@
 		"type": "epic",
 		"path": "",
 		"weaponType": "Двуручный Топор",
-		"label": "Эпический",
-		"img": "/src/assets/img/weapons/bg/two-handed/axes/Xalatoh-Desecrated-Image-of-Gorehowl.png",
-		"model3d": "/src/assets/img/weapons/bg/two-handed/axes/model3d/nosite/Xalatoh-Desecrated-Image-of-Gorehowl.glb",
+		"version":"Поиск Рейда",
+		"label": "Эпическое",
+		"img": "/src/assets/img/weapons/bg/two-handed/axes/Xalatoh-Desecrated-Image-of-Gorehowl-raid-finder.png",
+		"model3d": "/src/assets/img/weapons/bg/two-handed/axes/model3d/Xalatoh-Desecrated-Image-of-Gorehowl-raid-finder.glb",
 		"objectFit": false,
-		"title": "Ксал'ато, Оскверненный Образ Кровавого Воя (Поиск Рейда)",
-		"description": "Уровень предмета: 50 Становится персональным при получении Двуручное Топор Урон: 7 - 15 Скорость 3.60 (7.5 ед. урона в секунду) +8 к силе +15 к выносливости +9 к критическому удару (0.20% на 90 ур.) +9 к искусности (0.20% на 90 ур.) бесцветное гнездо При соответствии цвета: +1 к силе Прочность: 120 / 120 Требуется 35-й ур. Цена продажи: 9 10 24",
-		"dmg": 1000,
-		"speed": 2.6,
-		"price": 300
+		"title": "Ксал'ато, Оскверненный Образ Кровавого Воя",
+		"description": "Двуручный Топор, сокрушительная сила, проверенная веками. Рубит, сокрушает, уничтожает. Каждый взмах несет смерть. Никто не устоит перед его мощью.",
+		"stats": {
+			"general": [
+				{"value": "18", "name": "Уровень предмета"},
+				{"value": "7 - 16 (3.2 ед. урона в секунду)", "name": "Урон"},
+				{"value": 35, "name": "Требуется уровень"},
+				{"value": 3.6, "name": "Скорость"}
+			],
+			"main": [
+				{"value": "+8", "name": "к силе"},
+				{"value": "+8", "name": "к выносливости"}
+			],
+			"secondary": [
+				{"value": "+9", "name": "к критическому удару"},
+				{"value": "+9", "name": "к искусности"}
+			],
+			"third": [
+				{"value": "", "name": "бесцветное гнездо"},
+				{"value": "", "name": "При соответствии цвета: +1 к силе"}
+			]
+		},
+		"price": 300,
+		"settings": {
+			"cameraPosition": [0, 0, 5.2],
+			"centerPosition": [0, -0.25, 0]
+		}
 	},
 
 	{
 		"id": "XalatohMalformedImageOfGorehowl",
-		"type": "two-handed-weapons",
+		"type": "epic",
 		"path": "",
 		"weaponType": "Двуручный Топор",
-		"label": "Эпический",
+		"label": "Эпическое",
 		"img": "/src/assets/img/weapons/bg/two-handed/axes/Xalatoh-Malformed-Image-of-Gorehowl.png",
+		"model3d": "/src/assets/img/weapons/bg/two-handed/axes/model3d/Xalatoh-Malformed-Image-of-Gorehowl.glb",
 		"objectFit": false,
 		"title": "Ксал'ато, Искаженный Образ Кровавого Воя",
-		"description": "Уровень предмета: 11 Становится персональным при получении Двуручное Топор Урон: 4 - 10 Скорость 3.60 (1.9 ед. урона в секунду) +28 к силе +28 к ловкости +38 к интеллекту Требуемый уровень: 10 - 70 [(70)]",
-		"dmg": 1000,
-		"speed": 2.6,
-		"price": 300
+		"description": "Двуручный Топор, сокрушительная сила, проверенная веками. Рубит, сокрушает, уничтожает. Каждый взмах несет смерть. Никто не устоит перед его мощью.",
+		"stats": {
+			"general": [
+				{"value": "11", "name": "Уровень предмета"},
+				{"value": "4 - 10 (1.9 ед. урона в секунду)", "name": "Урон"},
+				{"value": 10, "name": "Требуется уровень"},
+				{"value": 3.6, "name": "Скорость"}
+			],
+			"main": [
+				{"value": "+8", "name": "к силе"},
+				{"value": "+8", "name": "к ловкости"},
+				{"value": "+8", "name": "к интеллекту"},
+				{"value": "+8", "name": "к выносливости"}
+			]
+		},
+		"price": 300,
+		"settings": {
+			"cameraPosition": [0, 0, 5.2],
+			"centerPosition": [0, -0.25, 0]
+		}
 	},
 
 	{
-		"id": "XalatohMalformedImageOfGorehowlHeroic",
-		"type": "two-handed-weapons",
+		"id": "XalatohDesecratedImageOfGorehowlHeroic",
+		"type": "epic",
 		"path": "",
 		"weaponType": "Двуручный Топор",
-		"label": "Эпический",
-		"img": "/src/assets/img/weapons/bg/two-handed/axes/Xalatoh-Malformed-Image-of-Gorehowl-heroic.png",
+		"version":"Героический",
+		"label": "Эпическое",
+		"img": "/src/assets/img/weapons/bg/two-handed/axes/Xalatoh-Desecrated-Image-of-Gorehowl-heroic.png",
+		"model3d": "/src/assets/img/weapons/bg/two-handed/axes/model3d/Xalatoh-Desecrated-Image-of-Gorehowl-heroic.glb",
 		"objectFit": false,
-		"title": "Ксал'ато, Искаженный Образ Кровавого Воя (Героический)",
-		"description": "Уровень предмета: 11 Становится персональным при получении Двуручное Топор Урон: 4 - 10 Скорость 3.60 (1.9 ед. урона в секунду) +28 к силе +28 к ловкости +38 к интеллекту Требуемый уровень: 10 - 70 [(70)]",
-		"dmg": 1000,
-		"speed": 2.6,
-		"price": 300
+		"title": "Ксал'ато, Оскверненный Образ Кровавого Воя",
+		"description": "Двуручный Топор, сокрушительная сила, проверенная веками. Рубит, сокрушает, уничтожает. Каждый взмах несет смерть. Никто не устоит перед его мощью.",
+		"stats": {
+			"general": [
+				{"value": "19", "name": "Уровень предмета"},
+				{"value": "8 - 17 (3.5 ед. урона в секунду)", "name": "Урон"},
+				{"value": 35, "name": "Требуется уровень"},
+				{"value": 3.6, "name": "Скорость"}
+			],
+			"main": [
+				{"value": "+9", "name": "к силе"},
+				{"value": "+9", "name": "к выносливости"}
+			],
+			"secondary": [
+				{"value": "+10", "name": "к критическому удару"},
+				{"value": "+10", "name": "к искусности"}
+			],
+			"third": [
+				{"value": "", "name": "бесцветное гнездо"},
+				{"value": "", "name": "При соответствии цвета: +1 к силе"}
+			]
+		},
+		"price": 300,
+		"settings": {
+			"cameraPosition": [0, 0, 5.2],
+			"centerPosition": [0, -0.25, 0]
+		}
 	},
 
 	{
-		"id": "XalatohMalformedImageOfGorehowlMythic",
-		"type": "two-handed-weapons",
+		"id": "XalatohDesecratedImageOfGorehowlMythic",
+		"type": "epic",
 		"path": "",
 		"weaponType": "Двуручный Топор",
-		"label": "Эпический",
-		"img": "/src/assets/img/weapons/bg/two-handed/axes/Xalatoh-Malformed-Image-of-Gorehowl-mythic.png",
+		"version": "Эпохальный",
+		"label": "Эпическое",
+		"img": "/src/assets/img/weapons/bg/two-handed/axes/Xalatoh-Desecrated-Image-of-Gorehowl-mythic.png",
+		"model3d": "/src/assets/img/weapons/bg/two-handed/axes/model3d/Xalatoh-Desecrated-Image-of-Gorehowl-mythic.glb",
 		"objectFit": false,
-		"title": "Ксал'ато, Искаженный Образ Кровавого Воя (Эпохальный)",
-		"description": "Уровень предмета: 11 Становится персональным при получении Двуручное Топор Урон: 4 - 10 Скорость 3.60 (1.9 ед. урона в секунду) +28 к силе +28 к ловкости +38 к интеллекту Требуемый уровень: 10 - 70 [(70)]",
-		"dmg": 1000,
-		"speed": 2.6,
-		"price": 300
+		"title": "Ксал'ато, Оскверненный Образ Кровавого Воя",
+		"description": "Двуручный Топор, сокрушительная сила, проверенная веками. Рубит, сокрушает, уничтожает. Каждый взмах несет смерть. Никто не устоит перед его мощью.",
+		"stats": {
+			"general": [
+				{"value": "20", "name": "Уровень предмета"},
+				{"value": "9 - 20 (4 ед. урона в секунду)", "name": "Урон"},
+				{"value": 35, "name": "Требуется уровень"},
+				{"value": 3.6, "name": "Скорость"}
+			],
+			"main": [
+				{"value": "+10", "name": "к силе"},
+				{"value": "+10", "name": "к выносливости"}
+			],
+			"secondary": [
+				{"value": "+15", "name": "к критическому удару"},
+				{"value": "+15", "name": "к искусности"}
+			],
+			"third": [
+				{"value": "", "name": "бесцветное гнездо"},
+				{"value": "", "name": "При соответствии цвета: +1 к силе"}
+			]
+		},
+		"price": 300,
+		"settings": {
+			"cameraPosition": [0, 0, 5.2],
+			"centerPosition": [0, -0.25, 0]
+		}
 	},
 
 	{
