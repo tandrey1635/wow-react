@@ -6854,11 +6854,12 @@
 
 	{
 		"id": "CrashOfTidesRaidFinder",
-		"type": "two-handed-weapons",
+		"type": "epic",
 		"path": "",
 		"weaponType": "Двуручный Топор",
 		"label": "Эпический",
 		"img": "/src/assets/img/weapons/bg/two-handed/axes/Crash-of-Tides-raid-finder.png",
+		"model3d": "/src/assets/img/weapons/bg/two-handed/axes/model3d/nosite/Crash-of-Tides-raid-finder.glb",
 		"objectFit": false,
 		"title": "Крушащая Волна (Поиск Рейда)",
 		"description": "Поиск рейда Уровень предмета: 60 Становится персональным при получении Двуручное Топор Урон: 9 - 20 Скорость 3.60 (9.4 ед. урона в секунду) +13 к силе +19 к выносливости +14 к критическому удару (0.30% на 90 ур.) +11 к универсальности (0.20% на 90 ур.) Прочность: 120 / 120 Требуется 50-й ур. Цена продажи: 30 34 45 Добывается с: Ламинария",
@@ -6914,11 +6915,12 @@
 
 	{
 		"id": "CorruptedGladiatorsDecapitatorHorde",
-		"type": "two-handed-weapons",
+		"type": "epic",
 		"path": "",
 		"weaponType": "Двуручный Топор",
 		"label": "Эпический",
 		"img": "/src/assets/img/weapons/bg/two-handed/axes/Corrupted-Gladiators-Decapitator-horde.png",
+		"model3d": "/src/assets/img/weapons/bg/two-handed/axes/model3d/nosite/Corrupted-Gladiators-Decapitator-horde.glb",
 		"objectFit": false,
 		"title": "Лабрисса Падшего Гладиатора (Орда)",
 		"description": "Уровень предмета: 19 Становится персональным при получении Двуручное Топор Урон: 9 - 20 Скорость 3.60 (4 ед. урона в секунду) +6 к силе +9 к выносливости +3 к критическому удару (0.07% на 90 ур.) +9 к универсальности (0.17% на 90 ур.) Прочность: 120 / 120 Расы: Орк, Нежить, Таурен, Тролль, Гоблин, Эльф крови, Пандарен, Ночнорожденный, Таурен Крутогорья, Зандалар, Вульпера, Маг'хар, Драктир, Земельник, Харанир Требуется 50-й ур. Цена продажи: 14 39",
