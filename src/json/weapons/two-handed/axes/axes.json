@@ -2266,6 +2266,17 @@
 	},
 
 	{
+		"id": "TyrannicalGladiatorsDecapitatorEliteRecolor",
+		"type": "weapons",
+		"path": "TyrannicalGladiatorsDecapitatorEliteRecolor",
+		"img": "/src/assets/img/weapons/bg/two-handed/axes/Tyrannical-Gladiators-Decapitator-elite-recolor.png",
+		"objectFit": false,
+		"title": "Лабрисса Деспотичного Гладиатора из Другого Мира (Элитный)",
+		"description": "Двуручный Топор, сокрушительная сила, проверенная веками. Рубит, сокрушает, уничтожает. Каждый взмах несет смерть. Никто не устоит перед его мощью.",
+		"price": 300
+	},
+
+	{
 		"id": "PrimalGladiatorsDecapitatorHorde",
 		"type": "weapons",
 		"path": "PrimalGladiatorsDecapitatorHorde",
@@ -2294,6 +2305,17 @@
 		"img": "/src/assets/img/weapons/bg/two-handed/axes/Primal-Gladiators-Decapitator-elite.png",
 		"objectFit": false,
 		"title": "Лабрисса Необузданного Гладиатора (Элитный)",
+		"description": "Двуручный Топор, сокрушительная сила, проверенная веками. Рубит, сокрушает, уничтожает. Каждый взмах несет смерть. Никто не устоит перед его мощью.",
+		"price": 300
+	},
+
+	{
+		"id": "PrimalGladiatorsDecapitatorEliteRecolor",
+		"type": "weapons",
+		"path": "PrimalGladiatorsDecapitatorEliteRecolor",
+		"img": "/src/assets/img/weapons/bg/two-handed/axes/Primal-Gladiators-Decapitator-elite-recolor.png",
+		"objectFit": false,
+		"title": "Лабрисса Необузданного Гладиатора из Другого Мира (Элитный)",
 		"description": "Двуручный Топор, сокрушительная сила, проверенная веками. Рубит, сокрушает, уничтожает. Каждый взмах несет смерть. Никто не устоит перед его мощью.",
 		"price": 300
 	},

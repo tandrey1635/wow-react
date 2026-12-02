@@ -6489,93 +6489,247 @@
 
 	{
 		"id": "HonorboundDecapitator",
-		"type": "epic",
+		"type": "rare",
 		"path": "",
 		"weaponType": "Двуручный Топор",
-		"label": "Эпический",
+		"fraction": "Орда",
+		"label": "Редкое",
 		"img": "/src/assets/img/weapons/bg/two-handed/axes/Honorbound-Decapitator.png",
-		"model3d": "/src/assets/img/weapons/bg/two-handed/axes/model3d/nosite/Honorbound-Decapitator.glb",
+		"model3d": "/src/assets/img/weapons/bg/two-handed/axes/model3d/Honorbound-Decapitator.glb",
 		"objectFit": false,
 		"title": "Обезглавливатель Армии Чести",
-		"description": "Фракция: Орда Уровень предмета: 22 Становится персональным при получении Двуручное Топор Урон: 9 - 20 Скорость 3.60 (4.6 ед. урона в секунду) +7 к силе +10 к выносливости +4 к критическому удару (0.46% на 60 ур.) +9 к скорости (1.09% на 60 ур.) Расы: Орк, Нежить, Таурен, Тролль, Гоблин, Эльф крови, Пандарен, Ночнорожденный, Таурен Крутогорья, Зандалар, Вульпера, Маг'хар, Драктир,Земельник, Харанир Цена продажи: 20",
-		"dmg": 1000,
-		"speed": 2.6,
-		"price": 300
+		"description": "Двуручный Топор, сокрушительная сила, проверенная веками. Рубит, сокрушает, уничтожает. Каждый взмах несет смерть. Никто не устоит перед его мощью.",
+		"stats": {
+			"general": [
+				{"value": "19", "name": "Уровень предмета"},
+				{"value": "9 - 20 (4 ед. урона в секунду)", "name": "Урон"},
+				{"value": 3.6, "name": "Скорость"}
+			],
+			"main": [
+				{"value": "+6", "name": "к силе"},
+				{"value": "+9", "name": "к выносливости"}
+			],
+			"secondary": [
+				{"value": "+4", "name": "к критическому удару"},
+				{"value": "+8", "name": "к скорости"}
+			]
+		},
+		"price": 300,
+		"settings": {
+			"cameraPosition": [0, 0, 5.2]
+		}
 	},
 
 	{
 		"id": "DreadAspirantsDecapitator",
-		"type": "two-handed-weapons",
+		"type": "rare",
 		"path": "",
 		"weaponType": "Двуручный Топор",
-		"label": "Эпический",
+		"fraction": "Орда",
+		"label": "Редкое",
 		"img": "/src/assets/img/weapons/bg/two-handed/axes/Dread-Aspirants-Decapitator.png",
+		"model3d": "/src/assets/img/weapons/bg/two-handed/axes/model3d/Dread-Aspirants-Decapitator.glb",
 		"objectFit": false,
 		"title": "Лабрисса Ужасающего Претендента",
-		"description": "Фракция: Орда Уровень предмета: 19 Становится персональным при получении Двуручное Топор  Урон: 9 - 20 Скорость 3.60 (4.0 ед. урона в секунду) +6 к силе +9 к выносливости +5 к критическому удару (0.11% на 90 ур.) +6 к искусности (0.13% на 90 ур.) Прочность: 100 / 100 Требуется 45-й ур. Цена продажи: 20 83 44",
-		"dmg": 1000,
-		"speed": 2.6,
-		"price": 300
+		"description": "Двуручный Топор, сокрушительная сила, проверенная веками. Рубит, сокрушает, уничтожает. Каждый взмах несет смерть. Никто не устоит перед его мощью.",
+		"stats": {
+			"general": [
+				{"value": "19", "name": "Уровень предмета"},
+				{"value": "9 - 20 (4 ед. урона в секунду)", "name": "Урон"},
+				{"value": 45, "name": "Требуется уровень"},
+				{"value": 3.6, "name": "Скорость"}
+			],
+			"main": [
+				{"value": "+6", "name": "к силе"},
+				{"value": "+9", "name": "к выносливости"}
+			],
+			"secondary": [
+				{"value": "+5", "name": "к критическому удару"},
+				{"value": "+6", "name": "к искусности"}
+			]
+		},
+		"price": 300,
+		"settings": {
+			"cameraPosition": [0, 0, 5.2]
+		}
 	},
 
 	{
 		"id": "DreadGladiatorsDecapitator",
-		"type": "two-handed-weapons",
+		"type": "epic",
 		"path": "",
 		"weaponType": "Двуручный Топор",
-		"label": "Эпический",
+		"fraction": "Орда",
+		"label": "Эпическое",
 		"img": "/src/assets/img/weapons/bg/two-handed/axes/Dread-Gladiators-Decapitator.png",
+		"model3d": "/src/assets/img/weapons/bg/two-handed/axes/model3d/Dread-Gladiators-Decapitator.glb",
 		"objectFit": false,
 		"title": "Лабрисса Ужасающего Гладиатора",
-		"description": "Фракция: Орда Урон: 9 - 20 Скорость 3.60 (4.0 ед. урона в секунду) +6 к силе +9 к выносливости +7 к скорости (0.16% на 90 ур.) +5 к универсальности (0.09% на 90 ур.)  рочность: 120 / 120 Требуется 50-й ур.",
-		"dmg": 1000,
-		"speed": 2.6,
-		"price": 300
+		"description": "Двуручный Топор, сокрушительная сила, проверенная веками. Рубит, сокрушает, уничтожает. Каждый взмах несет смерть. Никто не устоит перед его мощью.",
+		"stats": {
+			"general": [
+				{"value": "19", "name": "Уровень предмета"},
+				{"value": "9 - 20 (4 ед. урона в секунду)", "name": "Урон"},
+				{"value": 50, "name": "Требуется уровень"},
+				{"value": 3.6, "name": "Скорость"}
+			],
+			"main": [
+				{"value": "+6", "name": "к силе"},
+				{"value": "+9", "name": "к выносливости"}
+			],
+			"secondary": [
+				{"value": "+7", "name": "к скорости"},
+				{"value": "+5", "name": "к универсальности"}
+			]
+		},
+		"price": 300,
+		"settings": {
+			"cameraPosition": [0, 0, 5.2]
+		}
 	},
 
 	{
 		"id": "TyrannicalGladiatorsDecapitatorHorde",
-		"type": "two-handed-weapons",
+		"type": "epic",
 		"path": "",
 		"weaponType": "Двуручный Топор",
-		"label": "Эпический",
+		"fraction": "Орда",
+		"label": "Эпическое",
 		"img": "/src/assets/img/weapons/bg/two-handed/axes/Tyrannical-Gladiators-Decapitator-horde.png",
+		"model3d": "/src/assets/img/weapons/bg/two-handed/axes/model3d/Tyrannical-Gladiators-Decapitator-horde.glb",
 		"objectFit": false,
-		"title": "Лабрисса Деспотичного Гладиатора (Орда)",
-		"description": "Фракция: Орда 13-й сезон Уровень предмета: 50 Становится персональным при получении Двуручное Топор Урон: 7 - 15 Скорость 3.60 (7.5 ед. урона в секунду) +10 к силе +15 к выносливости +10 к критическому удару (0.22% на 90 ур.) +10 к искусности (0.22% на 90 ур.) Прочность: 120 / 120 Расы: Орк, Нежить, Таурен, Тролль, Гоблин, Эльф крови, Пандарен, Ночнорожденный, Таурен Крутогорья, Зандалар, Вульпера, Маг'хар, Драктир, Земельник, Харанир Если на персонаже: Повышает основную характеристику (Основная характеристика) на 50 (уникальный эффект). Требуется 35-й ур. Цена продажи: 8 50 20",
-		"dmg": 1000,
-		"speed": 2.6,
-		"price": 300
+		"title": "Лабрисса Деспотичного Гладиатора",
+		"description": "Двуручный Топор, сокрушительная сила, проверенная веками. Рубит, сокрушает, уничтожает. Каждый взмах несет смерть. Никто не устоит перед его мощью.",
+		"stats": {
+			"general": [
+				{"value": "15", "name": "Уровень предмета"},
+				{"value": "7 - 15 (3.1 ед. урона в секунду)", "name": "Урон"},
+				{"value": 35, "name": "Требуется уровень"},
+				{"value": 3.6, "name": "Скорость"}
+			],
+			"main": [
+				{"value": "+5", "name": "к силе"},
+				{"value": "+8", "name": "к выносливости"}
+			],
+			"secondary": [
+				{"value": "+5", "name": "к критическому удару"},
+				{"value": "+5", "name": "к искусности"}
+			]
+		},
+		"effect": "Если на персонаже: Повышает основную характеристику на 5.",
+		"price": 300,
+		"settings": {
+			"cameraPosition": [0, 0, 5.4],
+			"centerPosition": [0, -0.23, 0]
+		}
 	},
 
 	{
 		"id": "TyrannicalGladiatorsDecapitatorAlliance",
-		"type": "two-handed-weapons",
+		"type": "epic",
 		"path": "",
 		"weaponType": "Двуручный Топор",
-		"label": "Эпический",
+		"fraction": "Альянс",
+		"label": "Эпическое",
 		"img": "/src/assets/img/weapons/bg/two-handed/axes/Tyrannical-Gladiators-Decapitator-alliance.png",
+		"model3d": "/src/assets/img/weapons/bg/two-handed/axes/model3d/Tyrannical-Gladiators-Decapitator-alliance.glb",
 		"objectFit": false,
-		"title": "Лабрисса Деспотичного Гладиатора (Альянс)",
-		"description": "Фракция: Альянс 13-й сезон Уровень предмета: 50 Становится персональным при получении Двуручное Топор Урон: 7 - 15 Скорость 3.60 (7.5 ед. урона в секунду) +10 к силе +15 к выносливости +10 к критическому удару (0.22% на 90 ур.) +10 к искусности (0.22% на 90 ур.) Прочность: 120 / 120 Расы: Человек, Дворф, Ночной эльф, Гном, Дреней, Ворген, Пандарен, Эльф Бездны, Озаренный дреней, Култирасец, Дворф из клана Черного Железа, Механогном, Драктир, Человек, Земельник, Харанир Если на персонаже: Повышает основную характеристику (Основная характеристика) на 50 (уникальный эффект). Требуется 35-й ур. Цена продажи: 8 50 20",
-		"dmg": 1000,
-		"speed": 2.6,
-		"price": 300
+		"title": "Лабрисса Деспотичного Гладиатора",
+		"description": "Двуручный Топор, сокрушительная сила, проверенная веками. Рубит, сокрушает, уничтожает. Каждый взмах несет смерть. Никто не устоит перед его мощью.",
+		"stats": {
+			"general": [
+				{"value": "15", "name": "Уровень предмета"},
+				{"value": "7 - 15 (3.1 ед. урона в секунду)", "name": "Урон"},
+				{"value": 35, "name": "Требуется уровень"},
+				{"value": 3.6, "name": "Скорость"}
+			],
+			"main": [
+				{"value": "+5", "name": "к силе"},
+				{"value": "+8", "name": "к выносливости"}
+			],
+			"secondary": [
+				{"value": "+5", "name": "к критическому удару"},
+				{"value": "+5", "name": "к искусности"}
+			]
+		},
+		"effect": "Если на персонаже: Повышает основную характеристику на 5.",
+		"price": 300,
+		"settings": {
+			"cameraPosition": [0, 0, 5.4],
+			"centerPosition": [0, -0.23, 0]
+		}
 	},
 
 	{
 		"id": "TyrannicalGladiatorsDecapitatorElite",
-		"type": "two-handed-weapons",
+		"type": "epic",
 		"path": "",
 		"weaponType": "Двуручный Топор",
-		"label": "Эпический",
+		"version": "Элитный",
+		"label": "Эпическое",
 		"img": "/src/assets/img/weapons/bg/two-handed/axes/Tyrannical-Gladiators-Decapitator-elite.png",
+		"model3d": "/src/assets/img/weapons/bg/two-handed/axes/model3d/Tyrannical-Gladiators-Decapitator-elite.glb",
 		"objectFit": false,
-		"title": "Лабрисса Деспотичного Гладиатора (Элитный)",
-		"description": "13-й сезон (элитный) Уровень предмета: 50 Становится персональным при получении Двуручное Топор Урон: 7 - 15 Скорость 3.60 (7.5 ед. урона в секунду) +10 к силе +15 к выносливости +10 к критическому удару (0.22% на 90 ур.) +10 к искусности (0.22% на 90 ур.) Прочность: 120 / 120 Если на персонаже: Повышает основную характеристику (Основная характеристика) на 50 (уникальный эффект). Требуется 35-й ур. Цена продажи: 8 50 20",
-		"dmg": 1000,
-		"speed": 2.6,
-		"price": 300
+		"title": "Лабрисса Деспотичного Гладиатора",
+		"description": "Двуручный Топор, сокрушительная сила, проверенная веками. Рубит, сокрушает, уничтожает. Каждый взмах несет смерть. Никто не устоит перед его мощью.",
+		"stats": {
+			"general": [
+				{"value": "16", "name": "Уровень предмета"},
+				{"value": "8 - 16 (3.2 ед. урона в секунду)", "name": "Урон"},
+				{"value": 35, "name": "Требуется уровень"},
+				{"value": 3.6, "name": "Скорость"}
+			],
+			"main": [
+				{"value": "+10", "name": "к силе"},
+				{"value": "+10", "name": "к выносливости"}
+			],
+			"secondary": [
+				{"value": "+15", "name": "к критическому удару"},
+				{"value": "+15", "name": "к искусности"}
+			]
+		},
+		"effect": "Если на персонаже: Повышает основную характеристику на 10.",
+		"price": 300,
+		"settings": {
+			"cameraPosition": [0, 0, 5.4],
+			"centerPosition": [0, -0.23, 0]
+		}
+	},
+
+	{
+		"id": "TyrannicalGladiatorsDecapitatorEliteRecolor",
+		"type": "epic",
+		"path": "",
+		"weaponType": "Двуручный Топор",
+		"version": "Элитный",
+		"label": "Эпическое",
+		"img": "/src/assets/img/weapons/bg/two-handed/axes/Tyrannical-Gladiators-Decapitator-elite-recolor.png",
+		"model3d": "/src/assets/img/weapons/bg/two-handed/axes/model3d/Tyrannical-Gladiators-Decapitator-elite-recolor.glb",
+		"objectFit": false,
+		"title": "Лабрисса Деспотичного Гладиатора из Другого Мира",
+		"description": "Двуручный Топор, сокрушительная сила, проверенная веками. Рубит, сокрушает, уничтожает. Каждый взмах несет смерть. Никто не устоит перед его мощью.",
+		"stats": {
+			"general": [
+				{"value": "16", "name": "Уровень предмета"},
+				{"value": "8 - 16 (3.2 ед. урона в секунду)", "name": "Урон"},
+				{"value": 35, "name": "Требуется уровень"},
+				{"value": 3.6, "name": "Скорость"}
+			],
+			"main": [
+				{"value": "+10", "name": "к силе"},
+				{"value": "+10", "name": "к выносливости"}
+			],
+			"secondary": [
+				{"value": "+15", "name": "к критическому удару"},
+				{"value": "+15", "name": "к искусности"}
+			]
+		},
+		"effect": "Если на персонаже: Повышает основную характеристику на 10.",
+		"price": 300,
+		"settings": {
+			"cameraPosition": [0, 0, 5.4],
+			"centerPosition": [0, -0.23, 0]
+		}
 	},
 
 	{
@@ -6583,45 +6737,139 @@
 		"type": "epic",
 		"path": "",
 		"weaponType": "Двуручный Топор",
-		"label": "Эпический",
+		"fraction": "Орда",
+		"label": "Эпическое",
 		"img": "/src/assets/img/weapons/bg/two-handed/axes/Primal-Gladiators-Decapitator-horde.png",
-		"model3d": "/src/assets/img/weapons/bg/two-handed/axes/model3d/nosite/Primal-Gladiators-Decapitator-horde.glb",
+		"model3d": "/src/assets/img/weapons/bg/two-handed/axes/model3d/Primal-Gladiators-Decapitator-horde.glb",
 		"objectFit": false,
-		"title": "Лабрисса Необузданного Гладиатора (Орда)",
-		"description": "Фракция: Орда Warlords of Draenor: 1-й сезон Уровень предмета: 53 Становится персональным при получении Двуручное Топор Урон: 7 - 16 Скорость 3.60 (7.9 ед. урона в секунду) +11 к силе +16 к выносливости +11 к критическому удару (0.24% на 90 ур.) +11 к искусности (0.24% на 90 ур.) Прочность: 120 / 120 Расы: Орк, Нежить, Таурен, Тролль, Гоблин, Эльф крови, Пандарен, Ночнорожденный, Таурен Крутогорья, Зандалар, Вульпера, Маг'хар, Драктир, Земельник, Харанир Требуется 40-й ур. Цена продажи: 15 2 92",
-		"dmg": 1000,
-		"speed": 2.6,
-		"price": 300
+		"title": "Лабрисса Необузданного Гладиатора",
+		"description": "Двуручный Топор, сокрушительная сила, проверенная веками. Рубит, сокрушает, уничтожает. Каждый взмах несет смерть. Никто не устоит перед его мощью.",
+		"stats": {
+			"general": [
+				{"value": "18", "name": "Уровень предмета"},
+				{"value": "7 - 16 (3.2 ед. урона в секунду)", "name": "Урон"},
+				{"value": 40, "name": "Требуется уровень"},
+				{"value": 3.6, "name": "Скорость"}
+			],
+			"main": [
+				{"value": "+6", "name": "к силе"},
+				{"value": "+8", "name": "к выносливости"}
+			],
+			"secondary": [
+				{"value": "+5", "name": "к критическому удару"},
+				{"value": "+5", "name": "к искусности"}
+			]
+		},
+		"price": 300,
+		"settings": {
+			"cameraPosition": [0, 0, 4.5],
+			"centerPosition": [-0.15, 0, 0]
+		}
 	},
 
 	{
 		"id": "PrimalGladiatorsDecapitatorAlliance",
-		"type": "two-handed-weapons",
+		"type": "epic",
 		"path": "",
 		"weaponType": "Двуручный Топор",
-		"label": "Эпический",
+		"fraction": "Альянс",
+		"label": "Эпическое",
 		"img": "/src/assets/img/weapons/bg/two-handed/axes/Primal-Gladiators-Decapitator-alliance.png",
+		"model3d": "/src/assets/img/weapons/bg/two-handed/axes/model3d/Primal-Gladiators-Decapitator-alliance.glb",
 		"objectFit": false,
-		"title": "Лабрисса Необузданного Гладиатора (Альянс)",
-		"description": "Фракция: Альянс Warlords of Draenor: 1-й сезон Уровень предмета: 53 Становится персональным при получении Двуручное Топор Урон: 7 - 16 Скорость 3.60 (7.9 ед. урона в секунду) +11 к силе +16 к выносливости +11 к критическому удару (0.24% на 90 ур.) +11 к искусности (0.24% на 90 ур.) Прочность: 120 / 120 Расы: Человек, Дворф, Ночной эльф, Гном, Дреней, Ворген, Пандарен, Эльф Бездны, Озаренный дреней, Култирасец, Дворф из клана Черного Железа, Механогном, Драктир, Человек, Земельник, Харанир Требуется 40-й ур. Цена продажи: 14 70 23",
-		"dmg": 1000,
-		"speed": 2.6,
-		"price": 300
+		"title": "Лабрисса Необузданного Гладиатора",
+		"description": "Двуручный Топор, сокрушительная сила, проверенная веками. Рубит, сокрушает, уничтожает. Каждый взмах несет смерть. Никто не устоит перед его мощью.",
+		"stats": {
+			"general": [
+				{"value": "18", "name": "Уровень предмета"},
+				{"value": "7 - 16 (3.2 ед. урона в секунду)", "name": "Урон"},
+				{"value": 40, "name": "Требуется уровень"},
+				{"value": 3.6, "name": "Скорость"}
+			],
+			"main": [
+				{"value": "+6", "name": "к силе"},
+				{"value": "+8", "name": "к выносливости"}
+			],
+			"secondary": [
+				{"value": "+5", "name": "к критическому удару"},
+				{"value": "+5", "name": "к искусности"}
+			]
+		},
+		"price": 300,
+		"settings": {
+			"cameraPosition": [0, 0, 4.5],
+			"centerPosition": [-0.15, 0, 0]
+		}
 	},
 
 	{
 		"id": "PrimalGladiatorsDecapitatorElite",
-		"type": "two-handed-weapons",
+		"type": "epic",
 		"path": "",
 		"weaponType": "Двуручный Топор",
-		"label": "Эпический",
+		"version": "Элитный",
+		"label": "Эпическое",
 		"img": "/src/assets/img/weapons/bg/two-handed/axes/Primal-Gladiators-Decapitator-elite.png",
+		"model3d": "/src/assets/img/weapons/bg/two-handed/axes/model3d/Primal-Gladiators-Decapitator-elite.glb",
 		"objectFit": false,
-		"title": "Лабрисса Необузданного Гладиатора (Элитный)",
-		"description": "Warlords of Draenor: 1-й сезон (Элитный) Уровень предмета: 53 Становится персональным при получении Двуручное Топор Урон: 7 - 16 Скорость 3.60 (7.9 ед. урона в секунду) Требуется 40-й ур. Цена продажи: 15 54 87",
-		"dmg": 1000,
-		"speed": 2.6,
-		"price": 300
+		"title": "Лабрисса Необузданного Гладиатора",
+		"description": "Двуручный Топор, сокрушительная сила, проверенная веками. Рубит, сокрушает, уничтожает. Каждый взмах несет смерть. Никто не устоит перед его мощью.",
+		"stats": {
+			"general": [
+				{"value": "20", "name": "Уровень предмета"},
+				{"value": "9 - 20 (4 ед. урона в секунду)", "name": "Урон"},
+				{"value": 40, "name": "Требуется уровень"},
+				{"value": 3.6, "name": "Скорость"}
+			],
+			"main": [
+				{"value": "+10", "name": "к силе"},
+				{"value": "+10", "name": "к выносливости"}
+			],
+			"secondary": [
+				{"value": "+15", "name": "к критическому удару"},
+				{"value": "+15", "name": "к искусности"}
+			]
+		},
+		"price": 300,
+		"settings": {
+			"cameraPosition": [0, 0, 4.5],
+			"centerPosition": [-0.15, 0, 0]
+		}
+	},
+
+	{
+		"id": "PrimalGladiatorsDecapitatorEliteRecolor",
+		"type": "epic",
+		"path": "",
+		"weaponType": "Двуручный Топор",
+		"version": "Элитный",
+		"label": "Эпическое",
+		"img": "/src/assets/img/weapons/bg/two-handed/axes/Primal-Gladiators-Decapitator-elite-recolor.png",
+		"model3d": "/src/assets/img/weapons/bg/two-handed/axes/model3d/Primal-Gladiators-Decapitator-elite-recolor.glb",
+		"objectFit": false,
+		"title": "Лабрисса Необузданного Гладиатора из Другого Мира",
+		"description": "Двуручный Топор, сокрушительная сила, проверенная веками. Рубит, сокрушает, уничтожает. Каждый взмах несет смерть. Никто не устоит перед его мощью.",
+		"stats": {
+			"general": [
+				{"value": "20", "name": "Уровень предмета"},
+				{"value": "9 - 20 (4 ед. урона в секунду)", "name": "Урон"},
+				{"value": 40, "name": "Требуется уровень"},
+				{"value": 3.6, "name": "Скорость"}
+			],
+			"main": [
+				{"value": "+10", "name": "к силе"},
+				{"value": "+10", "name": "к выносливости"}
+			],
+			"secondary": [
+				{"value": "+15", "name": "к критическому удару"},
+				{"value": "+15", "name": "к искусности"}
+			]
+		},
+		"price": 300,
+		"settings": {
+			"cameraPosition": [0, 0, 4.5],
+			"centerPosition": [-0.15, 0, 0]
+		}
 	},
 
 	{
