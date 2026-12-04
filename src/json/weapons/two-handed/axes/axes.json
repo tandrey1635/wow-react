@@ -1672,6 +1672,17 @@
 	},
 
 	{
+		"id": "PhaseLostBattleaxeRecolor",
+		"type": "weapons",
+		"path": "PhaseLostBattleaxeRecolor",
+		"img": "/src/assets/img/weapons/bg/two-handed/axes/Phase-Lost-Battleaxe-recolor.png",
+		"objectFit": true,
+		"title": "Межфазовый Боевой Топор из Другого Мира",
+		"description": "Двуручный Топор, сокрушительная сила, проверенная веками. Рубит, сокрушает, уничтожает. Каждый взмах несет смерть. Никто не устоит перед его мощью.",
+		"price": 300
+	},
+
+	{
 		"id": "SkullstealerGreataxeNormal",
 		"type": "weapons",
 		"path": "SkullstealerGreataxeNormal",
@@ -1815,12 +1826,78 @@
 	},
 
 	{
+		"id": "FrostwallDefendersAxeIron",
+		"type": "weapons",
+		"path": "FrostwallDefendersAxeIron",
+		"img": "/src/assets/img/weapons/bg/two-handed/axes/Frostwall-Defenders-Axe-iron.png",
+		"objectFit": false,
+		"title": "Топор Защитника Ледяных Скал из Другого Мира",
+		"description": "Двуручный Топор, сокрушительная сила, проверенная веками. Рубит, сокрушает, уничтожает. Каждый взмах несет смерть. Никто не устоит перед его мощью.",
+		"price": 300
+	},
+
+	{
+		"id": "FrostwallDefendersAxeSilver",
+		"type": "weapons",
+		"path": "FrostwallDefendersAxeSilver",
+		"img": "/src/assets/img/weapons/bg/two-handed/axes/Frostwall-Defenders-Axe-silver.png",
+		"objectFit": false,
+		"title": "Топор Защитника Ледяных Скал из Другого Мира",
+		"description": "Двуручный Топор, сокрушительная сила, проверенная веками. Рубит, сокрушает, уничтожает. Каждый взмах несет смерть. Никто не устоит перед его мощью.",
+		"price": 300
+	},
+
+	{
+		"id": "FrostwallDefendersAxeGold",
+		"type": "weapons",
+		"path": "FrostwallDefendersAxeGold",
+		"img": "/src/assets/img/weapons/bg/two-handed/axes/Frostwall-Defenders-Axe-gold.png",
+		"objectFit": false,
+		"title": "Топор Защитника Ледяных Скал из Другого Мира",
+		"description": "Двуручный Топор, сокрушительная сила, проверенная веками. Рубит, сокрушает, уничтожает. Каждый взмах несет смерть. Никто не устоит перед его мощью.",
+		"price": 300
+	},
+
+	{
 		"id": "BloodyExpeditionaryCleaver",
 		"type": "weapons",
 		"path": "BloodyExpeditionaryCleaver",
 		"img": "/src/assets/img/weapons/bg/two-handed/axes/Bloody-Expeditionary-Cleaver.png",
 		"objectFit": false,
 		"title": "Кровавый Тесак Экспедиции",
+		"description": "Двуручный Топор, сокрушительная сила, проверенная веками. Рубит, сокрушает, уничтожает. Каждый взмах несет смерть. Никто не устоит перед его мощью.",
+		"price": 300
+	},
+
+	{
+		"id": "BloodyExpeditionaryCleaverIron",
+		"type": "weapons",
+		"path": "BloodyExpeditionaryCleaverIron",
+		"img": "/src/assets/img/weapons/bg/two-handed/axes/Bloody-Expeditionary-Cleaver-iron.png",
+		"objectFit": false,
+		"title": "Кровавый Тесак Экспедиции из Другого Мира",
+		"description": "Двуручный Топор, сокрушительная сила, проверенная веками. Рубит, сокрушает, уничтожает. Каждый взмах несет смерть. Никто не устоит перед его мощью.",
+		"price": 300
+	},
+
+	{
+		"id": "BloodyExpeditionaryCleaverBlue",
+		"type": "weapons",
+		"path": "BloodyExpeditionaryCleaverBlue",
+		"img": "/src/assets/img/weapons/bg/two-handed/axes/Bloody-Expeditionary-Cleaver-blue.png",
+		"objectFit": false,
+		"title": "Кровавый Тесак Экспедиции из Другого Мира",
+		"description": "Двуручный Топор, сокрушительная сила, проверенная веками. Рубит, сокрушает, уничтожает. Каждый взмах несет смерть. Никто не устоит перед его мощью.",
+		"price": 300
+	},
+
+	{
+		"id": "BloodyExpeditionaryCleaverGreen",
+		"type": "weapons",
+		"path": "BloodyExpeditionaryCleaverGreen",
+		"img": "/src/assets/img/weapons/bg/two-handed/axes/Bloody-Expeditionary-Cleaver-green.png",
+		"objectFit": false,
+		"title": "Кровавый Тесак Экспедиции из Другого Мира",
 		"description": "Двуручный Топор, сокрушительная сила, проверенная веками. Рубит, сокрушает, уничтожает. Каждый взмах несет смерть. Никто не устоит перед его мощью.",
 		"price": 300
 	},
