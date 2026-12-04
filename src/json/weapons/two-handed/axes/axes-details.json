@@ -8028,11 +8028,12 @@
 
 	{
 		"id": "GallagioRaidersBilgewaterChainsaw",
-		"type": "two-handed-weapons",
+		"type": "epic",
 		"path": "",
 		"weaponType": "Двуручный Топор",
 		"label": "Эпический",
 		"img": "/src/assets/img/weapons/bg/two-handed/axes/Gallagio-Raiders-Bilgewater-Chainsaw.png",
+		"model3d": "/src/assets/img/weapons/bg/two-handed/axes/model3d/nosite/Gallagio-Raiders-Bilgewater-Chainsaw.glb",
 		"objectFit": false,
 		"title": "Цепная Пила Рейдера Галаджио из Трюмных Вод",
 		"description": "Декоративный эффект Уровень предмета: 1 Становится персональным при получении Двуручное Топор Урон: 1 - 3 Скорость 3.60 (0.6 ед. урона в секунду)Прочность: 35 / 35 Требуется 80-й ур. Использование: добавляет эту иллюзию для трансмогрификации в коллекцию вашего отряда. Цена продажи: 36",
@@ -8118,11 +8119,12 @@
 
 	{
 		"id": "FieryGreatAxeOfTheFrostwolf",
-		"type": "two-handed-weapons",
+		"type": "epic",
 		"path": "",
 		"weaponType": "Двуручный Топор",
 		"label": "Эпический",
 		"img": "/src/assets/img/weapons/bg/two-handed/axes/Fiery-Great-Axe-of-the-Frostwolf.png",
+		"model3d": "/src/assets/img/weapons/bg/two-handed/axes/model3d/nosite/Fiery-Great-Axe-of-the-Frostwolf.glb",
 		"objectFit": false,
 		"title": "Пылающий Большой Топор Северного Волка",
 		"description": "Декоративный эффект Уровень предмета: 1 Привязывается к отряду Двуручное Топор Урон: 1 - 3 Скорость 3.60 (0.6 ед. урона в секунду) Использование: добавляет эту иллюзию для трансмогрификации в коллекцию вашего отряда. Цена продажи: 14",
@@ -8178,11 +8180,12 @@
 
 	{
 		"id": "CrimsonGladiatorsGreataxe",
-		"type": "two-handed-weapons",
+		"type": "epic",
 		"path": "",
 		"weaponType": "Двуручный Топор",
 		"label": "Эпический",
 		"img": "/src/assets/img/weapons/bg/two-handed/axes/Crimson-Gladiators-Greataxe.png",
+		"model3d": "/src/assets/img/weapons/bg/two-handed/axes/model3d/nosite/Crimson-Gladiators-Greataxe.glb",
 		"objectFit": false,
 		"title": "Большой Топор Багрового Гладиатора",
 		"description": "Декоративный эффект Уровень предмета: 1 Привязывается к отряду Двуручное Топор Урон: 1 - 3 Скорость 3.60 (0.6 ед. урона в секунду) Использование: добавляет эту иллюзию для трансмогрификации в коллекцию вашего отряда. Цена продажи: 14",
@@ -8253,11 +8256,12 @@
 
 	{
 		"id": "AnubarashsColossalMandibleRaidFinder",
-		"type": "two-handed-weapons",
+		"type": "epic",
 		"path": "",
 		"weaponType": "Двуручный Топор",
 		"label": "Эпический",
 		"img": "/src/assets/img/weapons/bg/two-handed/axes/Anubarashs-Colossal-Mandible-raid-finder.png",
+		"model3d": "/src/assets/img/weapons/bg/two-handed/axes/model3d/nosite/Anubarashs-Colossal-Mandible-raid-finder.glb",
 		"objectFit": false,
 		"title": "Огромная Челюсть Ануб'араша (Поиск Рейда)",
 		"description": "Уровень предмета: 639 Становится персональным при получении Двуручное Топор Урон: 31 - 65 Скорость 3.60 (2,434 ед. урона в секунду) +3 233 к силе +62 904 к выносливости +1477 к критическому удару (32.11% на 90 ур.) +658 к искусности (14.30% на 90 ур.) Прочность: 120 / 120 Требуется 80-й ур. Цена продажи: 123 27 83",
