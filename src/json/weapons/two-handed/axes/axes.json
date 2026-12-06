@@ -2431,10 +2431,10 @@
 	},
 
 	{
-		"id": "CrescentOfLivingMagma",
+		"id": "CrescentOfLivingMagmaNormal",
 		"type": "weapons",
-		"path": "CrescentOfLivingMagma",
-		"img": "/src/assets/img/weapons/bg/two-handed/axes/Crescent-of-Living-Magma.png",
+		"path": "CrescentOfLivingMagmaNormal",
+		"img": "/src/assets/img/weapons/bg/two-handed/axes/Crescent-of-Living-Magma-normal.png",
 		"objectFit": true,
 		"title": "Секира Живой Магмы",
 		"description": "Двуручный Топор, сокрушительная сила, проверенная веками. Рубит, сокрушает, уничтожает. Каждый взмах несет смерть. Никто не устоит перед его мощью.",
@@ -2492,6 +2492,17 @@
 		"img": "/src/assets/img/weapons/bg/two-handed/axes/Fel-Ridden-Divider.png",
 		"objectFit": false,
 		"title": "Одержимый Скверной Рассекатель",
+		"description": "Двуручный Топор, сокрушительная сила, проверенная веками. Рубит, сокрушает, уничтожает. Каждый взмах несет смерть. Никто не устоит перед его мощью.",
+		"price": 300
+	},
+
+	{
+		"id": "FelRiddenDividerRecolor",
+		"type": "weapons",
+		"path": "FelRiddenDividerRecolor",
+		"img": "/src/assets/img/weapons/bg/two-handed/axes/Fel-Ridden-Divider-recolor.png",
+		"objectFit": false,
+		"title": "Одержимый Скверной Рассекатель из Другого Мира",
 		"description": "Двуручный Топор, сокрушительная сила, проверенная веками. Рубит, сокрушает, уничтожает. Каждый взмах несет смерть. Никто не устоит перед его мощью.",
 		"price": 300
 	},
