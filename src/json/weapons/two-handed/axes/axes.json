@@ -1067,12 +1067,34 @@
 	},
 
 	{
+		"id": "SunNexusCrescent",
+		"type": "weapons",
+		"path": "SunNexusCrescent",
+		"img": "/src/assets/img/weapons/bg/two-handed/axes/Sun-Nexus-Crescent.png",
+		"objectFit": true,
+		"title": "Солнечный Полумесяц Нексуса из Другого Мира",
+		"description": "Двуручный Топор, сокрушительная сила, проверенная веками. Рубит, сокрушает, уничтожает. Каждый взмах несет смерть. Никто не устоит перед его мощью.",
+		"price": 300
+	},
+
+	{
 		"id": "AzureNexusCrescent",
 		"type": "weapons",
 		"path": "AzureNexusCrescent",
 		"img": "/src/assets/img/weapons/bg/two-handed/axes/Azure-Nexus-Crescent.png",
 		"objectFit": true,
 		"title": "Лазурный Полумесяц Нексуса",
+		"description": "Двуручный Топор, сокрушительная сила, проверенная веками. Рубит, сокрушает, уничтожает. Каждый взмах несет смерть. Никто не устоит перед его мощью.",
+		"price": 300
+	},
+
+	{
+		"id": "UnholyNexusCrescent",
+		"type": "weapons",
+		"path": "UnholyNexusCrescent",
+		"img": "/src/assets/img/weapons/bg/two-handed/axes/Unholy-Nexus-Crescent.png",
+		"objectFit": true,
+		"title": "Нечестивый Полумесяц Нексуса из Другого Мира",
 		"description": "Двуручный Топор, сокрушительная сила, проверенная веками. Рубит, сокрушает, уничтожает. Каждый взмах несет смерть. Никто не устоит перед его мощью.",
 		"price": 300
 	},

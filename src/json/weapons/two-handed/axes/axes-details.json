@@ -3054,6 +3054,31 @@
 	},
 
 	{
+		"id": "SunNexusCrescent",
+		"type": "epic",
+		"path": "",
+		"weaponType": "Двуручный Топор",
+		"label": "Эпическое",
+		"img": "/src/assets/img/weapons/bg/two-handed/axes/Sun-Nexus-Crescent.png",
+		"model3d": "/src/assets/img/weapons/bg/two-handed/axes/model3d/Sun-Nexus-Crescent.glb",
+		"objectFit": false,
+		"title": "Солнечный Полумесяц Нексуса из Другого Мира",
+		"description": "Тонкий золотой узор украшает бритвенно-острое изогнутое лезвие.",
+		"stats": {
+			"general": [
+				{"value": "15", "name": "Уровень предмета"},
+				{"value": "7 - 16 (3.2 ед. урона в секунду)", "name": "Урон"},
+				{"value": 3.6, "name": "Скорость"}
+			]
+		},
+		"price": 300,
+		"settings": {
+			"cameraPosition": [0, 0, 4.2],
+			"centerPosition": [0, -0.1, 0]
+		}
+	},
+
+	{
 		"id": "AzureNexusCrescent",
 		"type": "epic",
 		"path": "",
@@ -3063,6 +3088,31 @@
 		"model3d": "/src/assets/img/weapons/bg/two-handed/axes/model3d/Azure-Nexus-Crescent.glb",
 		"objectFit": false,
 		"title": "Лазурный Полумесяц Нексуса",
+		"description": "Острые лезвия напоминают о жестокости войны Нексуса.",
+		"stats": {
+			"general": [
+				{"value": "15", "name": "Уровень предмета"},
+				{"value": "7 - 16 (3.2 ед. урона в секунду)", "name": "Урон"},
+				{"value": 3.6, "name": "Скорость"}
+			]
+		},
+		"price": 300,
+		"settings": {
+			"cameraPosition": [0, 0, 4.2],
+			"centerPosition": [0, -0.1, 0]
+		}
+	},
+
+	{
+		"id": "UnholyNexusCrescent",
+		"type": "epic",
+		"path": "",
+		"weaponType": "Двуручный Топор",
+		"label": "Эпическое",
+		"img": "/src/assets/img/weapons/bg/two-handed/axes/Unholy-Nexus-Crescent.png",
+		"model3d": "/src/assets/img/weapons/bg/two-handed/axes/model3d/Unholy-Nexus-Crescent.glb",
+		"objectFit": false,
+		"title": "Нечестивый Полумесяц Нексуса из Другого Мира",
 		"description": "Острые лезвия напоминают о жестокости войны Нексуса.",
 		"stats": {
 			"general": [
