@@ -7814,92 +7814,201 @@
 
 	{
 		"id": "GoreforgedGreataxe",
-		"type": "two-handed-weapons",
+		"type": "epic",
 		"path": "",
 		"weaponType": "Двуручный Топор",
-		"label": "Эпический",
+		"label": "Эпическое",
 		"img": "/src/assets/img/weapons/bg/two-handed/axes/Goreforged-Greataxe.png",
+		"model3d": "/src/assets/img/weapons/bg/two-handed/axes/model3d/Goreforged-Greataxe.glb",
 		"objectFit": false,
 		"title": "Кованный с Кровью Двуручный Топор",
-		"description": "Декоративный эффект Уровень предмета: 1 Привязывается к отряду Двуручное Топор Урон: 1 - 3 Скорость 3.60 (0.6 ед. урона в секунду) Прочность: 35 / 35 Требуется 60-й ур. Завершите 9-ю главу кампании ковенанта. Использование: добавляет эту иллюзию для трансмогрификации в коллекцию вашего отряда.",
-		"dmg": 1000,
-		"speed": 2.6,
-		"price": 300
+		"description": "Двуручный Топор, сокрушительная сила, проверенная веками. Рубит, сокрушает, уничтожает. Каждый взмах несет смерть. Никто не устоит перед его мощью.",
+		"stats": {
+			"general": [
+				{"value": "40", "name": "Уровень предмета"},
+				{"value": "14 - 31 (6.2 ед. урона в секунду)", "name": "Урон"},
+				{"value": 60, "name": "Требуется уровень"},
+				{"value": 3.6, "name": "Скорость"}
+			],
+			"main": [
+				{"value": "+16", "name": "к силе"},
+				{"value": "+24", "name": "к выносливости"}
+			],
+			"secondary": [
+				{"value": "+9", "name": "к скорости"},
+				{"value": "+23", "name": "к искусности"}
+			]
+		},
+		"price": 300,
+		"settings": {
+			"centerPosition": [0, -0.25, 0]
+		}
 	},
 
 	{
 		"id": "OssifiedGreataxe",
-		"type": "two-handed-weapons",
+		"type": "epic",
 		"path": "",
 		"weaponType": "Двуручный Топор",
-		"label": "Эпический",
+		"label": "Эпическое",
 		"img": "/src/assets/img/weapons/bg/two-handed/axes/Ossified-Greataxe.png",
+		"model3d": "/src/assets/img/weapons/bg/two-handed/axes/model3d/Ossified-Greataxe.glb",
 		"objectFit": false,
 		"title": "Оссеинизированный Двуручный Топор",
-		"description": "Эпохальный Уровень предмета: 71 Становится персональным при получении Двуручное Топор Урон: 14 - 31 Скорость 3.60 (12.1 ед. урона в секунду) +16 к силе +24 к выносливости +9 к скорости (0.20% на 90 ур.) +23 к искусности (0.50% на 90 ур.) Прочность: 120 / 120 Требуется 60-й ур. Цена продажи: 48 55 40",
-		"dmg": 1000,
-		"speed": 2.6,
-		"price": 300
+		"description": "Двуручный Топор, сокрушительная сила, проверенная веками. Рубит, сокрушает, уничтожает. Каждый взмах несет смерть. Никто не устоит перед его мощью.",
+		"stats": {
+			"general": [
+				{"value": "40", "name": "Уровень предмета"},
+				{"value": "14 - 31 (6.2 ед. урона в секунду)", "name": "Урон"},
+				{"value": 60, "name": "Требуется уровень"},
+				{"value": 3.6, "name": "Скорость"}
+			],
+			"main": [
+				{"value": "+16", "name": "к силе"},
+				{"value": "+24", "name": "к выносливости"}
+			],
+			"secondary": [
+				{"value": "+9", "name": "к скорости"},
+				{"value": "+23", "name": "к искусности"}
+			]
+		},
+		"price": 300,
+		"settings": {
+			"centerPosition": [0, -0.25, 0]
+		}
 	},
 
 	{
 		"id": "SinfulGladiatorsCleaver",
-		"type": "two-handed-weapons",
+		"type": "epic",
 		"path": "",
 		"weaponType": "Двуручный Топор",
-		"label": "Эпический",
+		"label": "Эпическое",
 		"img": "/src/assets/img/weapons/bg/two-handed/axes/Sinful-Gladiators-Cleaver.png",
+		"model3d": "/src/assets/img/weapons/bg/two-handed/axes/model3d/Sinful-Gladiators-Cleaver.glb",
 		"objectFit": false,
 		"title": "Колун Грешного Гладиатора",
-		"description": "Уровень предмета: 71 Становится персональным при получении Двуручное Топор Урон: 15 - 33 Скорость 3.60 (12.1 ед. урона в секунду) +16 к силе +24 к выносливости +21 к универсальности (0.39% на 90 ур.) +11 к искусности (0.24% на 90 ур.) Прочность: 120 / 120 Требуется 60-й ур. Цена продажи: 46 31 52",
-		"dmg": 1000,
-		"speed": 2.6,
-		"price": 300
+		"description": "Двуручный Топор, сокрушительная сила, проверенная веками. Рубит, сокрушает, уничтожает. Каждый взмах несет смерть. Никто не устоит перед его мощью.",
+		"stats": {
+			"general": [
+				{"value": "44", "name": "Уровень предмета"},
+				{"value": "15 - 33 (6.7 ед. урона в секунду)", "name": "Урон"},
+				{"value": 60, "name": "Требуется уровень"},
+				{"value": 3.6, "name": "Скорость"}
+			],
+			"main": [
+				{"value": "+9", "name": "к силе"},
+				{"value": "+14", "name": "к выносливости"}
+			],
+			"secondary": [
+				{"value": "+12", "name": "к универсальности"},
+				{"value": "+6", "name": "к искусности"}
+			]
+		},
+		"price": 300,
+		"settings": {
+			"centerPosition": [0, -0.25, 0]
+		}
 	},
 
 	{
 		"id": "SinfulGladiatorsCleaverElite",
-		"type": "two-handed-weapons",
+		"type": "epic",
 		"path": "",
 		"weaponType": "Двуручный Топор",
-		"label": "Эпический",
+		"version": "Элитный",
+		"label": "Эпическое",
 		"img": "/src/assets/img/weapons/bg/two-handed/axes/Sinful-Gladiators-Cleaver-elite.png",
+		"model3d": "/src/assets/img/weapons/bg/two-handed/axes/model3d/Sinful-Gladiators-Cleaver-elite.glb",
 		"objectFit": false,
-		"title": "Колун Грешного Гладиатора (Элитный)",
-		"description": "Уровень предмета: 71 Становится персональным при получении Двуручное Топор Урон: 15 - 33 Скорость 3.60 (12.1 ед. урона в секунду) +16 к силе +24 к выносливости +21 к универсальности (0.39% на 90 ур.) +11 к искусности (0.24% на 90 ур.) Прочность: 120 / 120 Требуется 60-й ур. Цена продажи: 46 31 52",
-		"dmg": 1000,
-		"speed": 2.6,
-		"price": 300
+		"title": "Колун Грешного Гладиатора",
+		"description": "Двуручный Топор, сокрушительная сила, проверенная веками. Рубит, сокрушает, уничтожает. Каждый взмах несет смерть. Никто не устоит перед его мощью.",
+		"stats": {
+			"general": [
+				{"value": "45", "name": "Уровень предмета"},
+				{"value": "18 - 38 (7.8 ед. урона в секунду)", "name": "Урон"},
+				{"value": 60, "name": "Требуется уровень"},
+				{"value": 3.6, "name": "Скорость"}
+			],
+			"main": [
+				{"value": "+14", "name": "к силе"},
+				{"value": "+14", "name": "к выносливости"}
+			],
+			"secondary": [
+				{"value": "+15", "name": "к универсальности"},
+				{"value": "+10", "name": "к искусности"}
+			]
+		},
+		"price": 300,
+		"settings": {
+			"centerPosition": [0, -0.25, 0]
+		}
 	},
 
 	{
 		"id": "FlytrapsLifeDividingBroadaxe",
-		"type": "two-handed-weapons",
+		"type": "epic",
 		"path": "",
 		"weaponType": "Двуручный Топор",
-		"label": "Эпический",
+		"label": "Эпическое",
 		"img": "/src/assets/img/weapons/bg/two-handed/axes/Flytraps-Life-Dividing-Broadaxe.png",
+		"model3d": "/src/assets/img/weapons/bg/two-handed/axes/model3d/Flytraps-Life-Dividing-Broadaxe.glb",
 		"objectFit": false,
 		"title": "Отмеряющий Жизнь Топор Мухоловки",
-		"description": "Декоративный эффект Уровень предмета: 1 Привязывается к отряду Двуручное Топор Урон: 1 - 3 Скорость 3.60 (0.6 ед. урона в секунду) Требуется 60-й ур. Использование: добавляет эту иллюзию для трансмогрификации в коллекцию вашего отряда. Цена продажи: 37",
-		"dmg": 1000,
-		"speed": 2.6,
-		"price": 300
+		"description": "Двуручный Топор, сокрушительная сила, проверенная веками. Рубит, сокрушает, уничтожает. Каждый взмах несет смерть. Никто не устоит перед его мощью.",
+		"stats": {
+			"general": [
+				{"value": "40", "name": "Уровень предмета"},
+				{"value": "14 - 31 (6.2 ед. урона в секунду)", "name": "Урон"},
+				{"value": 60, "name": "Требуется уровень"},
+				{"value": 3.6, "name": "Скорость"}
+			],
+			"main": [
+				{"value": "+16", "name": "к силе"},
+				{"value": "+24", "name": "к выносливости"}
+			],
+			"secondary": [
+				{"value": "+9", "name": "к скорости"},
+				{"value": "+23", "name": "к искусности"}
+			]
+		},
+		"price": 300,
+		"settings": {
+			"centerPosition": [0, -0.25, 0]
+		}
 	},
 
 	{
 		"id": "ColossalGreataxeOfPandemonium",
-		"type": "two-handed-weapons",
+		"type": "epic",
 		"path": "",
 		"weaponType": "Двуручный Топор",
-		"label": "Эпический",
+		"label": "Эпическое",
 		"img": "/src/assets/img/weapons/bg/two-handed/axes/Colossal-Greataxe-of-Pandemonium.png",
+		"model3d": "/src/assets/img/weapons/bg/two-handed/axes/model3d/Colossal-Greataxe-of-Pandemonium.glb",
 		"objectFit": false,
 		"title": "Гигантский Топор Пандемония",
-		"description": "Декоративный эффект Уровень предмета: 1 Привязывается к отряду Двуручное Топор Урон: 1 - 3 Скорость 3.60 (0.6 ед. урона в секунду) Требуется 60-й ур. Использование: добавляет эту иллюзию для трансмогрификации в коллекцию вашего отряда. Цена продажи: 37",
-		"dmg": 1000,
-		"speed": 2.6,
-		"price": 300
+		"description": "Двуручный Топор, сокрушительная сила, проверенная веками. Рубит, сокрушает, уничтожает. Каждый взмах несет смерть. Никто не устоит перед его мощью.",
+		"stats": {
+			"general": [
+				{"value": "40", "name": "Уровень предмета"},
+				{"value": "14 - 31 (6.2 ед. урона в секунду)", "name": "Урон"},
+				{"value": 60, "name": "Требуется уровень"},
+				{"value": 3.6, "name": "Скорость"}
+			],
+			"main": [
+				{"value": "+16", "name": "к силе"},
+				{"value": "+24", "name": "к выносливости"}
+			],
+			"secondary": [
+				{"value": "+9", "name": "к скорости"},
+				{"value": "+23", "name": "к искусности"}
+			]
+		},
+		"price": 300,
+		"settings": {
+			"centerPosition": [0, -0.25, 0]
+		}
 	},
 
 	{
