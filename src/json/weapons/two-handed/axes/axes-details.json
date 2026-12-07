@@ -7850,60 +7850,123 @@
 				{"value": 3.6, "name": "Скорость"}
 			],
 			"main": [
-				{"value": "+4", "name": "к силе"},
-				{"value": "+6", "name": "к выносливости"}
+				{"value": "+7", "name": "к силе"},
+				{"value": "+10", "name": "к выносливости"}
 			],
 			"secondary": [
 				{"value": "+7", "name": "к критическому удару"},
 				{"value": "+5", "name": "к универсальности"}
 			]
 		},
-		"price": 300
+		"price": 300,
+		"settings": {
+			"cameraPosition": [0, 0, 5.5],
+			"centerPosition": [-0.05, -0.4, 0]
+		}
 	},
 
 	{
 		"id": "CrashOfTidesNormal",
-		"type": "two-handed-weapons",
+		"type": "epic",
 		"path": "",
 		"weaponType": "Двуручный Топор",
-		"label": "Эпический",
+		"label": "Эпическое",
 		"img": "/src/assets/img/weapons/bg/two-handed/axes/Crash-of-Tides-normal.png",
+		"model3d": "/src/assets/img/weapons/bg/two-handed/axes/model3d/Crash-of-Tides-normal.glb",
 		"objectFit": false,
 		"title": "Крушащая Волна",
-		"description": "Уровень предмета: 61 Становится персональным при получении Двуручное Топор Урон: 9 - 20 Скорость 3.60 (9.6 ед. урона в секунду) +13 к силе  +19 к выносливости +14 к критическому удару (0.30% на 90 ур.) +12 к универсальности (0.22% на 90 ур.) Прочность: 120 / 120 Требуется 50-й ур. Цена продажи: 31 57 79 Добывается с: Ламинария",
-		"dmg": 1000,
-		"speed": 2.6,
-		"price": 300
+		"description": "Двуручный Топор, сокрушительная сила, проверенная веками. Рубит, сокрушает, уничтожает. Каждый взмах несет смерть. Никто не устоит перед его мощью.",
+		"stats": {
+			"general": [
+				{"value": "22", "name": "Уровень предмета"},
+				{"value": "8 - 16 (3.2 ед. урона в секунду)", "name": "Урон"},
+				{"value": 50, "name": "Требуется уровень"},
+				{"value": 3.6, "name": "Скорость"}
+			],
+			"main": [
+				{"value": "+8", "name": "к силе"},
+				{"value": "+12", "name": "к выносливости"}
+			],
+			"secondary": [
+				{"value": "+8", "name": "к критическому удару"},
+				{"value": "+6", "name": "к универсальности"}
+			]
+		},
+		"price": 300,
+		"settings": {
+			"cameraPosition": [0, 0, 5.5],
+			"centerPosition": [-0.05, -0.4, 0]
+		}
 	},
 
 	{
 		"id": "CrashOfTidesHeroic",
-		"type": "two-handed-weapons",
+		"type": "epic",
 		"path": "",
 		"weaponType": "Двуручный Топор",
-		"label": "Эпический",
+		"version": "Героический",
+		"label": "Эпическое",
 		"img": "/src/assets/img/weapons/bg/two-handed/axes/Crash-of-Tides-heroic.png",
+		"model3d": "/src/assets/img/weapons/bg/two-handed/axes/model3d/Crash-of-Tides-heroic.glb",
 		"objectFit": false,
-		"title": "Крушащая Волна (Героический)",
-		"description": "Героический Уровень предмета: 62 Становится персональным при получении Двуручное Топор Урон: 9 - 20 Скорость 3.60 (9.9 ед. урона в секунду) +13 к силе +20 к выносливости +14 к критическому удару (0.30% на 90 ур.) +12 к универсальности (0.22% на 90 ур.) Прочность: 120 / 120 Требуется 50-й ур. Цена продажи: 33 12 43 Добывается с: Ламинария",
-		"dmg": 1000,
-		"speed": 2.6,
-		"price": 300
+		"title": "Крушащая Волна",
+		"description": "Двуручный Топор, сокрушительная сила, проверенная веками. Рубит, сокрушает, уничтожает. Каждый взмах несет смерть. Никто не устоит перед его мощью.",
+		"stats": {
+			"general": [
+				{"value": "24", "name": "Уровень предмета"},
+				{"value": "9 - 20 (4 ед. урона в секунду)", "name": "Урон"},
+				{"value": 50, "name": "Требуется уровень"},
+				{"value": 3.6, "name": "Скорость"}
+			],
+			"main": [
+				{"value": "+9", "name": "к силе"},
+				{"value": "+12", "name": "к выносливости"}
+			],
+			"secondary": [
+				{"value": "+10", "name": "к критическому удару"},
+				{"value": "+10", "name": "к универсальности"}
+			]
+		},
+		"price": 300,
+		"settings": {
+			"cameraPosition": [0, 0, 5.5],
+			"centerPosition": [-0.05, -0.4, 0]
+		}
 	},
 
 	{
 		"id": "CrashOfTidesMythic",
-		"type": "two-handed-weapons",
+		"type": "epic",
 		"path": "",
 		"weaponType": "Двуручный Топор",
+		"version": "Эпохальный",
 		"label": "Эпический",
 		"img": "/src/assets/img/weapons/bg/two-handed/axes/Crash-of-Tides-mythic.png",
+		"model3d": "/src/assets/img/weapons/bg/two-handed/axes/model3d/Crash-of-Tides-mythic.glb",
 		"objectFit": false,
-		"title": "Крушащая Волна (Эпохальный)",
-		"description": "Эпохальный Уровень предмета: 63 Становится персональным при получении Двуручное Топор Урон: 9 - 20 Скорость 3.60 (10 ед. урона в секунду) +14 к силе +20 к выносливости +15 к критическому удару (0.33% на 90 ур.) +12 к универсальности (0.22% на 90 ур.) Прочность: 120 / 120 Требуется 50-й ур. Цена продажи: 34 47 6 Добывается с: Ламинария",
-		"dmg": 1000,
-		"speed": 2.6,
-		"price": 300
+		"title": "Крушащая Волна",
+		"description": "Двуручный Топор, сокрушительная сила, проверенная веками. Рубит, сокрушает, уничтожает. Каждый взмах несет смерть. Никто не устоит перед его мощью.",
+		"stats": {
+			"general": [
+				{"value": "26", "name": "Уровень предмета"},
+				{"value": "10 - 22 (4.4 ед. урона в секунду)", "name": "Урон"},
+				{"value": 50, "name": "Требуется уровень"},
+				{"value": 3.6, "name": "Скорость"}
+			],
+			"main": [
+				{"value": "+12", "name": "к силе"},
+				{"value": "+15", "name": "к выносливости"}
+			],
+			"secondary": [
+				{"value": "+15", "name": "к критическому удару"},
+				{"value": "+15", "name": "к универсальности"}
+			]
+		},
+		"price": 300,
+		"settings": {
+			"cameraPosition": [0, 0, 5.5],
+			"centerPosition": [-0.05, -0.4, 0]
+		}
 	},
 
 	{
@@ -8408,17 +8471,35 @@
 
 	{
 		"id": "MawExecutionersGuillotine",
-		"type": "two-handed-weapons",
+		"type": "rare",
 		"path": "",
 		"weaponType": "Двуручный Топор",
-		"label": "Эпический",
+		"label": "Редкое",
 		"img": "/src/assets/img/weapons/bg/two-handed/axes/Maw-Executioners-Guillotine.png",
+		"model3d": "/src/assets/img/weapons/bg/two-handed/axes/model3d/Maw-Executioners-Guillotine.glb",
 		"objectFit": false,
 		"title": "Гильотина Палача из Утробы",
-		"description": "Декоративный эффект Уровень предмета: 1 Привязывается к отряду Двуручное Топор Урон: 1 - 3 Скорость 3.60 (0.6 ед. урона в секунду) Использование: добавляет эту иллюзию для трансмогрификации в коллекцию вашего отряда. Цена продажи: 28",
-		"dmg": 1000,
-		"speed": 2.6,
-		"price": 300
+		"description": "Двуручный Топор, сокрушительная сила, проверенная веками. Рубит, сокрушает, уничтожает. Каждый взмах несет смерть. Никто не устоит перед его мощью.",
+		"stats": {
+			"general": [
+				{"value": "50", "name": "Уровень предмета"},
+				{"value": "15 - 30 (6.2 ед. урона в секунду)", "name": "Урон"},
+				{"value": 3.6, "name": "Скорость"}
+			],
+			"main": [
+				{"value": "+15", "name": "к силе"},
+				{"value": "+15", "name": "к выносливости"}
+			],
+			"secondary": [
+				{"value": "+20", "name": "к критическому удару"},
+				{"value": "+20", "name": "к универсальности"}
+			]
+		},
+		"price": 300,
+		"settings": {
+			"cameraPosition": [0, 0, 5.65],
+			"centerPosition": [0, -0.3, 0]
+		}
 	},
 
 	{
