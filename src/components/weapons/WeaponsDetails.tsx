@@ -183,7 +183,7 @@ const Weapons = ()=> {
 								{weaponDetails.stats?.general?.map(({value, name}, i)=> {
 									return (
 										<div key={i} className="weapon__details__stats__top__info">
-											{name && value ? (`${name} : ${value}`) : name}
+											{name && value ? (`${name}: ${value}`) : name}
 
 										</div>
 									)}
