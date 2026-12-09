@@ -7974,90 +7974,208 @@
 		"type": "epic",
 		"path": "",
 		"weaponType": "Двуручный Топор",
-		"label": "Эпический",
+		"fraction": "Орда",
+		"label": "Эпическое",
 		"img": "/src/assets/img/weapons/bg/two-handed/axes/Corrupted-Gladiators-Decapitator-horde.png",
-		"model3d": "/src/assets/img/weapons/bg/two-handed/axes/model3d/nosite/Corrupted-Gladiators-Decapitator-horde.glb",
+		"model3d": "/src/assets/img/weapons/bg/two-handed/axes/model3d/Corrupted-Gladiators-Decapitator-horde.glb",
 		"objectFit": false,
-		"title": "Лабрисса Падшего Гладиатора (Орда)",
-		"description": "Уровень предмета: 19 Становится персональным при получении Двуручное Топор Урон: 9 - 20 Скорость 3.60 (4 ед. урона в секунду) +6 к силе +9 к выносливости +3 к критическому удару (0.07% на 90 ур.) +9 к универсальности (0.17% на 90 ур.) Прочность: 120 / 120 Расы: Орк, Нежить, Таурен, Тролль, Гоблин, Эльф крови, Пандарен, Ночнорожденный, Таурен Крутогорья, Зандалар, Вульпера, Маг'хар, Драктир, Земельник, Харанир Требуется 50-й ур. Цена продажи: 14 39",
-		"dmg": 1000,
-		"speed": 2.6,
-		"price": 300
+		"title": "Лабрисса Падшего Гладиатора",
+		"description": "Двуручный Топор, сокрушительная сила, проверенная веками. Рубит, сокрушает, уничтожает. Каждый взмах несет смерть. Никто не устоит перед его мощью.",
+		"stats": {
+			"general": [
+				{"value": "19", "name": "Уровень предмета"},
+				{"value": "9 - 20 (4 ед. урона в секунду)", "name": "Урон"},
+				{"value": 50, "name": "Требуется уровень"},
+				{"value": 3.6, "name": "Скорость"}
+			],
+			"main": [
+				{"value": "+6", "name": "к силе"},
+				{"value": "+9", "name": "к выносливости"}
+			],
+			"secondary": [
+				{"value": "+3", "name": "к критическому удару"},
+				{"value": "+9", "name": "к универсальности"}
+			]
+		},
+		"price": 300,
+		"settings": {
+			"cameraPosition": [0, 0, 5.5],
+			"centerPosition": [-0.08, -0.1, 0]
+		}
 	},
 
 	{
 		"id": "CorruptedGladiatorsDecapitatorAlliance",
-		"type": "two-handed-weapons",
+		"type": "epic",
 		"path": "",
 		"weaponType": "Двуручный Топор",
-		"label": "Эпический",
+		"fraction": "Альянс",
+		"label": "Эпическое",
 		"img": "/src/assets/img/weapons/bg/two-handed/axes/Corrupted-Gladiators-Decapitator-alliance.png",
+		"model3d": "/src/assets/img/weapons/bg/two-handed/axes/model3d/Corrupted-Gladiators-Decapitator-alliance.glb",
 		"objectFit": false,
-		"title": "Лабрисса Падшего Гладиатора (Альянс)",
-		"description": "Уровень предмета: 19 Становится персональным при получении Двуручное Топор Урон: 9 - 20 Скорость 3.60 (4 ед. урона в секунду) +6 к силе +9 к выносливости +4 к критическому удару (0.09% на 90 ур.) +8 к универсальности (0.15% на 90 ур.) Прочность: 120 / 120 Расы: Человек, Дворф, Ночной эльф, Гном, Дреней, Ворген, Пандарен, Эльф Бездны, Озаренный дреней, Култирасец, Дворф из клана Черного Железа, Механогном, Драктир, Земельник, Харанир",
-		"dmg": 1000,
-		"speed": 2.6,
-		"price": 300
+		"title": "Лабрисса Падшего Гладиатора",
+		"description": "Двуручный Топор, сокрушительная сила, проверенная веками. Рубит, сокрушает, уничтожает. Каждый взмах несет смерть. Никто не устоит перед его мощью.",
+		"stats": {
+			"general": [
+				{"value": "19", "name": "Уровень предмета"},
+				{"value": "9 - 20 (4 ед. урона в секунду)", "name": "Урон"},
+				{"value": 50, "name": "Требуется уровень"},
+				{"value": 3.6, "name": "Скорость"}
+			],
+			"main": [
+				{"value": "+6", "name": "к силе"},
+				{"value": "+9", "name": "к выносливости"}
+			],
+			"secondary": [
+				{"value": "+3", "name": "к критическому удару"},
+				{"value": "+9", "name": "к универсальности"}
+			]
+		},
+		"price": 300,
+		"settings": {
+			"cameraPosition": [0, 0, 5.5],
+			"centerPosition": [-0.08, -0.1, 0]
+		}
 	},
 
 	{
 		"id": "SkshuulVazRaidFinder",
-		"type": "two-handed-weapons",
+		"type": "epic",
 		"path": "",
 		"weaponType": "Двуручный Топор",
-		"label": "Эпический",
+		"version": "Поиск Рейда",
+		"label": "Эпическое",
 		"img": "/src/assets/img/weapons/bg/two-handed/axes/Skshuul-Vaz-raid-finder.png",
+		"model3d": "/src/assets/img/weapons/bg/two-handed/axes/model3d/Skshuul-Vaz-raid-finder.glb",
 		"objectFit": false,
-		"title": "Ск'шуул Ваз (Поиск Рейда)",
-		"description": "Поиск рейда Уровень предмета: 64 Становится персональным при получении Двуручное Топор Урон: 11 - 24 Скорость 3.60 (10.4 ед. урона в секунду) +14 к силе +21 к выносливости +13 к скорости (0.30% на 90 ур.) +14 к искусности (0.30% на 90 ур.) Прочность: 120 / 120 Требуется 50-й ур. Цена продажи: 35 97 Добывается с: Маут Вероятность получения: 9.57%",
-		"dmg": 1000,
-		"speed": 2.6,
-		"price": 300
+		"title": "Ск'шуул Ваз",
+		"description": "Двуручный Топор, сокрушительная сила, проверенная веками. Рубит, сокрушает, уничтожает. Каждый взмах несет смерть. Никто не устоит перед его мощью.",
+		"stats": {
+			"general": [
+				{"value": "20", "name": "Уровень предмета"},
+				{"value": "9 - 20 (4 ед. урона в секунду)", "name": "Урон"},
+				{"value": 50, "name": "Требуется уровень"},
+				{"value": 3.6, "name": "Скорость"}
+			],
+			"main": [
+				{"value": "+7", "name": "к силе"},
+				{"value": "+8", "name": "к выносливости"}
+			],
+			"secondary": [
+				{"value": "+6", "name": "к скорости"},
+				{"value": "+7", "name": "к искусности"}
+			]
+		},
+		"price": 300,
+		"settings": {
+			"cameraPosition": [0, 0, 5.5],
+			"centerPosition": [-0.08, -0.1, 0]
+		}
 	},
 
 	{
 		"id": "SkshuulVazNormal",
-		"type": "two-handed-weapons",
+		"type": "epic",
 		"path": "",
 		"weaponType": "Двуручный Топор",
-		"label": "Эпический",
+		"label": "Эпическое",
 		"img": "/src/assets/img/weapons/bg/two-handed/axes/Skshuul-Vaz-normal.png",
+		"model3d": "/src/assets/img/weapons/bg/two-handed/axes/model3d/Skshuul-Vaz-normal.glb",
 		"objectFit": false,
 		"title": "Ск'шуул Ваз",
-		"description": "Уровень предмета: 65 Становится персональным при получении Двуручное Топор Урон: 11 - 24 Скорость 3.60 (10.7 ед. урона в секунду) +14 к силе +21 к выносливости +14 к скорости (0.32% на 90 ур.) +15 к искусности (0.33% на 90 ур.) Прочность: 120 / 120 Требуется 50-й ур. Цена продажи: 36 43 27 Добывается с: Маут Вероятность получения: 9.57%",
-		"dmg": 1000,
-		"speed": 2.6,
-		"price": 300
+		"description": "Двуручный Топор, сокрушительная сила, проверенная веками. Рубит, сокрушает, уничтожает. Каждый взмах несет смерть. Никто не устоит перед его мощью.",
+		"stats": {
+			"general": [
+				{"value": "22", "name": "Уровень предмета"},
+				{"value": "10 - 22 (4.4 ед. урона в секунду)", "name": "Урон"},
+				{"value": 50, "name": "Требуется уровень"},
+				{"value": 3.6, "name": "Скорость"}
+			],
+			"main": [
+				{"value": "+8", "name": "к силе"},
+				{"value": "+9", "name": "к выносливости"}
+			],
+			"secondary": [
+				{"value": "+7", "name": "к скорости"},
+				{"value": "+8", "name": "к искусности"}
+			]
+		},
+		"price": 300,
+		"settings": {
+			"cameraPosition": [0, 0, 5.5],
+			"centerPosition": [-0.08, -0.1, 0]
+		}
 	},
 
 	{
 		"id": "SkshuulVazHeroic",
-		"type": "two-handed-weapons",
+		"type": "epic",
 		"path": "",
 		"weaponType": "Двуручный Топор",
-		"label": "Эпический",
+		"version": "Героический",
+		"label": "Эпическое",
 		"img": "/src/assets/img/weapons/bg/two-handed/axes/Skshuul-Vaz-heroic.png",
+		"model3d": "/src/assets/img/weapons/bg/two-handed/axes/model3d/Skshuul-Vaz-heroic.glb",
 		"objectFit": false,
-		"title": "Ск'шуул Ваз (Героический)",
-		"description": "Героический Уровень предмета: 66 Становится персональным при получении Двуручное Топор Урон: 11 - 24 Скорость 3.60 (10.8 ед. урона в секунду) +15 к силе +22 к выносливости +14 к скорости (0.32% на 90 ур.) +15 к искусности (0.33% на 90 ур.) Прочность: 120 / 120 Требуется 50-й ур. Цена продажи: 38 21 69 Добывается с: Маут Вероятность получения: 9.57%",
-		"dmg": 1000,
-		"speed": 2.6,
-		"price": 300
+		"title": "Ск'шуул Ваз",
+		"description": "Двуручный Топор, сокрушительная сила, проверенная веками. Рубит, сокрушает, уничтожает. Каждый взмах несет смерть. Никто не устоит перед его мощью.",
+		"stats": {
+			"general": [
+				{"value": "24", "name": "Уровень предмета"},
+				{"value": "12 - 24 (5 ед. урона в секунду)", "name": "Урон"},
+				{"value": 50, "name": "Требуется уровень"},
+				{"value": 3.6, "name": "Скорость"}
+			],
+			"main": [
+				{"value": "+9", "name": "к силе"},
+				{"value": "+10", "name": "к выносливости"}
+			],
+			"secondary": [
+				{"value": "+8", "name": "к скорости"},
+				{"value": "+10", "name": "к искусности"}
+			]
+		},
+		"price": 300,
+		"settings": {
+			"cameraPosition": [0, 0, 5.5],
+			"centerPosition": [-0.08, -0.1, 0]
+		}
 	},
 
 	{
 		"id": "SkshuulVazMythic",
-		"type": "two-handed-weapons",
+		"type": "epic",
 		"path": "",
 		"weaponType": "Двуручный Топор",
-		"label": "Эпический",
+		"version": "Эпохальный",
+		"label": "Эпическое",
 		"img": "/src/assets/img/weapons/bg/two-handed/axes/Skshuul-Vaz-mythic.png",
+		"model3d": "/src/assets/img/weapons/bg/two-handed/axes/model3d/Skshuul-Vaz-mythic.glb",
 		"objectFit": false,
-		"title": "Ск'шуул Ваз (Эпохальный)",
-		"description": "Эпохальный Уровень предмета: 67 Становится персональным при получении Двуручное Топор Урон: 11 - 24 Скорость 3.60 (11.1 ед. урона в секунду) +15 к силе +22 к выносливости +14 к скорости (0.32% на 90 ур.) +15 к искусности (0.33% на 90 ур.) Прочность: 120 / 120 Требуется 50-й ур. Цена продажи: 39 77 2 Добывается с: Маут Вероятность получения: 9.57%",
-		"dmg": 1000,
-		"speed": 2.6,
-		"price": 300
+		"title": "Ск'шуул Ваз",
+		"description": "Двуручный Топор, сокрушительная сила, проверенная веками. Рубит, сокрушает, уничтожает. Каждый взмах несет смерть. Никто не устоит перед его мощью.",
+		"stats": {
+			"general": [
+				{"value": "26", "name": "Уровень предмета"},
+				{"value": "14 - 26 (5.5 ед. урона в секунду)", "name": "Урон"},
+				{"value": 50, "name": "Требуется уровень"},
+				{"value": 3.6, "name": "Скорость"}
+			],
+			"main": [
+				{"value": "+10", "name": "к силе"},
+				{"value": "+12", "name": "к выносливости"}
+			],
+			"secondary": [
+				{"value": "+15", "name": "к скорости"},
+				{"value": "+15", "name": "к искусности"}
+			]
+		},
+		"price": 300,
+		"settings": {
+			"cameraPosition": [0, 0, 5.5],
+			"centerPosition": [-0.08, -0.1, 0]
+		}
 	},
 
 	{
@@ -8107,77 +8225,167 @@
 
 	{
 		"id": "KorthianProtectorsGreataxe",
-		"type": "two-handed-weapons",
+		"type": "rare",
 		"path": "",
 		"weaponType": "Двуручный Топор",
-		"label": "Эпический",
+		"label": "Редкое",
 		"img": "/src/assets/img/weapons/bg/two-handed/axes/Korthian-Protectors-Greataxe.png",
+		"model3d": "/src/assets/img/weapons/bg/two-handed/axes/model3d/Korthian-Protectors-Greataxe.glb",
 		"objectFit": false,
 		"title": "Большой Топор Кортийского Смотрителя",
-		"description": "Уровень предмета: 44 Становится персональным при получении Двуручное Топор Урон: 15 - 33 Скорость 3.60 (6.7 ед. урона в секунду) +9 к силе +14 к выносливости +8 к критическому удару (0.17% на 90 ур.) +10 к универсальности (0.19% на 90 ур.) Прочность: 120 / 120 Требуется 60-й ур. Цена продажи: 75 62 51",
-		"dmg": 1000,
-		"speed": 2.6,
-		"price": 300
+		"description": "Двуручный Топор, сокрушительная сила, проверенная веками. Рубит, сокрушает, уничтожает. Каждый взмах несет смерть. Никто не устоит перед его мощью.",
+		"stats": {
+			"general": [
+				{"value": "44", "name": "Уровень предмета"},
+				{"value": "15 - 33 (6.7 ед. урона в секунду)", "name": "Урон"},
+				{"value": 60, "name": "Требуется уровень"},
+				{"value": 3.6, "name": "Скорость"}
+			],
+			"main": [
+				{"value": "+9", "name": "к силе"},
+				{"value": "+14", "name": "к выносливости"}
+			],
+			"secondary": [
+				{"value": "+8", "name": "к критическому удару"},
+				{"value": "+10", "name": "к универсальности"}
+			]
+		},
+		"price": 300,
+		"settings": {
+			"cameraPosition": [0, 0, 4.1]
+		}
 	},
 
 	{
 		"id": "MawswornReavesGreataxe",
-		"type": "two-handed-weapons",
+		"type": "common",
 		"path": "",
 		"weaponType": "Двуручный Топор",
-		"label": "Эпический",
+		"label": "Необычное",
 		"img": "/src/assets/img/weapons/bg/two-handed/axes/Mawsworn-Reaves-Greataxe.png",
+		"model3d": "/src/assets/img/weapons/bg/two-handed/axes/model3d/Mawsworn-Reaves-Greataxe.glb",
 		"objectFit": false,
 		"title": "Большой Топор Верного Утробе Разорителя",
-		"description": "Уровень предмета: 38 Становится персональным при надевании Двуручное Топор Урон: 15 - 33 Скорость 3.60 (6.1 ед. урона в секунду) +8 к силе +12 к выносливости Прочность: 85 / 85 Требуется 60-й ур. Цена продажи: 1 93 20",
-		"dmg": 1000,
-		"speed": 2.6,
-		"price": 300
+		"description": "Двуручный Топор, сокрушительная сила, проверенная веками. Рубит, сокрушает, уничтожает. Каждый взмах несет смерть. Никто не устоит перед его мощью.",
+		"stats": {
+			"general": [
+				{"value": "44", "name": "Уровень предмета"},
+				{"value": "15 - 33 (6.7 ед. урона в секунду)", "name": "Урон"},
+				{"value": 60, "name": "Требуется уровень"},
+				{"value": 3.6, "name": "Скорость"}
+			],
+			"main": [
+				{"value": "+9", "name": "к силе"},
+				{"value": "+14", "name": "к выносливости"}
+			],
+			"secondary": [
+				{"value": "+10", "name": "к критическому удару"},
+				{"value": "+8", "name": "к универсальности"}
+			]
+		},
+		"price": 300,
+		"settings": {
+			"cameraPosition": [0, 0, 4.1]
+		}
 	},
 
 	{
 		"id": "DessiasDecimatingDecapitator",
-		"type": "two-handed-weapons",
+		"type": "rare",
 		"path": "",
 		"weaponType": "Двуручный Топор",
-		"label": "Эпический",
+		"label": "Редкое",
 		"img": "/src/assets/img/weapons/bg/two-handed/axes/Dessias-Decimating-Decapitator.png",
+		"model3d": "/src/assets/img/weapons/bg/two-handed/axes/model3d/Dessias-Decimating-Decapitator.glb",
 		"objectFit": false,
 		"title": "Неудержимый Обезглавливатель Дессии",
-		"description": "Уровень предмета: 37 Становится персональным при получении Двуручное Топор Урон: 14 - 29 Скорость 3.60 (6.0 ед. урона в секунду) +8 к силе +12 к выносливости +10 к критическому удару (0.22% на 90 ур.) +6 к искусности (0.13% на 90 ур.) Прочность: 120 / 120 Требуется 60-й ур. Цена продажи: 76 94 27 Добывается с: Дессия Обезглавливательница Вероятность получения: 5.21%",
-		"dmg": 1000,
-		"speed": 2.6,
-		"price": 300
+		"description": "Двуручный Топор, сокрушительная сила, проверенная веками. Рубит, сокрушает, уничтожает. Каждый взмах несет смерть. Никто не устоит перед его мощью.",
+		"stats": {
+			"general": [
+				{"value": "37", "name": "Уровень предмета"},
+				{"value": "14 - 29 (6 ед. урона в секунду)", "name": "Урон"},
+				{"value": 60, "name": "Требуется уровень"},
+				{"value": 3.6, "name": "Скорость"}
+			],
+			"main": [
+				{"value": "+8", "name": "к силе"},
+				{"value": "+12", "name": "к выносливости"}
+			],
+			"secondary": [
+				{"value": "+10", "name": "к критическому удару"},
+				{"value": "+6", "name": "к искусности"}
+			]
+		},
+		"price": 300,
+		"settings": {
+			"cameraPosition": [0, 0, 4.1]
+		}
 	},
 
 	{
 		"id": "UnchainedAspirantsGreataxe",
-		"type": "two-handed-weapons",
+		"type": "rare",
 		"path": "",
 		"weaponType": "Двуручный Топор",
-		"label": "Эпический",
+		"label": "Редкое",
 		"img": "/src/assets/img/weapons/bg/two-handed/axes/Unchained-Aspirants-Greataxe.png",
+		"model3d": "/src/assets/img/weapons/bg/two-handed/axes/model3d/Unchained-Aspirants-Greataxe.glb",
 		"objectFit": false,
 		"title": "Большой Топор Освобожденного Претендента",
-		"description": "Уровень предмета: 37 Становится персональным при получении Двуручное Топор Урон: 14 - 29 Скорость 3.60 (6.0 ед. урона в секунду) +8 к силе +12 к выносливости +6 к критическому удару (0.13% на 90 ур.) +10 к универсальности (0.19% на 90 ур.) Прочность: 100 / 100 Требуется 60-й ур. Цена продажи: 74 30 17",
-		"dmg": 1000,
-		"speed": 2.6,
-		"price": 300
+		"description": "Двуручный Топор, сокрушительная сила, проверенная веками. Рубит, сокрушает, уничтожает. Каждый взмах несет смерть. Никто не устоит перед его мощью.",
+		"stats": {
+			"general": [
+				{"value": "37", "name": "Уровень предмета"},
+				{"value": "14 - 29 (6 ед. урона в секунду)", "name": "Урон"},
+				{"value": 60, "name": "Требуется уровень"},
+				{"value": 3.6, "name": "Скорость"}
+			],
+			"main": [
+				{"value": "+8", "name": "к силе"},
+				{"value": "+12", "name": "к выносливости"}
+			],
+			"secondary": [
+				{"value": "+6", "name": "к критическому удару"},
+				{"value": "+10", "name": "к универсальности"}
+			]
+		},
+		"price": 300,
+		"settings": {
+			"cameraPosition": [0, 0, 4.1]
+		}
 	},
 
 	{
 		"id": "KazjsStygianSplitter",
-		"type": "two-handed-weapons",
+		"type": "rare",
 		"path": "",
 		"weaponType": "Двуручный Топор",
-		"label": "Эпический",
+		"label": "Редкое",
 		"img": "/src/assets/img/weapons/bg/two-handed/axes/Kazjs-Stygian-Splitter.png",
+		"model3d": "/src/assets/img/weapons/bg/two-handed/axes/model3d/Kazjs-Stygian-Splitter.glb",
 		"objectFit": false,
 		"title": "Стигийский Раскалыватель Кажа",
-		"description": "Уровень предмета: 44 Становится персональным при получении Двуручное Топор Урон: 15 - 33 Скорость 3.60 (6.7 ед. урона в секунду) +9 к силе +14 к выносливости +11 к универсальности (0.20% на 90 ур.) +7 к искусности (0.15% на 90 ур.) Прочность: 120 / 120 Требуется 60-й ур. Цена продажи: 75 62 51 Добывается с: Каж Часовой Вероятность получения: 3.27%",
-		"dmg": 1000,
-		"speed": 2.6,
-		"price": 300
+		"description": "Двуручный Топор, сокрушительная сила, проверенная веками. Рубит, сокрушает, уничтожает. Каждый взмах несет смерть. Никто не устоит перед его мощью.",
+		"stats": {
+			"general": [
+				{"value": "44", "name": "Уровень предмета"},
+				{"value": "15 - 33 (6.7 ед. урона в секунду)", "name": "Урон"},
+				{"value": 60, "name": "Требуется уровень"},
+				{"value": 3.6, "name": "Скорость"}
+			],
+			"main": [
+				{"value": "+9", "name": "к силе"},
+				{"value": "+14", "name": "к выносливости"}
+			],
+			"secondary": [
+				{"value": "+11", "name": "к универсальности"},
+				{"value": "+7", "name": "к искусности"}
+			]
+		},
+		"price": 300,
+		"settings": {
+			"cameraPosition": [0, 0, 4.1]
+		}
 	},
 
 	{
