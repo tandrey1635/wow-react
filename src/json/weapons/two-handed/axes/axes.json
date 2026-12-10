@@ -2541,6 +2541,17 @@
 	},
 
 	{
+		"id": "HellrenderNormalRecolor",
+		"type": "weapons",
+		"path": "HellrenderNormalRecolor",
+		"img": "/src/assets/img/weapons/bg/two-handed/axes/Hellrender-normal-recolor.png",
+		"objectFit": true,
+		"title": "Рассекатель Преисподней из Другого Мира",
+		"description": "Двуручный Топор, сокрушительная сила, проверенная веками. Рубит, сокрушает, уничтожает. Каждый взмах несет смерть. Никто не устоит перед его мощью.",
+		"price": 300
+	},
+
+	{
 		"id": "HellrenderHeroic",
 		"type": "weapons",
 		"path": "HellrenderHeroic",

@@ -3807,8 +3807,7 @@
 		},
 		"price": 300,
 		"settings": {
-			"cameraPosition": [0, 0, 4.6],
-			"centerPosition": [0, -0.2, 0]
+			"cameraPosition": [0, 0, 4.6]
 		}
 	},
 
@@ -3847,8 +3846,7 @@
 		},
 		"price": 300,
 		"settings": {
-			"cameraPosition": [0, 0, 4.6],
-			"centerPosition": [0, -0.2, 0]
+			"cameraPosition": [0, 0, 4.6]
 		}
 	},
 
@@ -3886,8 +3884,7 @@
 		},
 		"price": 300,
 		"settings": {
-			"cameraPosition": [0, 0, 4.6],
-			"centerPosition": [0, -0.2, 0]
+			"cameraPosition": [0, 0, 4.6]
 		}
 	},
 
@@ -3926,8 +3923,7 @@
 		},
 		"price": 300,
 		"settings": {
-			"cameraPosition": [0, 0, 4.6],
-			"centerPosition": [0, -0.2, 0]
+			"cameraPosition": [0, 0, 4.6]
 		}
 	},
 
@@ -4930,8 +4926,7 @@
 		},
 		"price": 300,
 		"settings": {
-			"cameraPosition": [0, 0, 4.25],
-			"centerPosition": [0, -0.2, 0]
+			"cameraPosition": [0, 0, 4.25]
 		}
 	},
 
@@ -4967,8 +4962,7 @@
 		},
 		"price": 300,
 		"settings": {
-			"cameraPosition": [0, 0, 4.25],
-			"centerPosition": [0, -0.2, 0]
+			"cameraPosition": [0, 0, 4.25]
 		}
 	},
 
@@ -5004,8 +4998,7 @@
 		},
 		"price": 300,
 		"settings": {
-			"cameraPosition": [0, 0, 4.25],
-			"centerPosition": [0, -0.2, 0]
+			"cameraPosition": [0, 0, 4.25]
 		}
 	},
 
@@ -5038,8 +5031,7 @@
 		},
 		"price": 300,
 		"settings": {
-			"cameraPosition": [0, 0, 4.25],
-			"centerPosition": [0, -0.2, 0]
+			"cameraPosition": [0, 0, 4.25]
 		}
 	},
 
@@ -7627,44 +7619,120 @@
 		"type": "epic",
 		"path": "",
 		"weaponType": "Двуручный Топор",
-		"label": "Эпический",
+		"label": "Эпическое",
 		"img": "/src/assets/img/weapons/bg/two-handed/axes/Hellrender-normal.png",
-		"model3d": "/src/assets/img/weapons/bg/two-handed/axes/model3d/nosite/Iron-Horde-Waraxe.glb",
+		"model3d": "/src/assets/img/weapons/bg/two-handed/axes/model3d/Hellrender-normal.glb",
 		"objectFit": false,
 		"title": "Рассекатель Преисподней",
-		"description": "Уровень предмета: 50 Становится персональным при получении Двуручное Топор Урон: 7 - 16 Скорость 3.60 (7.5 ед. урона в секунду) +10 к силе +15 к выносливости +13 к критическому удару (0.28% на 90 ур.) +8 к искусности (0.17% на 90 ур.) Прочность: 120 / 120 Требуется 40-й ур. Цена продажи: 8 47 9",
-		"dmg": 1000,
-		"speed": 2.6,
+		"description": "Двуручный Топор, сокрушительная сила, проверенная веками. Рубит, сокрушает, уничтожает. Каждый взмах несет смерть. Никто не устоит перед его мощью.",
+		"stats": {
+			"general": [
+				{"value": "18", "name": "Уровень предмета"},
+				{"value": "7 - 16 (3.2 ед. урона в секунду)", "name": "Урон"},
+				{"value": 40, "name": "Требуется уровень"},
+				{"value": 3.6, "name": "Скорость"}
+			],
+			"main": [
+				{"value": "+9", "name": "к силе"},
+				{"value": "+12", "name": "к выносливости"}
+			],
+			"secondary": [
+				{"value": "+12", "name": "к критическому удару"},
+				{"value": "+6", "name": "к искусности"}
+			]
+		},
+		"price": 300
+	},
+
+	{
+		"id": "HellrenderNormalRecolor",
+		"type": "epic",
+		"path": "",
+		"weaponType": "Двуручный Топор",
+		"label": "Эпическое",
+		"img": "/src/assets/img/weapons/bg/two-handed/axes/Hellrender-normal-recolor.png",
+		"model3d": "/src/assets/img/weapons/bg/two-handed/axes/model3d/Hellrender-normal-recolor.glb",
+		"objectFit": false,
+		"title": "Рассекатель Преисподней из Другого Мира",
+		"description": "Двуручный Топор, сокрушительная сила, проверенная веками. Рубит, сокрушает, уничтожает. Каждый взмах несет смерть. Никто не устоит перед его мощью.",
+		"stats": {
+			"general": [
+				{"value": "18", "name": "Уровень предмета"},
+				{"value": "7 - 16 (3.2 ед. урона в секунду)", "name": "Урон"},
+				{"value": 40, "name": "Требуется уровень"},
+				{"value": 3.6, "name": "Скорость"}
+			],
+			"main": [
+				{"value": "+9", "name": "к силе"},
+				{"value": "+12", "name": "к выносливости"}
+			],
+			"secondary": [
+				{"value": "+12", "name": "к критическому удару"},
+				{"value": "+6", "name": "к искусности"}
+			]
+		},
 		"price": 300
 	},
 
 	{
 		"id": "HellrenderHeroic",
-		"type": "two-handed-weapons",
+		"type": "epic",
 		"path": "",
 		"weaponType": "Двуручный Топор",
-		"label": "Эпический",
+		"version": "Героический",
+		"label": "Эпическое",
 		"img": "/src/assets/img/weapons/bg/two-handed/axes/Hellrender-heroic.png",
+		"model3d": "/src/assets/img/weapons/bg/two-handed/axes/model3d/Hellrender-heroic.glb",
 		"objectFit": false,
-		"title": "Рассекатель Преисподней (Героический)",
-		"description": "Героический Уровень предмета: 52 Становится персональным при получении Двуручное Топор Урон: 7 - 16 Скорость 3.60 (7.9 ед. урона в секунду) +11 к силе +16 к выносливости +13 к критическому удару (0.28% на 90 ур.) +8 к искусности (0.17% на 90 ур.) Прочность: 120 / 120 Требуется 40-й ур. Цена продажи: 11 83 73",
-		"dmg": 1000,
-		"speed": 2.6,
+		"title": "Рассекатель Преисподней",
+		"description": "Двуручный Топор, сокрушительная сила, проверенная веками. Рубит, сокрушает, уничтожает. Каждый взмах несет смерть. Никто не устоит перед его мощью.",
+		"stats": {
+			"general": [
+				{"value": "20", "name": "Уровень предмета"},
+				{"value": "8 - 18 (3.6 ед. урона в секунду)", "name": "Урон"},
+				{"value": 40, "name": "Требуется уровень"},
+				{"value": 3.6, "name": "Скорость"}
+			],
+			"main": [
+				{"value": "+10", "name": "к силе"},
+				{"value": "+14", "name": "к выносливости"}
+			],
+			"secondary": [
+				{"value": "+14", "name": "к критическому удару"},
+				{"value": "+8", "name": "к искусности"}
+			]
+		},
 		"price": 300
 	},
 
 	{
 		"id": "HellrenderMythic",
-		"type": "two-handed-weapons",
+		"type": "epic",
 		"path": "",
 		"weaponType": "Двуручный Топор",
-		"label": "Эпический",
+		"version": "Эпохальный",
+		"label": "Эпическое",
 		"img": "/src/assets/img/weapons/bg/two-handed/axes/Hellrender-mythic.png",
+		"model3d": "/src/assets/img/weapons/bg/two-handed/axes/model3d/Hellrender-mythic.glb",
 		"objectFit": false,
-		"title": "Рассекатель Преисподней (Эпохальный)",
-		"description": "Эпохальный Уровень предмета: 53 Становится персональным при получении Двуручное Топор Урон: 7 - 16 Скорость 3.60 (7.9 ед. урона в секунду) +11 к силе +16 к выносливости +14 к критическому удару (0.30% на 90 ур.) +8 к искусности (0.17% на 90 ур.)Прочность: 120 / 120 Требуется 40-й ур. Цена продажи: 14 55 10",
-		"dmg": 1000,
-		"speed": 2.6,
+		"title": "Рассекатель Преисподней",
+		"description": "Двуручный Топор, сокрушительная сила, проверенная веками. Рубит, сокрушает, уничтожает. Каждый взмах несет смерть. Никто не устоит перед его мощью.",
+		"stats": {
+			"general": [
+				{"value": "22", "name": "Уровень предмета"},
+				{"value": "9 - 20 (4 ед. урона в секунду)", "name": "Урон"},
+				{"value": 40, "name": "Требуется уровень"},
+				{"value": 3.6, "name": "Скорость"}
+			],
+			"main": [
+				{"value": "+14", "name": "к силе"},
+				{"value": "+16", "name": "к выносливости"}
+			],
+			"secondary": [
+				{"value": "+15", "name": "к критическому удару"},
+				{"value": "+12", "name": "к искусности"}
+			]
+		},
 		"price": 300
 	},
 
@@ -8742,92 +8810,200 @@
 
 	{
 		"id": "ValdrakkenGuardsSkullsplitter",
-		"type": "two-handed-weapons",
+		"type": "rare",
 		"path": "",
 		"weaponType": "Двуручный Топор",
-		"label": "Эпический",
+		"label": "Редкое",
 		"img": "/src/assets/img/weapons/bg/two-handed/axes/Valdrakken-Guards-Skullsplitter.png",
+		"model3d": "/src/assets/img/weapons/bg/two-handed/axes/model3d/Valdrakken-Guards-Skullsplitter.glb",
 		"objectFit": false,
 		"title": "Головоруб Стражи Вальдраккена",
-		"description": "Декоративный эффект Уровень предмета: 1 Привязывается к отряду Двуручное Топор Урон: 1 - 3 Скорость 3.60 (0.6 ед. урона в секунду) Прочность: 30 / 30 Требуется уровень известности 29 у союза Вальдраккена. Требуется 29-й уровень известности в союзе Вальдраккена. Использование: добавляет эту иллюзию для трансмогрификации в коллекцию вашего отряда. Цена продажи: 1",
-		"dmg": 1000,
-		"speed": 2.6,
-		"price": 300
+		"description": "Двуручный Топор, сокрушительная сила, проверенная веками. Рубит, сокрушает, уничтожает. Каждый взмах несет смерть. Никто не устоит перед его мощью.",
+		"stats": {
+			"general": [
+				{"value": "53", "name": "Уровень предмета"},
+				{"value": "18 - 39 (7.9 ед. урона в секунду)", "name": "Урон"},
+				{"value": 58, "name": "Требуется уровень"},
+				{"value": 3.6, "name": "Скорость"}
+			],
+			"main": [
+				{"value": "+11", "name": "к силе"},
+				{"value": "+16", "name": "к выносливости"}
+			],
+			"secondary": [
+				{"value": "+8", "name": "к критическому удару"},
+				{"value": "+14", "name": "к скорости "}
+			]
+		},
+		"price": 300,
+		"settings": {
+			"cameraPosition": [0, 0, 5.2]
+		}
 	},
 
 	{
 		"id": "BackdraftCleaver",
-		"type": "two-handed-weapons",
+		"type": "rare",
 		"path": "",
 		"weaponType": "Двуручный Топор",
-		"label": "Эпический",
+		"label": "Редкое",
 		"img": "/src/assets/img/weapons/bg/two-handed/axes/Backdraft-Cleaver.png",
+		"model3d": "/src/assets/img/weapons/bg/two-handed/axes/model3d/Backdraft-Cleaver.glb",
 		"objectFit": false,
 		"title": "Колун Обратного Потока",
-		"description": "Уровень предмета: 53 Становится персональным при получении Двуручное Топор Урон: 18 - 39 Скорость 3.60 (7.9 ед. урона в секунду) +11 к ловкости +16 к выносливости +8 к критическому удару (0.17% на 90 ур.) +14 к скорости (0.32% на 90 ур.) Прочность: 120 / 120 Требуется 58-й ур. Цена продажи: 77 33 9",
-		"dmg": 1000,
-		"speed": 2.6,
-		"price": 300
+		"description": "Двуручный Топор, сокрушительная сила, проверенная веками. Рубит, сокрушает, уничтожает. Каждый взмах несет смерть. Никто не устоит перед его мощью.",
+		"stats": {
+			"general": [
+				{"value": "53", "name": "Уровень предмета"},
+				{"value": "18 - 39 (7.9 ед. урона в секунду)", "name": "Урон"},
+				{"value": 58, "name": "Требуется уровень"},
+				{"value": 3.6, "name": "Скорость"}
+			],
+			"main": [
+				{"value": "+11", "name": "к силе"},
+				{"value": "+16", "name": "к выносливости"}
+			],
+			"secondary": [
+				{"value": "+8", "name": "к критическому удару"},
+				{"value": "+14", "name": "к скорости "}
+			]
+		},
+		"price": 300,
+		"settings": {
+			"cameraPosition": [0, 0, 5.2]
+		}
 	},
 
 	{
 		"id": "ValdrakkenBladewingDecapitator",
-		"type": "two-handed-weapons",
+		"type": "rare",
 		"path": "",
 		"weaponType": "Двуручный Топор",
-		"label": "Эпический",
+		"label": "Редкое",
 		"img": "/src/assets/img/weapons/bg/two-handed/axes/Valdrakken-Bladewing-Decapitator.png",
+		"model3d": "/src/assets/img/weapons/bg/two-handed/axes/model3d/Valdrakken-Bladewing-Decapitator.glb",
 		"objectFit": false,
 		"title": "Лабрисса Вальдраккенского Острокрыла",
-		"description": "Декоративный эффект Уровень предмета: 1 Привязывается к отряду Двуручное Топор Урон: 1 - 3 Скорость 3.60 (0.6 ед. урона в секунду) Прочность: 30 / 30 Требуется 29-й уровень известности в союзе Вальдраккена. Использование: добавляет эту иллюзию для трансмогрификации в коллекцию вашего отряда. Цена продажи: 1",
-		"dmg": 1000,
-		"speed": 2.6,
-		"price": 300
+		"description": "Двуручный Топор, сокрушительная сила, проверенная веками. Рубит, сокрушает, уничтожает. Каждый взмах несет смерть. Никто не устоит перед его мощью.",
+		"stats": {
+			"general": [
+				{"value": "53", "name": "Уровень предмета"},
+				{"value": "18 - 39 (7.9 ед. урона в секунду)", "name": "Урон"},
+				{"value": 58, "name": "Требуется уровень"},
+				{"value": 3.6, "name": "Скорость"}
+			],
+			"main": [
+				{"value": "+11", "name": "к силе"},
+				{"value": "+16", "name": "к выносливости"}
+			],
+			"secondary": [
+				{"value": "+8", "name": "к критическому удару"},
+				{"value": "+14", "name": "к скорости "}
+			]
+		},
+		"price": 300,
+		"settings": {
+			"cameraPosition": [0, 0, 5.2]
+		}
 	},
 
 	{
 		"id": "ObsidianGuardsSkullsplitter",
-		"type": "two-handed-weapons",
+			"type": "rare",
 		"path": "",
 		"weaponType": "Двуручный Топор",
-		"label": "Эпический",
+		"label": "Редкое",
 		"img": "/src/assets/img/weapons/bg/two-handed/axes/Obsidian-Guards-Skullsplitter.png",
+		"model3d": "/src/assets/img/weapons/bg/two-handed/axes/model3d/Obsidian-Guards-Skullsplitter.glb",
 		"objectFit": false,
 		"title": "Головоруб Обсидиановой Стражи",
-		"description": "Декоративный эффект Уровень предмета: 1 Привязывается к отряду Двуручное Топор Урон: 1 - 3 Скорость 3.60 (0.6 ед. урона в секунду) Прочность: 30 / 30 Сабеллиан должен считать вас Клыком. Использование: добавляет эту иллюзию для трансмогрификации в коллекцию вашего отряда. Цена продажи: 1",
-		"dmg": 1000,
-		"speed": 2.6,
-		"price": 300
+		"description": "Двуручный Топор, сокрушительная сила, проверенная веками. Рубит, сокрушает, уничтожает. Каждый взмах несет смерть. Никто не устоит перед его мощью.",
+		"stats": {
+			"general": [
+				{"value": "53", "name": "Уровень предмета"},
+				{"value": "18 - 39 (7.9 ед. урона в секунду)", "name": "Урон"},
+				{"value": 58, "name": "Требуется уровень"},
+				{"value": 3.6, "name": "Скорость"}
+			],
+			"main": [
+				{"value": "+11", "name": "к силе"},
+				{"value": "+16", "name": "к выносливости"}
+			],
+			"secondary": [
+				{"value": "+8", "name": "к критическому удару"},
+				{"value": "+14", "name": "к скорости "}
+			]
+		},
+		"price": 300,
+		"settings": {
+			"cameraPosition": [0, 0, 5.2]
+		}
 	},
 
 	{
 		"id": "DevastatingDrakonidWaraxe",
-		"type": "two-handed-weapons",
+		"type": "rare",
 		"path": "",
 		"weaponType": "Двуручный Топор",
-		"label": "Эпический",
+		"label": "Редкое",
 		"img": "/src/assets/img/weapons/bg/two-handed/axes/Devastating-Drakonid-Waraxe.png",
+		"model3d": "/src/assets/img/weapons/bg/two-handed/axes/model3d/Devastating-Drakonid-Waraxe.glb",
 		"objectFit": false,
 		"title": "Сокрушающий Боевой Топор Драконида",
-		"description": "Декоративный эффект Уровень предмета: 1 Становится персональным при надевании Двуручное Топор Урон: 1 - 3 Скорость 3.60 (0.6 ед. урона в секунду) Прочность: 30 / 30 Требуется 60-й ур. Использование: добавляет эту иллюзию для трансмогрификации в коллекцию вашего отряда.",
-		"dmg": 1000,
-		"speed": 2.6,
-		"price": 300
+		"description": "Двуручный Топор, сокрушительная сила, проверенная веками. Рубит, сокрушает, уничтожает. Каждый взмах несет смерть. Никто не устоит перед его мощью.",
+		"stats": {
+			"general": [
+				{"value": "53", "name": "Уровень предмета"},
+				{"value": "18 - 39 (7.9 ед. урона в секунду)", "name": "Урон"},
+				{"value": 58, "name": "Требуется уровень"},
+				{"value": 3.6, "name": "Скорость"}
+			],
+			"main": [
+				{"value": "+11", "name": "к силе"},
+				{"value": "+16", "name": "к выносливости"}
+			],
+			"secondary": [
+				{"value": "+8", "name": "к критическому удару"},
+				{"value": "+14", "name": "к скорости "}
+			]
+		},
+		"price": 300,
+		"settings": {
+			"cameraPosition": [0, 0, 5.2]
+		}
 	},
 
 	{
 		"id": "CobaltDragonwingDecapitator",
-		"type": "two-handed-weapons",
+		"type": "rare",
 		"path": "",
 		"weaponType": "Двуручный Топор",
-		"label": "Эпический",
+		"label": "Редкое",
 		"img": "/src/assets/img/weapons/bg/two-handed/axes/Cobalt-Dragonwing-Decapitator.png",
+		"model3d": "/src/assets/img/weapons/bg/two-handed/axes/model3d/Cobalt-Dragonwing-Decapitator.glb",
 		"objectFit": false,
 		"title": "Кобальтовая Лабрисса Драконьего Крыла",
-		"description": "Декоративный эффект Уровень предмета: 1 Привязывается к отряду Двуручное Топор Урон: 1 - 3 Скорость 3.60 (0.6 ед. урона в секунду) Требуется 60-й ур. Требуется максимальный уровень магии Кобальтовой ассамблеи. Использование: добавляет эту иллюзию для трансмогрификации в коллекцию вашего отряда. Цена продажи: 1",
-		"dmg": 1000,
-		"speed": 2.6,
-		"price": 300
+		"description": "Двуручный Топор, сокрушительная сила, проверенная веками. Рубит, сокрушает, уничтожает. Каждый взмах несет смерть. Никто не устоит перед его мощью.",
+		"stats": {
+			"general": [
+				{"value": "53", "name": "Уровень предмета"},
+				{"value": "18 - 39 (7.9 ед. урона в секунду)", "name": "Урон"},
+				{"value": 58, "name": "Требуется уровень"},
+				{"value": 3.6, "name": "Скорость"}
+			],
+			"main": [
+				{"value": "+11", "name": "к силе"},
+				{"value": "+16", "name": "к выносливости"}
+			],
+			"secondary": [
+				{"value": "+8", "name": "к критическому удару"},
+				{"value": "+14", "name": "к скорости "}
+			]
+		},
+		"price": 300,
+		"settings": {
+			"cameraPosition": [0, 0, 5.2]
+		}
 	},
 
 	{
