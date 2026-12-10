@@ -946,6 +946,17 @@
 	},
 
 	{
+		"id": "GreataxeOfTheForestTribe",
+		"type": "weapons",
+		"path": "GreataxeOfTheForestTribe",
+		"img": "/src/assets/img/weapons/bg/two-handed/axes/Greataxe-of-the-Forest-Tribe.png",
+		"objectFit": false,
+		"title": "Большой Топор Лесного Племени",
+		"description": "Двуручный Топор, сокрушительная сила, проверенная веками. Рубит, сокрушает, уничтожает. Каждый взмах несет смерть. Никто не устоит перед его мощью.",
+		"price": 300
+	},
+
+	{
 		"id": "SingingCrystalAxe",
 		"type": "weapons",
 		"path": "SingingCrystalAxe",
@@ -2332,6 +2343,28 @@
 	},
 
 	{
+		"id": "SteelforgedGreataxe",
+		"type": "weapons",
+		"path": "SteelforgedGreataxe",
+		"img": "/src/assets/img/weapons/bg/two-handed/axes/Steelforged-Greataxe.png",
+		"objectFit": true,
+		"title": "Кованый Большой Стальной Топор",
+		"description": "Двуручный Топор, сокрушительная сила, проверенная веками. Рубит, сокрушает, уничтожает. Каждый взмах несет смерть. Никто не устоит перед его мощью.",
+		"price": 300
+	},
+
+	{
+		"id": "SteelforgedGreataxeRecolor",
+		"type": "weapons",
+		"path": "SteelforgedGreataxeRecolor",
+		"img": "/src/assets/img/weapons/bg/two-handed/axes/Steelforged-Greataxe-recolor.png",
+		"objectFit": true,
+		"title": "Кованый Большой Стальной Топор из Другого Мира",
+		"description": "Двуручный Топор, сокрушительная сила, проверенная веками. Рубит, сокрушает, уничтожает. Каждый взмах несет смерть. Никто не устоит перед его мощью.",
+		"price": 300
+	},
+
+	{
 		"id": "TyrannicalGladiatorsDecapitatorHorde",
 		"type": "weapons",
 		"path": "TyrannicalGladiatorsDecapitatorHorde",
@@ -2998,6 +3031,17 @@
 		"img": "/src/assets/img/weapons/bg/two-handed/axes/Shorebreakers-Greataxe.png",
 		"objectFit": false,
 		"title": "Большой Топор Могучей Волны",
+		"description": "Двуручный Топор, сокрушительная сила, проверенная веками. Рубит, сокрушает, уничтожает. Каждый взмах несет смерть. Никто не устоит перед его мощью.",
+		"price": 300
+	},
+
+	{
+		"id": "ShorebreakersGreataxeRecolor",
+		"type": "weapons",
+		"path": "ShorebreakersGreataxeRecolor",
+		"img": "/src/assets/img/weapons/bg/two-handed/axes/Shorebreakers-Greataxe-recolor.png",
+		"objectFit": false,
+		"title": "Большой Топор Могучей Волны из Другого Мира",
 		"description": "Двуручный Топор, сокрушительная сила, проверенная веками. Рубит, сокрушает, уничтожает. Каждый взмах несет смерть. Никто не устоит перед его мощью.",
 		"price": 300
 	},

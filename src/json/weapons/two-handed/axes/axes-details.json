@@ -2699,6 +2699,40 @@
 	},
 
 	{
+		"id": "GreataxeOfTheForestTribe",
+		"type": "rare",
+		"path": "",
+		"weaponType": "Двуручный Топор",
+		"label": "Редкое",
+		"img": "/src/assets/img/weapons/bg/two-handed/axes/Greataxe-of-the-Forest-Tribe.png",
+		"model3d": "/src/assets/img/weapons/bg/two-handed/axes/model3d/Greataxe-of-the-Forest-Tribe.glb",
+		"objectFit": false,
+		"title": "Большой Топор Лесного Племени",
+		"description": "Двуручный Топор, сокрушительная сила, проверенная веками. Рубит, сокрушает, уничтожает. Каждый взмах несет смерть. Никто не устоит перед его мощью.",
+		"stats": {
+			"general": [
+				{"value": "16", "name": "Уровень предмета"},
+				{"value": "7 - 15 (3.2 ед. урона в секунду)", "name": "Урон"},
+				{"value": 32, "name": "Требуется уровень"},
+				{"value": 3.6, "name": "Скорость"}
+			],
+			"main": [
+				{"value": "+5", "name": "к силе"},
+				{"value": "+7", "name": "к выносливости"}
+			],
+			"secondary": [
+				{"value": "+4", "name": "к критическому удару"},
+				{"value": "+5", "name": "к искусности"}
+			]
+		},
+		"price": 300,
+		"settings": {
+			"cameraPosition": [0, 0, 3.75],
+			"centerPosition": [0, -0.27, 0]
+		}
+	},
+
+	{
 		"id": "SingingCrystalAxe",
 		"type": "epic",
 		"path": "",
@@ -6989,6 +7023,66 @@
 	},
 
 	{
+		"id": "SteelforgedGreataxe",
+		"type": "rare",
+		"path": "",
+		"weaponType": "Двуручный Топор",
+		"label": "Редкое",
+		"img": "/src/assets/img/weapons/bg/two-handed/axes/Steelforged-Greataxe.png",
+		"model3d": "/src/assets/img/weapons/bg/two-handed/axes/model3d/Steelforged-Greataxe.glb",
+		"objectFit": false,
+		"title": "Кованый Большой Стальной Топор",
+		"description": "Двуручный Топор, сокрушительная сила, проверенная веками. Рубит, сокрушает, уничтожает. Каждый взмах несет смерть. Никто не устоит перед его мощью.",
+		"stats": {
+			"general": [
+				{"value": "16", "name": "Уровень предмета"},
+				{"value": "7 - 16 (3.2 ед. урона в секунду)", "name": "Урон"},
+				{"value": 35, "name": "Требуется уровень"},
+				{"value": 3.6, "name": "Скорость"}
+			],
+			"main": [
+				{"value": "+5", "name": "к силе"},
+				{"value": "+7", "name": "к выносливости"}
+			]
+		},
+		"price": 300,
+		"settings": {
+			"cameraPosition": [0, 0, 6],
+			"centerPosition": [-0.1, -0.2, 0]
+		}
+	},
+
+	{
+		"id": "SteelforgedGreataxeRecolor",
+		"type": "rare",
+		"path": "",
+		"weaponType": "Двуручный Топор",
+		"label": "Редкое",
+		"img": "/src/assets/img/weapons/bg/two-handed/axes/Steelforged-Greataxe-recolor.png",
+		"model3d": "/src/assets/img/weapons/bg/two-handed/axes/model3d/Steelforged-Greataxe-recolor.glb",
+		"objectFit": false,
+		"title": "Кованый Большой Стальной Топор из Другого Мира",
+		"description": "Двуручный Топор, сокрушительная сила, проверенная веками. Рубит, сокрушает, уничтожает. Каждый взмах несет смерть. Никто не устоит перед его мощью.",
+		"stats": {
+			"general": [
+				{"value": "16", "name": "Уровень предмета"},
+				{"value": "7 - 16 (3.2 ед. урона в секунду)", "name": "Урон"},
+				{"value": 35, "name": "Требуется уровень"},
+				{"value": 3.6, "name": "Скорость"}
+			],
+			"main": [
+				{"value": "+5", "name": "к силе"},
+				{"value": "+7", "name": "к выносливости"}
+			]
+		},
+		"price": 300,
+		"settings": {
+			"cameraPosition": [0, 0, 6],
+			"centerPosition": [-0.1, -0.2, 0]
+		}
+	},
+
+	{
 		"id": "TyrannicalGladiatorsDecapitatorHorde",
 		"type": "epic",
 		"path": "",
@@ -8780,31 +8874,91 @@
 
 	{
 		"id": "DraconiumGreatAxe",
-		"type": "two-handed-weapons",
+		"type": "rare",
 		"path": "",
 		"weaponType": "Двуручный Топор",
-		"label": "Эпический",
+		"label": "Редкое",
 		"img": "/src/assets/img/weapons/bg/two-handed/axes/Draconium-Great-Axe.png",
+		"model3d": "/src/assets/img/weapons/bg/two-handed/axes/model3d/Draconium-Great-Axe.glb",
 		"objectFit": false,
 		"title": "Большой Драконитовый Топор",
-		"description": "Уровень предмета: 57 Становится персональным при надевании Двуручное Топор Урон: 27 - 36 Скорость 3.60 (8.8 ед. урона в секунду) +12 к силе +18 к выносливости +12 к случайному параметру 1 (0.00% на 90 ур.) +12 к случайному параметру 2 (0.57% на 90 ур.) Прочность: 100 / 100 Требуется 62-й ур. Цена продажи: 64 36 50",
-		"dmg": 1000,
-		"speed": 2.6,
+		"description": "Двуручный Топор, сокрушительная сила, проверенная веками. Рубит, сокрушает, уничтожает. Каждый взмах несет смерть. Никто не устоит перед его мощью.",
+		"stats": {
+			"general": [
+				{"value": "57", "name": "Уровень предмета"},
+				{"value": "27 - 36 (8.8 ед. урона в секунду)", "name": "Урон"},
+				{"value": 62, "name": "Требуется уровень"},
+				{"value": 3.6, "name": "Скорость"}
+			],
+			"main": [
+				{"value": "+12", "name": "к силе"},
+				{"value": "+18", "name": "к выносливости"}
+			],
+			"secondary": [
+				{"value": "+12", "name": "к критическому удару"},
+				{"value": "+12", "name": "к скорости "}
+			]
+		},
 		"price": 300
 	},
 
 	{
 		"id": "ShorebreakersGreataxe",
-		"type": "two-handed-weapons",
+		"type": "common",
 		"path": "",
 		"weaponType": "Двуручный Топор",
-		"label": "Эпический",
+		"label": "необычное",
 		"img": "/src/assets/img/weapons/bg/two-handed/axes/Shorebreakers-Greataxe.png",
+		"model3d": "/src/assets/img/weapons/bg/two-handed/axes/model3d/Shorebreakers-Greataxe.glb",
 		"objectFit": false,
 		"title": "Большой Топор Могучей Волны",
-		"description": "Уровень предмета: 44 Становится персональным при надевании Двуручное Топор Урон: 15 - 33 Скорость 3.60 (6.7 ед. урона в секунду) +9 к силе +14 к выносливости +190 Крит  (4.13% на 90 ур.)(4.13% @ L90) +190 Универсальность  (3.52% на 90 ур.)(3.52% @ L90) +190 Искусность  (4.13% на 90 ур.)(4.13 @ L90) +190 Скор  (4.32% на 90 ур.)(4.32% @ L90) Прочность: 85 / 85 Требуется 60-й ур. Цена продажи: 2 87 39",
-		"dmg": 1000,
-		"speed": 2.6,
+		"description": "Двуручный Топор, сокрушительная сила, проверенная веками. Рубит, сокрушает, уничтожает. Каждый взмах несет смерть. Никто не устоит перед его мощью.",
+		"stats": {
+			"general": [
+				{"value": "44", "name": "Уровень предмета"},
+				{"value": "15 - 33 (6.7 ед. урона в секунду)", "name": "Урон"},
+				{"value": 60, "name": "Требуется уровень"},
+				{"value": 3.6, "name": "Скорость"}
+			],
+			"main": [
+				{"value": "+9", "name": "к силе"},
+				{"value": "+14", "name": "к выносливости"}
+			],
+			"secondary": [
+				{"value": "+9", "name": "к критическому удару"},
+				{"value": "+9", "name": "к скорости "}
+			]
+		},
+		"price": 300
+	},
+
+	{
+		"id": "ShorebreakersGreataxeRecolor",
+		"type": "common",
+		"path": "",
+		"weaponType": "Двуручный Топор",
+		"label": "необычное",
+		"img": "/src/assets/img/weapons/bg/two-handed/axes/Shorebreakers-Greataxe-recolor.png",
+		"model3d": "/src/assets/img/weapons/bg/two-handed/axes/model3d/Shorebreakers-Greataxe-recolor.glb",
+		"objectFit": false,
+		"title": "Большой Топор Могучей Волны из Другого Мира",
+		"description": "Двуручный Топор, сокрушительная сила, проверенная веками. Рубит, сокрушает, уничтожает. Каждый взмах несет смерть. Никто не устоит перед его мощью.",
+		"stats": {
+			"general": [
+				{"value": "44", "name": "Уровень предмета"},
+				{"value": "15 - 33 (6.7 ед. урона в секунду)", "name": "Урон"},
+				{"value": 60, "name": "Требуется уровень"},
+				{"value": 3.6, "name": "Скорость"}
+			],
+			"main": [
+				{"value": "+9", "name": "к силе"},
+				{"value": "+14", "name": "к выносливости"}
+			],
+			"secondary": [
+				{"value": "+9", "name": "к критическому удару"},
+				{"value": "+9", "name": "к скорости "}
+			]
+		},
 		"price": 300
 	},
 
@@ -8837,7 +8991,7 @@
 		},
 		"price": 300,
 		"settings": {
-			"cameraPosition": [0, 0, 5.2]
+			"cameraPosition": [0, 0, 4.2]
 		}
 	},
 
@@ -9008,32 +9162,66 @@
 
 	{
 		"id": "WebbedSoulforgedGreataxe",
-		"type": "two-handed-weapons",
+		"type": "epic",
 		"path": "",
 		"weaponType": "Двуручный Топор",
-		"label": "Эпический",
+		"label": "Эпическое",
 		"img": "/src/assets/img/weapons/bg/two-handed/axes/Webbed-Soulforged-Greataxe.png",
+		"model3d": "/src/assets/img/weapons/bg/two-handed/axes/model3d/Webbed-Soulforged-Greataxe.glb",
 		"objectFit": false,
 		"title": "Плетеный Духокованный Большой Топор",
-		"description": "Remix: Пандария Декоративный эффект Уровень предмета: 1 Привязывается к отряду Двуручное Топор Урон: 1 - 3 Скорость 3.60 (0.6 ед. урона в секунду) Требуемый уровень: 10 - 90 [(90)] Использование: добавляет эту иллюзию для трансмогрификации в коллекцию вашего отряда. Цена продажи: 36",
-		"dmg": 1000,
-		"speed": 2.6,
-		"price": 300
+		"description": "Двуручный Топор, сокрушительная сила, проверенная веками. Рубит, сокрушает, уничтожает. Каждый взмах несет смерть. Никто не устоит перед его мощью.",
+		"stats": {
+			"general": [
+				{"value": "55", "name": "Уровень предмета"},
+				{"value": "30 - 45 (10.4 ед. урона в секунду)", "name": "Урон"},
+				{"value": 3.6, "name": "Скорость"}
+			],
+			"main": [
+				{"value": "+15", "name": "к силе"},
+				{"value": "+15", "name": "к выносливости"}
+			],
+			"secondary": [
+				{"value": "+15", "name": "к критическому удару"},
+				{"value": "+15", "name": "к скорости"}
+			]
+		},
+		"price": 300,
+		"settings": {
+			"cameraPosition": [0, 0, 5.22]
+		}
 	},
 
 	{
 		"id": "WebbedSaroniteGreataxe",
-		"type": "two-handed-weapons",
+		"type": "epic",
 		"path": "",
 		"weaponType": "Двуручный Топор",
-		"label": "Эпический",
+		"label": "Эпическое",
 		"img": "/src/assets/img/weapons/bg/two-handed/axes/Webbed-Saronite-Greataxe.png",
+		"model3d": "/src/assets/img/weapons/bg/two-handed/axes/model3d/Webbed-Saronite-Greataxe.glb",
 		"objectFit": false,
 		"title": "Большой Топор из Плетеного Саронита",
-		"description": "Декоративный эффект Уровень предмета: 1 Привязывается к отряду Двуручное Топор Урон: 1 - 3 Скорость 3.60 (0.6 ед. урона в секунду) Требуемый уровень: 10 - 90 [(90)] Использование: добавляет эту иллюзию для трансмогрификации в коллекцию вашего отряда. Цена продажи: 36",
-		"dmg": 1000,
-		"speed": 2.6,
-		"price": 300
+		"description": "Двуручный Топор, сокрушительная сила, проверенная веками. Рубит, сокрушает, уничтожает. Каждый взмах несет смерть. Никто не устоит перед его мощью.",
+		"stats": {
+			"general": [
+				{"value": "55", "name": "Уровень предмета"},
+				{"value": "30 - 45 (10.4 ед. урона в секунду)", "name": "Урон"},
+				{"value": 3.6, "name": "Скорость"}
+			],
+			"main": [
+				{"value": "+15", "name": "к силе"},
+				{"value": "+15", "name": "к выносливости"}
+			],
+			"secondary": [
+				{"value": "+15", "name": "к критическому удару"},
+				{"value": "+15", "name": "к скорости"}
+			]
+		},
+		"price": 300,
+		"settings": {
+			"cameraPosition": [0, 0, 5.22]
+		}
 	},
 
 	{
