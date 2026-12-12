@@ -33,6 +33,61 @@
 	},
 
 	{
+		"id": "DarkmoonExecutioner",
+		"type": "weapons",
+		"path": "DarkmoonExecutioner",
+		"img": "/src/assets/img/weapons/bg/two-handed/axes/Darkmoon-Executioner.png",
+		"objectFit": true,
+		"title": "Топор Палача Новолуния",
+		"description": "Двуручный Топор, сокрушительная сила, проверенная веками. Рубит, сокрушает, уничтожает. Каждый взмах несет смерть. Никто не устоит перед его мощью.",
+		"price": 300
+	},
+
+	{
+		"id": "WindcallerHatchet",
+		"type": "weapons",
+		"path": "WindcallerHatchet",
+		"img": "/src/assets/img/weapons/bg/two-handed/axes/Windcaller-Hatchet.png",
+		"objectFit": true,
+		"title": "Секира Призывателя Ветров",
+		"description": "Двуручный Топор, сокрушительная сила, проверенная веками. Рубит, сокрушает, уничтожает. Каждый взмах несет смерть. Никто не устоит перед его мощью.",
+		"price": 300
+	},
+
+	{
+		"id": "WindcallerHatchetRecollor",
+		"type": "weapons",
+		"path": "WindcallerHatchetRecollor",
+		"img": "/src/assets/img/weapons/bg/two-handed/axes/Windcaller-Hatchet-recolor.png",
+		"objectFit": true,
+		"title": "Секира Призывателя Ветров из Другого Мира",
+		"description": "Двуручный Топор, сокрушительная сила, проверенная веками. Рубит, сокрушает, уничтожает. Каждый взмах несет смерть. Никто не устоит перед его мощью.",
+		"price": 300
+	},
+
+	{
+		"id": "EdgeOfInevitability",
+		"type": "weapons",
+		"path": "EdgeOfInevitability",
+		"img": "/src/assets/img/weapons/bg/two-handed/axes/Edge-of-Inevitability.png",
+		"objectFit": true,
+		"title": "Лезвие Неизбежности",
+		"description": "Двуручный Топор, сокрушительная сила, проверенная веками. Рубит, сокрушает, уничтожает. Каждый взмах несет смерть. Никто не устоит перед его мощью.",
+		"price": 300
+	},
+
+	{
+		"id": "EdgeOfInevitabilityRecolor",
+		"type": "weapons",
+		"path": "EdgeOfInevitabilityRecolor",
+		"img": "/src/assets/img/weapons/bg/two-handed/axes/Edge-of-Inevitability-recolor.png",
+		"objectFit": true,
+		"title": "Лезвие Неизбежности из Другого Мира",
+		"description": "Двуручный Топор, сокрушительная сила, проверенная веками. Рубит, сокрушает, уничтожает. Каждый взмах несет смерть. Никто не устоит перед его мощью.",
+		"price": 300
+	},
+
+	{
 		"id": "ColossalGreatAxe",
 		"type": "weapons",
 		"path": "ColossalGreatAxe",
@@ -2354,12 +2409,12 @@
 	},
 
 	{
-		"id": "SteelforgedGreataxeRecolor",
+		"id": "BroadaxeOfTheEbonBlade",
 		"type": "weapons",
-		"path": "SteelforgedGreataxeRecolor",
-		"img": "/src/assets/img/weapons/bg/two-handed/axes/Steelforged-Greataxe-recolor.png",
+		"path": "BroadaxeOfTheEbonBlade",
+		"img": "/src/assets/img/weapons/bg/two-handed/axes/Broadaxe-of-the-Ebon-Blade.png",
 		"objectFit": true,
-		"title": "Кованый Большой Стальной Топор из Другого Мира",
+		"title": "Широкий Топор Черного Клинка",
 		"description": "Двуручный Топор, сокрушительная сила, проверенная веками. Рубит, сокрушает, уничтожает. Каждый взмах несет смерть. Никто не устоит перед его мощью.",
 		"price": 300
 	},
@@ -2811,6 +2866,17 @@
 		"img": "/src/assets/img/weapons/bg/two-handed/axes/Edge-of-the-Enlightened.png",
 		"objectFit": false,
 		"title": "Лезвие Просветленных",
+		"description": "Двуручный Топор, сокрушительная сила, проверенная веками. Рубит, сокрушает, уничтожает. Каждый взмах несет смерть. Никто не устоит перед его мощью.",
+		"price": 300
+	},
+
+	{
+		"id": "SkyreaverGreataxeOfTheKeepers",
+		"type": "weapons",
+		"path": "SkyreaverGreataxeOfTheKeepers",
+		"img": "/src/assets/img/weapons/bg/two-handed/axes/Skyreaver-Greataxe-of-the-Keepers.png",
+		"objectFit": false,
+		"title": "Опустошитель Небес, Топор Хранителей",
 		"description": "Двуручный Топор, сокрушительная сила, проверенная веками. Рубит, сокрушает, уничтожает. Каждый взмах несет смерть. Никто не устоит перед его мощью.",
 		"price": 300
 	},

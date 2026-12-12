@@ -72,6 +72,152 @@
 	},
 
 	{
+		"id": "DarkmoonExecutioner",
+		"type": "rare",
+		"path": "",
+		"weaponType": "Двуручный Топор",
+		"label": "Редкое",
+		"img": "/src/assets/img/weapons/bg/two-handed/axes/Darkmoon-Executioner.png",
+		"model3d": "/src/assets/img/weapons/bg/two-handed/axes/model3d/Darkmoon-Executioner.glb",
+		"objectFit": false,
+		"title": "Топор Палача Новолуния",
+		"description": "Двуручный Топор, сокрушительная сила, проверенная веками. Рубит, сокрушает, уничтожает. Каждый взмах несет смерть. Никто не устоит перед его мощью.",
+		"stats": {
+			"general": [
+				{"value": "13", "name": "Уровень предмета"},
+				{"value": "5 - 12 (2.4 ед. урона в секунду)", "name": "Урон"},
+				{"value": 17, "name": "Требуется уровень"},
+				{"value": 3.6, "name": "Скорость"}
+			],
+			"main": [
+				{"value": "+3", "name": "к силе"}
+			]
+		},
+		"price": 300,
+		"settings": {
+			"centerPosition": [-0.1, -0.2, 0]
+		}
+	},
+
+	{
+		"id": "WindcallerHatchet",
+		"type": "common",
+		"path": "",
+		"weaponType": "Двуручный Топор",
+		"label": "Необычное",
+		"img": "/src/assets/img/weapons/bg/two-handed/axes/Windcaller-Hatchet.png",
+		"model3d": "/src/assets/img/weapons/bg/two-handed/axes/model3d/Windcaller-Hatchet.glb",
+		"objectFit": false,
+		"title": "Секира Призывателя Ветров",
+		"description": "Двуручный Топор, сокрушительная сила, проверенная веками. Рубит, сокрушает, уничтожает. Каждый взмах несет смерть. Никто не устоит перед его мощью.",
+		"stats": {
+			"general": [
+				{"value": "14", "name": "Уровень предмета"},
+				{"value": "6 - 13 (2.6 ед. урона в секунду)", "name": "Урон"},
+				{"value": 27, "name": "Требуется уровень"},
+				{"value": 3.6, "name": "Скорость"}
+			],
+			"main": [
+				{"value": "+4", "name": "к силе"},
+				{"value": "+6", "name": "к выносливости"}
+			]
+		},
+		"price": 300,
+		"settings": {
+			"centerPosition": [-0.1, -0.2, 0]
+		}
+	},
+
+	{
+		"id": "WindcallerHatchetRecollor",
+		"type": "common",
+		"path": "",
+		"weaponType": "Двуручный Топор",
+		"label": "Необычное",
+		"img": "/src/assets/img/weapons/bg/two-handed/axes/Windcaller-Hatchet-recolor.png",
+		"model3d": "/src/assets/img/weapons/bg/two-handed/axes/model3d/Windcaller-Hatchet-recolor.glb",
+		"objectFit": false,
+		"title": "Секира Призывателя Ветров из Другого Мира",
+		"description": "Двуручный Топор, сокрушительная сила, проверенная веками. Рубит, сокрушает, уничтожает. Каждый взмах несет смерть. Никто не устоит перед его мощью.",
+		"stats": {
+			"general": [
+				{"value": "14", "name": "Уровень предмета"},
+				{"value": "6 - 13 (2.6 ед. урона в секунду)", "name": "Урон"},
+				{"value": 27, "name": "Требуется уровень"},
+				{"value": 3.6, "name": "Скорость"}
+			],
+			"main": [
+				{"value": "+4", "name": "к силе"},
+				{"value": "+6", "name": "к выносливости"}
+			]
+		},
+		"price": 300,
+		"settings": {
+			"centerPosition": [-0.1, -0.2, 0]
+		}
+	},
+
+	{
+		"id": "EdgeOfInevitability",
+		"type": "common",
+		"path": "",
+		"weaponType": "Двуручный Топор",
+		"label": "Необычное",
+		"img": "/src/assets/img/weapons/bg/two-handed/axes/Edge-of-Inevitability.png",
+		"model3d": "/src/assets/img/weapons/bg/two-handed/axes/model3d/Edge-of-Inevitability.glb",
+		"objectFit": false,
+		"title": "Лезвие Неизбежности",
+		"description": "Двуручный Топор, сокрушительная сила, проверенная веками. Рубит, сокрушает, уничтожает. Каждый взмах несет смерть. Никто не устоит перед его мощью.",
+		"stats": {
+			"general": [
+				{"value": "14", "name": "Уровень предмета"},
+				{"value": "6 - 13 (2.6 ед. урона в секунду)", "name": "Урон"},
+				{"value": 27, "name": "Требуется уровень"},
+				{"value": 3.6, "name": "Скорость"}
+			],
+			"main": [
+				{"value": "+4", "name": "к силе"},
+				{"value": "+3", "name": "к ловкости"},
+				{"value": "+6", "name": "к выносливости"}
+			]
+		},
+		"price": 300,
+		"settings": {
+			"centerPosition": [-0.1, -0.2, 0]
+		}
+	},
+
+	{
+		"id": "EdgeOfInevitabilityRecolor",
+		"type": "common",
+		"path": "",
+		"weaponType": "Двуручный Топор",
+		"label": "Необычное",
+		"img": "/src/assets/img/weapons/bg/two-handed/axes/Edge-of-Inevitability-recolor.png",
+		"model3d": "/src/assets/img/weapons/bg/two-handed/axes/model3d/Edge-of-Inevitability-recolor.glb",
+		"objectFit": false,
+		"title": "Лезвие Неизбежности из Другого Мира",
+		"description": "Двуручный Топор, сокрушительная сила, проверенная веками. Рубит, сокрушает, уничтожает. Каждый взмах несет смерть. Никто не устоит перед его мощью.",
+		"stats": {
+			"general": [
+				{"value": "14", "name": "Уровень предмета"},
+				{"value": "6 - 13 (2.6 ед. урона в секунду)", "name": "Урон"},
+				{"value": 27, "name": "Требуется уровень"},
+				{"value": 3.6, "name": "Скорость"}
+			],
+			"main": [
+				{"value": "+4", "name": "к силе"},
+				{"value": "+3", "name": "к ловкости"},
+				{"value": "+6", "name": "к выносливости"}
+			]
+		},
+		"price": 300,
+		"settings": {
+			"centerPosition": [-0.1, -0.2, 0]
+		}
+	},
+
+	{
 		"id": "ColossalGreatAxe",
 		"type": "common",
 		"path": "",
@@ -7053,26 +7199,29 @@
 	},
 
 	{
-		"id": "SteelforgedGreataxeRecolor",
-		"type": "rare",
+		"id": "BroadaxeOfTheEbonBlade",
+		"type": "common",
 		"path": "",
 		"weaponType": "Двуручный Топор",
-		"label": "Редкое",
-		"img": "/src/assets/img/weapons/bg/two-handed/axes/Steelforged-Greataxe-recolor.png",
-		"model3d": "/src/assets/img/weapons/bg/two-handed/axes/model3d/Steelforged-Greataxe-recolor.glb",
+		"label": "Необычное",
+		"img": "/src/assets/img/weapons/bg/two-handed/axes/Broadaxe-of-the-Ebon-Blade.png",
+		"model3d": "/src/assets/img/weapons/bg/two-handed/axes/model3d/Broadaxe-of-the-Ebon-Blade.glb",
 		"objectFit": false,
-		"title": "Кованый Большой Стальной Топор из Другого Мира",
+		"title": "Широкий Топор Черного Клинка",
 		"description": "Двуручный Топор, сокрушительная сила, проверенная веками. Рубит, сокрушает, уничтожает. Каждый взмах несет смерть. Никто не устоит перед его мощью.",
 		"stats": {
 			"general": [
-				{"value": "16", "name": "Уровень предмета"},
-				{"value": "7 - 16 (3.2 ед. урона в секунду)", "name": "Урон"},
-				{"value": 35, "name": "Требуется уровень"},
+				{"value": "17", "name": "Уровень предмета"},
+				{"value": "8 - 17 (3.5 ед. урона в секунду)", "name": "Урон"},
 				{"value": 3.6, "name": "Скорость"}
 			],
 			"main": [
 				{"value": "+5", "name": "к силе"},
-				{"value": "+7", "name": "к выносливости"}
+				{"value": "+8", "name": "к выносливости"}
+			],
+			"secondary": [
+				{"value": "+5", "name": "к критическому удару"},
+				{"value": "+4", "name": "к искусности"}
 			]
 		},
 		"price": 300,
@@ -8342,46 +8491,121 @@
 
 	{
 		"id": "EradicatorOfTheEternalGuard",
-		"type": "two-handed-weapons",
+		"type": "rare",
 		"path": "",
 		"weaponType": "Двуручный Топор",
-		"label": "Эпический",
+		"label": "Редкое",
 		"img": "/src/assets/img/weapons/bg/two-handed/axes/Eradicator-of-the-Eternal-Guard.png",
+		"model3d": "/src/assets/img/weapons/bg/two-handed/axes/model3d/Eradicator-of-the-Eternal-Guard.glb",
 		"objectFit": false,
 		"title": "Истребитель Вечного Стража",
-		"description": "Уровень предмета: 70 Становится персональным при надевании Двуручное Топор Урон: 17 - 36 Скорость 3.60 (11.8 ед. урона в секунду) +16 к силе +24 к выносливости +14 к критическому удару (0.30% на 90 ур.) +17 к универсальности (0.31% на 90 ур.) Прочность: 85 / 85 Требуется 60-й ур. Цена продажи: 35 46 46",
-		"dmg": 1000,
-		"speed": 2.6,
+		"description": "Двуручный Топор, сокрушительная сила, проверенная веками. Рубит, сокрушает, уничтожает. Каждый взмах несет смерть. Никто не устоит перед его мощью.",
+		"stats": {
+			"general": [
+				{"value": "50", "name": "Уровень предмета"},
+				{"value": "17 - 36 (7.4 ед. урона в секунду)", "name": "Урон"},
+				{"value": 60, "name": "Требуется уровень"},
+				{"value": 3.6, "name": "Скорость"}
+			],
+			"main": [
+				{"value": "+16", "name": "к силе"},
+				{"value": "+24", "name": "к выносливости"}
+			],
+			"secondary": [
+				{"value": "+7", "name": "к критическому удару"},
+				{"value": "+9", "name": "к универсальности"}
+			]
+		},
 		"price": 300
 	},
 
 	{
 		"id": "ElegantlyBalancedAxe",
-		"type": "two-handed-weapons",
+		"type": "rare",
 		"path": "",
 		"weaponType": "Двуручный Топор",
-		"label": "Эпический",
+		"label": "Редкое",
 		"img": "/src/assets/img/weapons/bg/two-handed/axes/Elegantly-Balanced-Axe.png",
+		"model3d": "/src/assets/img/weapons/bg/two-handed/axes/model3d/Elegantly-Balanced-Axe.glb",
 		"objectFit": false,
 		"title": "Мастерски Сбалансированный Топор",
-		"description": "Уровень предмета: 70 Становится персональным при получении Двуручное Топор Урон: 18 - 39 Скорость 3.60 (11.8 ед. урона в секунду) +16 к силе +24 к выносливости +13 к критическому удару (0.28% на 90 ур.) +18 к искусности (0.39% на 90 ур.) Требуется 60-й ур. Цена продажи: 35 35 57",
-		"dmg": 1000,
-		"speed": 2.6,
+		"description": "Двуручный Топор, сокрушительная сила, проверенная веками. Рубит, сокрушает, уничтожает. Каждый взмах несет смерть. Никто не устоит перед его мощью.",
+		"stats": {
+			"general": [
+				{"value": "50", "name": "Уровень предмета"},
+				{"value": "18 - 39 (7.9 ед. урона в секунду)", "name": "Урон"},
+				{"value": 60, "name": "Требуется уровень"},
+				{"value": 3.6, "name": "Скорость"}
+			],
+			"main": [
+				{"value": "+11", "name": "к силе"},
+				{"value": "+16", "name": "к выносливости"}
+			],
+			"secondary": [
+				{"value": "+9", "name": "к критическому удару"},
+				{"value": "+12", "name": "к искусности"}
+			]
+		},
 		"price": 300
 	},
 
 	{
 		"id": "EdgeOfTheEnlightened",
-		"type": "two-handed-weapons",
+		"type": "epic",
 		"path": "",
 		"weaponType": "Двуручный Топор",
-		"label": "Эпический",
+		"label": "Эпическое",
 		"img": "/src/assets/img/weapons/bg/two-handed/axes/Edge-of-the-Enlightened.png",
+		"model3d": "/src/assets/img/weapons/bg/two-handed/axes/model3d/Edge-of-the-Enlightened.glb",
 		"objectFit": false,
 		"title": "Лезвие Просветленных",
-		"description": "Декоративный эффект Уровень предмета: 1 Становится персональным при надевании Двуручное Топор Урон: 1 - 3 Скорость 3.60 (0.6 ед. урона в секунду) Прочность: 35 / 35 Требуется 60-й ур. Порой даже для просветления нужно пробивать дорогу. Использование: добавляет эту иллюзию для трансмогрификации в коллекцию вашего отряда. Цена продажи: 38",
-		"dmg": 1000,
-		"speed": 2.6,
+		"description": "Порой даже для просветления нужно пробивать дорогу.",
+		"stats": {
+			"general": [
+				{"value": "50", "name": "Уровень предмета"},
+				{"value": "18 - 39 (7.9 ед. урона в секунду)", "name": "Урон"},
+				{"value": 60, "name": "Требуется уровень"},
+				{"value": 3.6, "name": "Скорость"}
+			],
+			"main": [
+				{"value": "+16", "name": "к силе"},
+				{"value": "+24", "name": "к выносливости"}
+			],
+			"secondary": [
+				{"value": "+9", "name": "к скорости"},
+				{"value": "+12", "name": "к искусности"}
+			]
+		},
+		"price": 300
+	},
+
+	{
+		"id": "SkyreaverGreataxeOfTheKeepers",
+		"type": "rare",
+		"path": "",
+		"weaponType": "Двуручный Топор",
+		"label": "Редкое",
+		"img": "/src/assets/img/weapons/bg/two-handed/axes/Skyreaver-Greataxe-of-the-Keepers.png",
+		"model3d": "/src/assets/img/weapons/bg/two-handed/axes/model3d/Skyreaver-Greataxe-of-the-Keepers.glb",
+		"objectFit": false,
+		"title": "Опустошитель Небес, Топор Хранителей",
+		"description": "Двуручный Топор, сокрушительная сила, проверенная веками. Рубит, сокрушает, уничтожает. Каждый взмах несет смерть. Никто не устоит перед его мощью.",
+		"stats": {
+			"general": [
+				{"value": "36", "name": "Уровень предмета"},
+				{"value": "13 - 29 (5.8 ед. урона в секунду)", "name": "Урон"},
+				{"value": 60, "name": "Требуется уровень"},
+				{"value": 3.6, "name": "Скорость"}
+			],
+			"main": [
+				{"value": "+8", "name": "к силе"},
+				{"value": "+12", "name": "к выносливости"}
+			],
+			"secondary": [
+				{"value": "+11", "name": "к критическому удару"},
+				{"value": "+5", "name": "к универсальности"}
+			]
+		},
 		"price": 300
 	},
 
