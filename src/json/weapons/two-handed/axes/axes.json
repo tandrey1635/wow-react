@@ -1023,6 +1023,17 @@
 	},
 
 	{
+		"id": "BrutalGladiatorsDecapitator",
+		"type": "weapons",
+		"path": "BrutalGladiatorsDecapitator",
+		"img": "/src/assets/img/weapons/bg/two-handed/axes/Brutal-Gladiators-Decapitator.png",
+		"objectFit": false,
+		"title": "Лабрисса Жестокого Гладиатора",
+		"description": "Двуручный Топор, сокрушительная сила, проверенная веками. Рубит, сокрушает, уничтожает. Каждый взмах несет смерть. Никто не устоит перед его мощью.",
+		"price": 300
+	},
+
+	{
 		"id": "MercilessGladiatorsDecapitator",
 		"type": "weapons",
 		"path": "MercilessGladiatorsDecapitator",
@@ -1232,12 +1243,34 @@
 	},
 
 	{
+		"id": "DeadlyGladiatorsDecapitatorRecolor",
+		"type": "weapons",
+		"path": "DeadlyGladiatorsDecapitatorRecolor",
+		"img": "/src/assets/img/weapons/bg/two-handed/axes/Deadly-Gladiators-Decapitator-recolor.png",
+		"objectFit": false,
+		"title": "Лабрисса Смертоносного Гладиатора из Другого Мира",
+		"description": "Двуручный Топор, сокрушительная сила, проверенная веками. Рубит, сокрушает, уничтожает. Каждый взмах несет смерть. Никто не устоит перед его мощью.",
+		"price": 300
+	},
+
+	{
 		"id": "FuriousGladiatorsSunderer",
 		"type": "weapons",
 		"path": "FuriousGladiatorsSunderer",
 		"img": "/src/assets/img/weapons/bg/two-handed/axes/Furious-Gladiators-Sunderer.png",
 		"objectFit": false,
 		"title": "Рассекатель Гневного Гладиатора",
+		"description": "Двуручный Топор, сокрушительная сила, проверенная веками. Рубит, сокрушает, уничтожает. Каждый взмах несет смерть. Никто не устоит перед его мощью.",
+		"price": 300
+	},
+
+	{
+		"id": "FuriousGladiatorsSundererRecolor",
+		"type": "weapons",
+		"path": "FuriousGladiatorsSundererRecolor",
+		"img": "/src/assets/img/weapons/bg/two-handed/axes/Furious-Gladiators-Sunderer-recolor.png",
+		"objectFit": false,
+		"title": "Рассекатель Гневного Гладиатора из Другого Мира",
 		"description": "Двуручный Топор, сокрушительная сила, проверенная веками. Рубит, сокрушает, уничтожает. Каждый взмах несет смерть. Никто не устоит перед его мощью.",
 		"price": 300
 	},
@@ -3277,16 +3310,7 @@
 		"price": 300
 	},
 
-	{
-		"id": "PrizedGladiatorsGreatsaw",
-		"type": "weapons",
-		"path": "PrizedGladiatorsGreatsaw",
-		"img": "/src/assets/img/weapons/bg/two-handed/axes/Prized-Gladiators-Greatsaw.png",
-		"objectFit": false,
-		"title": "Большая Пила Призового Гладиатора",
-		"description": "Двуручный Топор, сокрушительная сила, проверенная веками. Рубит, сокрушает, уничтожает. Каждый взмах несет смерть. Никто не устоит перед его мощью.",
-		"price": 300
-	},
+
 
 	{
 		"id": "GallagioRaidersBlackwaterChainsaw",
@@ -3300,23 +3324,34 @@
 	},
 
 	{
-		"id": "PrizedGladiatorsGreatsawElite",
-		"type": "weapons",
-		"path": "PrizedGladiatorsGreatsawElite",
-		"img": "/src/assets/img/weapons/bg/two-handed/axes/Prized-Gladiators-Greatsaw-elite.png",
-		"objectFit": false,
-		"title": "Большая Пила Призового Гладиатора (Элитный)",
-		"description": "Двуручный Топор, сокрушительная сила, проверенная веками. Рубит, сокрушает, уничтожает. Каждый взмах несет смерть. Никто не устоит перед его мощью.",
-		"price": 300
-	},
-
-	{
 		"id": "GallagioRaidersDarkfuseChainsaw",
 		"type": "weapons",
 		"path": "GallagioRaidersDarkfuseChainsaw",
 		"img": "/src/assets/img/weapons/bg/two-handed/axes/Gallagio-Raiders-Darkfuse-Chainsaw.png",
 		"objectFit": false,
 		"title": "Цепная Пила Рейдера Галаджио из Мрачных Минеров",
+		"description": "Двуручный Топор, сокрушительная сила, проверенная веками. Рубит, сокрушает, уничтожает. Каждый взмах несет смерть. Никто не устоит перед его мощью.",
+		"price": 300
+	},
+
+	{
+		"id": "PrizedGladiatorsGreatsaw",
+		"type": "weapons",
+		"path": "PrizedGladiatorsGreatsaw",
+		"img": "/src/assets/img/weapons/bg/two-handed/axes/Prized-Gladiators-Greatsaw.png",
+		"objectFit": false,
+		"title": "Большая Пила Призового Гладиатора",
+		"description": "Двуручный Топор, сокрушительная сила, проверенная веками. Рубит, сокрушает, уничтожает. Каждый взмах несет смерть. Никто не устоит перед его мощью.",
+		"price": 300
+	},
+
+	{
+		"id": "PrizedGladiatorsGreatsawElite",
+		"type": "weapons",
+		"path": "PrizedGladiatorsGreatsawElite",
+		"img": "/src/assets/img/weapons/bg/two-handed/axes/Prized-Gladiators-Greatsaw-elite.png",
+		"objectFit": false,
+		"title": "Большая Пила Призового Гладиатора (Элитный)",
 		"description": "Двуручный Топор, сокрушительная сила, проверенная веками. Рубит, сокрушает, уничтожает. Каждый взмах несет смерть. Никто не устоит перед его мощью.",
 		"price": 300
 	},

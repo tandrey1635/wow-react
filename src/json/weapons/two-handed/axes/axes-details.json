@@ -2905,6 +2905,41 @@
 	},
 
 	{
+		"id": "BrutalGladiatorsDecapitator",
+		"type": "epic",
+		"path": "",
+		"weaponType": "Двуручный Топор",
+		"label": "Эпическое",
+		"img": "/src/assets/img/weapons/bg/two-handed/axes/Brutal-Gladiators-Decapitator.png",
+		"model3d": "/src/assets/img/weapons/bg/two-handed/axes/model3d/Brutal-Gladiators-Decapitator.glb",
+		"objectFit": false,
+		"title": "Лабрисса Жестокого Гладиатора",
+		"description": "Двуручный Топор, сокрушительная сила, проверенная веками. Рубит, сокрушает, уничтожает. Каждый взмах несет смерть. Никто не устоит перед его мощью.",
+		"stats": {
+			"general": [
+				{"value": "14", "name": "Уровень предмета"},
+				{"value": "6 - 13 (2.6 ед. урона в секунду)", "name": "Урон"},
+				{"value": 30, "name": "Требуется уровень"},
+				{"value": 3.6, "name": "Скорость"}
+			],
+			"main": [
+				{"value": "+8", "name": "к силе"},
+				{"value": "+10", "name": "к выносливости"}
+			],
+			"secondary": [
+				{"value": "+12", "name": "к критическому удару"},
+				{"value": "+8", "name": "к скорости"},
+				{"value": "+8", "name": "к универсальности"}
+			]
+		},
+		"price": 300,
+		"settings": {
+			"cameraPosition": [0, 0, 4.8],
+			"centerPosition": [0, -0.25, 0]
+		}
+	},
+
+	{
 		"id": "MercilessGladiatorsDecapitator",
 		"type": "epic",
 		"path": "",
@@ -3539,6 +3574,39 @@
 	},
 
 	{
+		"id": "DeadlyGladiatorsDecapitatorRecolor",
+		"type": "epic",
+		"path": "",
+		"weaponType": "Двуручный Топор",
+		"label": "Эпическое",
+		"img": "/src/assets/img/weapons/bg/two-handed/axes/Deadly-Gladiators-Decapitator-recolor.png",
+		"model3d": "/src/assets/img/weapons/bg/two-handed/axes/model3d/Deadly-Gladiators-Decapitator-recolor.glb",
+		"objectFit": false,
+		"title": "Лабрисса Смертоносного Гладиатора из Другого Мира",
+		"description": "Двуручный Топор, сокрушительная сила, проверенная веками. Рубит, сокрушает, уничтожает. Каждый взмах несет смерть. Никто не устоит перед его мощью.",
+		"stats": {
+			"general": [
+				{"value": "15", "name": "Уровень предмета"},
+				{"value": "7 - 15 (3.1 ед. урона в секунду)", "name": "Урон"},
+				{"value": 30, "name": "Требуется уровень"},
+				{"value": 3.6, "name": "Скорость"}
+			],
+			"main": [
+				{"value": "+5", "name": "к силе"},
+				{"value": "+7", "name": "к выносливости"}
+			],
+			"secondary": [
+				{"value": "+5", "name": "к критическому удару"},
+				{"value": "+4", "name": "к к универсальности"}
+			]
+		},
+		"price": 300,
+		"settings": {
+			"cameraPosition": [0, 0, 4.5]
+		}
+	},
+
+	{
 		"id": "FuriousGladiatorsSunderer",
 		"type": "epic",
 		"path": "",
@@ -3548,6 +3616,44 @@
 		"model3d": "/src/assets/img/weapons/bg/two-handed/axes/model3d/Furious-Gladiators-Sunderer.glb",
 		"objectFit": false,
 		"title": "Рассекатель Гневного Гладиатора",
+		"description": "Двуручный Топор, сокрушительная сила, проверенная веками. Рубит, сокрушает, уничтожает. Каждый взмах несет смерть. Никто не устоит перед его мощью.",
+		"stats": {
+			"general": [
+				{"value": "15", "name": "Уровень предмета"},
+				{"value": "7 - 15 (3.1 ед. урона в секунду)", "name": "Урон"},
+				{"value": 30, "name": "Требуется уровень"},
+				{"value": 3.6, "name": "Скорость"}
+			],
+			"main": [
+				{"value": "+4", "name": "к силе"},
+				{"value": "+8", "name": "к выносливости"}
+			],
+			"secondary": [
+				{"value": "+4", "name": "к критическому удару"},
+				{"value": "+5", "name": "к к универсальности"}
+			],
+			"third": [
+				{"value": "", "name": "бесцветное гнездо"},
+				{"value": "", "name": "бесцветное гнездо"},
+				{"value": "", "name": "При соответствии цвета: +1 к силе атаки"}
+			]
+		},
+		"price": 300,
+		"settings": {
+			"cameraPosition": [0, 0, 4.5]
+		}
+	},
+
+	{
+		"id": "FuriousGladiatorsSundererRecolor",
+		"type": "epic",
+		"path": "",
+		"weaponType": "Двуручный Топор",
+		"label": "Эпическое",
+		"img": "/src/assets/img/weapons/bg/two-handed/axes/Furious-Gladiators-Sunderer-recolor.png",
+		"model3d": "/src/assets/img/weapons/bg/two-handed/axes/model3d/Furious-Gladiators-Sunderer-recolor.glb",
+		"objectFit": false,
+		"title": "Рассекатель Гневного Гладиатора из Другого Мира",
 		"description": "Двуручный Топор, сокрушительная сила, проверенная веками. Рубит, сокрушает, уничтожает. Каждый взмах несет смерть. Никто не устоит перед его мощью.",
 		"stats": {
 			"general": [
@@ -9528,90 +9634,198 @@
 		"type": "epic",
 		"path": "",
 		"weaponType": "Двуручный Топор",
-		"label": "Эпический",
+		"label": "Эпическое",
 		"img": "/src/assets/img/weapons/bg/two-handed/axes/Gallagio-Raiders-Bilgewater-Chainsaw.png",
-		"model3d": "/src/assets/img/weapons/bg/two-handed/axes/model3d/nosite/Gallagio-Raiders-Bilgewater-Chainsaw.glb",
+		"model3d": "/src/assets/img/weapons/bg/two-handed/axes/model3d/Gallagio-Raiders-Bilgewater-Chainsaw.glb",
 		"objectFit": false,
 		"title": "Цепная Пила Рейдера Галаджио из Трюмных Вод",
-		"description": "Декоративный эффект Уровень предмета: 1 Становится персональным при получении Двуручное Топор Урон: 1 - 3 Скорость 3.60 (0.6 ед. урона в секунду)Прочность: 35 / 35 Требуется 80-й ур. Использование: добавляет эту иллюзию для трансмогрификации в коллекцию вашего отряда. Цена продажи: 36",
-		"dmg": 1000,
-		"speed": 2.6,
-		"price": 300
+		"description": "Двуручный Топор, сокрушительная сила, проверенная веками. Рубит, сокрушает, уничтожает. Каждый взмах несет смерть. Никто не устоит перед его мощью.",
+		"stats": {
+			"general": [
+				{"value": "83", "name": "Уровень предмета"},
+				{"value": "32 - 67 (13.8 ед. урона в секунду)", "name": "Урон"},
+				{"value": 80, "name": "Требуется уровень"},
+				{"value": 3.6, "name": "Скорость"}
+			],
+			"main": [
+				{"value": "+18", "name": "к силе"},
+				{"value": "+33", "name": "к выносливости"}
+			],
+			"secondary": [
+				{"value": "+26", "name": "к скорости"},
+				{"value": "+10", "name": "к искусности"}
+			]
+		},
+		"price": 300,
+		"settings": {
+			"centerPosition": [-0.1, -0.1, 0]
+		}
 	},
 
 	{
 		"id": "GallagioRaidersVentureCoChainsaw",
-		"type": "two-handed-weapons",
+		"type": "epic",
 		"path": "",
 		"weaponType": "Двуручный Топор",
-		"label": "Эпический",
+		"label": "Эпическое",
 		"img": "/src/assets/img/weapons/bg/two-handed/axes/Gallagio-Raiders-Venture-Co-Chainsaw.png",
+		"model3d": "/src/assets/img/weapons/bg/two-handed/axes/model3d/Gallagio-Raiders-Venture-Co-Chainsaw.glb",
 		"objectFit": false,
 		"title": "Цепная Пила рейдера Галаджио из Торговой Компании",
-		"description": "Декоративный эффект Уровень предмета: 1 Становится персональным при получении Двуручное Топор Урон: 1 - 3 Скорость 3.60 (0.6 ед. урона в секунду)Прочность: 35 / 35 Требуется 80-й ур. Использование: добавляет эту иллюзию для трансмогрификации в коллекцию вашего отряда. Цена продажи: 36",
-		"dmg": 1000,
-		"speed": 2.6,
-		"price": 300
-	},
-
-	{
-		"id": "PrizedGladiatorsGreatsaw",
-		"type": "two-handed-weapons",
-		"path": "",
-		"weaponType": "Двуручный Топор",
-		"label": "Эпический",
-		"img": "/src/assets/img/weapons/bg/two-handed/axes/Prized-Gladiators-Greatsaw.png",
-		"objectFit": false,
-		"title": "Большая Пила Призового Гладиатора",
-		"description": "Уровень предмета: 83 Становится персональным при получении Двуручное Топор Урон: 32 - 67 Скорость 3.60 (13.8 ед. урона в секунду) +18 к силе +33 к выносливости +26 к универсальности (0.48% на 90 ур.) +10 к искусности (0.22% на 90 ур.) Прочность: 120 / 120 Требуется 80-й ур. Заработайте достижение Призовое оружие завоевателя, чтобы открыть новые виды оружия. Цена продажи: 116 61 70",
-		"dmg": 1000,
-		"speed": 2.6,
-		"price": 300
+		"description": "Двуручный Топор, сокрушительная сила, проверенная веками. Рубит, сокрушает, уничтожает. Каждый взмах несет смерть. Никто не устоит перед его мощью.",
+		"stats": {
+			"general": [
+				{"value": "83", "name": "Уровень предмета"},
+				{"value": "32 - 67 (13.8 ед. урона в секунду)", "name": "Урон"},
+				{"value": 80, "name": "Требуется уровень"},
+				{"value": 3.6, "name": "Скорость"}
+			],
+			"main": [
+				{"value": "+18", "name": "к силе"},
+				{"value": "+33", "name": "к выносливости"}
+			],
+			"secondary": [
+				{"value": "+26", "name": "к скорости"},
+				{"value": "+10", "name": "к искусности"}
+			]
+		},
+		"price": 300,
+		"settings": {
+			"centerPosition": [-0.1, -0.1, 0]
+		}
 	},
 
 	{
 		"id": "GallagioRaidersBlackwaterChainsaw",
-		"type": "two-handed-weapons",
+		"type": "epic",
 		"path": "",
 		"weaponType": "Двуручный Топор",
-		"label": "Эпический",
+		"label": "Эпическое",
 		"img": "/src/assets/img/weapons/bg/two-handed/axes/Gallagio-Raiders-Blackwater-Chainsaw.png",
+		"model3d": "/src/assets/img/weapons/bg/two-handed/axes/model3d/Gallagio-Raiders-Blackwater-Chainsaw.glb",
 		"objectFit": false,
 		"title": "Цепная Пила Рейдера Галаджио из Черноводья",
-		"description": "Декоративный эффект Уровень предмета: 1 Становится персональным при получении Двуручное Топор Урон: 1 - 3 Скорость 3.60 (0.6 ед. урона в секунду) Требуется 80-й ур. Использование: добавляет эту иллюзию для трансмогрификации в коллекцию вашего отряда. Цена продажи: 36",
-		"dmg": 1000,
-		"speed": 2.6,
-		"price": 300
-	},
-
-	{
-		"id": "PrizedGladiatorsGreatsawElite",
-		"type": "two-handed-weapons",
-		"path": "",
-		"weaponType": "Двуручный Топор",
-		"label": "Эпический",
-		"img": "/src/assets/img/weapons/bg/two-handed/axes/Prized-Gladiators-Greatsaw-elite.png",
-		"objectFit": false,
-		"title": "Большая Пила Призового Гладиатора (Элитный)",
-		"description": "Элитный Декоративный эффект Уровень предмета: 1 Привязывается к отряду Двуручное Топор Урон: 1 - 2 Скорость 3.60 (0.4 ед. урона в секунду) Требуется 80-й ур. Получите ранг дуэлянта во 2-м сезоне The War Within. Использование: добавляет эту иллюзию для трансмогрификации в коллекцию вашего отряда. Цена продажи: 38",
-		"dmg": 1000,
-		"speed": 2.6,
-		"price": 300
+		"description": "Двуручный Топор, сокрушительная сила, проверенная веками. Рубит, сокрушает, уничтожает. Каждый взмах несет смерть. Никто не устоит перед его мощью.",
+		"stats": {
+			"general": [
+				{"value": "83", "name": "Уровень предмета"},
+				{"value": "32 - 67 (13.8 ед. урона в секунду)", "name": "Урон"},
+				{"value": 80, "name": "Требуется уровень"},
+				{"value": 3.6, "name": "Скорость"}
+			],
+			"main": [
+				{"value": "+18", "name": "к силе"},
+				{"value": "+33", "name": "к выносливости"}
+			],
+			"secondary": [
+				{"value": "+26", "name": "к скорости"},
+				{"value": "+10", "name": "к искусности"}
+			]
+		},
+		"price": 300,
+		"settings": {
+			"centerPosition": [-0.1, -0.1, 0]
+		}
 	},
 
 	{
 		"id": "GallagioRaidersDarkfuseChainsaw",
-		"type": "two-handed-weapons",
+		"type": "epic",
 		"path": "",
 		"weaponType": "Двуручный Топор",
-		"label": "Эпический",
+		"label": "Эпическое",
 		"img": "/src/assets/img/weapons/bg/two-handed/axes/Gallagio-Raiders-Darkfuse-Chainsaw.png",
+		"model3d": "/src/assets/img/weapons/bg/two-handed/axes/model3d/Gallagio-Raiders-Darkfuse-Chainsaw.glb",
 		"objectFit": false,
 		"title": "Цепная Пила Рейдера Галаджио из Мрачных Минеров",
-		"description": "Декоративный эффект Уровень предмета: 1 Становится персональным при получении Двуручное Топор Урон: 1 - 3 Скорость 3.60 (0.6 ед. урона в секунду)Прочность: 35 / 35 Требуется 80-й ур. Использование: добавляет эту иллюзию для рансмогрификации в коллекцию вашего отряда. Цена продажи: 36",
-		"dmg": 1000,
-		"speed": 2.6,
-		"price": 300
+		"description": "Двуручный Топор, сокрушительная сила, проверенная веками. Рубит, сокрушает, уничтожает. Каждый взмах несет смерть. Никто не устоит перед его мощью.",
+		"stats": {
+			"general": [
+				{"value": "83", "name": "Уровень предмета"},
+				{"value": "32 - 67 (13.8 ед. урона в секунду)", "name": "Урон"},
+				{"value": 80, "name": "Требуется уровень"},
+				{"value": 3.6, "name": "Скорость"}
+			],
+			"main": [
+				{"value": "+18", "name": "к силе"},
+				{"value": "+33", "name": "к выносливости"}
+			],
+			"secondary": [
+				{"value": "+26", "name": "к скорости"},
+				{"value": "+10", "name": "к искусности"}
+			]
+		},
+		"price": 300,
+		"settings": {
+			"centerPosition": [-0.1, -0.1, 0]
+		}
+	},
+
+	{
+		"id": "PrizedGladiatorsGreatsaw",
+		"type": "epic",
+		"path": "",
+		"weaponType": "Двуручный Топор",
+		"label": "Эпическое",
+		"img": "/src/assets/img/weapons/bg/two-handed/axes/Prized-Gladiators-Greatsaw.png",
+		"model3d": "/src/assets/img/weapons/bg/two-handed/axes/model3d/Prized-Gladiators-Greatsaw.glb",
+		"objectFit": false,
+		"title": "Большая Пила Призового Гладиатора",
+		"description": "Двуручный Топор, сокрушительная сила, проверенная веками. Рубит, сокрушает, уничтожает. Каждый взмах несет смерть. Никто не устоит перед его мощью.",
+		"stats": {
+			"general": [
+				{"value": "83", "name": "Уровень предмета"},
+				{"value": "32 - 67 (13.8 ед. урона в секунду)", "name": "Урон"},
+				{"value": 80, "name": "Требуется уровень"},
+				{"value": 3.6, "name": "Скорость"}
+			],
+			"main": [
+				{"value": "+18", "name": "к силе"},
+				{"value": "+33", "name": "к выносливости"}
+			],
+			"secondary": [
+				{"value": "+26", "name": "к универсальности"},
+				{"value": "+10", "name": "к искусности"}
+			]
+		},
+		"price": 300,
+		"settings": {
+			"centerPosition": [-0.1, -0.1, 0]
+		}
+	},
+
+	{
+		"id": "PrizedGladiatorsGreatsawElite",
+		"type": "epic",
+		"path": "",
+		"weaponType": "Двуручный Топор",
+		"version": "Элитный",
+		"label": "Эпическое",
+		"img": "/src/assets/img/weapons/bg/two-handed/axes/Prized-Gladiators-Greatsaw-elite.png",
+		"model3d": "/src/assets/img/weapons/bg/two-handed/axes/model3d/Prized-Gladiators-Greatsaw-elite.glb",
+		"objectFit": false,
+		"title": "Большая Пила Призового Гладиатора",
+		"description": "Двуручный Топор, сокрушительная сила, проверенная веками. Рубит, сокрушает, уничтожает. Каждый взмах несет смерть. Никто не устоит перед его мощью.",
+		"stats": {
+			"general": [
+				{"value": "85", "name": "Уровень предмета"},
+				{"value": "35 - 70 (14.6 ед. урона в секунду)", "name": "Урон"},
+				{"value": 80, "name": "Требуется уровень"},
+				{"value": 3.6, "name": "Скорость"}
+			],
+			"main": [
+				{"value": "+25", "name": "к силе"},
+				{"value": "+35", "name": "к выносливости"}
+			],
+			"secondary": [
+				{"value": "+30", "name": "к универсальности"},
+				{"value": "+15", "name": "к искусности"}
+			]
+		},
+		"price": 300,
+		"settings": {
+			"centerPosition": [-0.1, -0.1, 0]
+		}
 	},
 
 	{
