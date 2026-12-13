@@ -616,6 +616,41 @@
 	},
 
 	{
+		"id": "LiberatedGreataxe",
+		"type": "common",
+		"path": "",
+		"weaponType": "Двуручный Топор",
+		"fraction": "Альянс",
+		"label": "Необычное",
+		"img": "/src/assets/img/weapons/bg/two-handed/axes/Liberated-Greataxe.png",
+		"model3d": "/src/assets/img/weapons/bg/two-handed/axes/model3d/Liberated-Greataxe.glb",
+		"objectFit": false,
+		"title": "Спасенный Обоюдоострый Топор",
+		"description": "Двуручный Топор, сокрушительная сила, проверенная веками. Рубит, сокрушает, уничтожает. Каждый взмах несет смерть. Никто не устоит перед его мощью.",
+		"stats": {
+			"general": [
+				{"value": "14", "name": "Уровень предмета"},
+				{"value": "4 - 9 (1.8 ед. урона в секунду)", "name": "Урон"},
+				{"value": 3.6, "name": "Скорость"}
+			],
+			"main": [
+				{"value": "+5", "name": "к силе"},
+				{"value": "+5", "name": "к выносливости"}
+			],
+			"secondary": [
+				{"value": "+5", "name": "к скорости"}
+			]
+		},
+		"price": 300,
+		"settings": {
+			"cameraPosition": [0, 0, 3.2],
+			"centerPosition": [0, -0.3, 0],
+			"minDistance": 2,
+			"maxDistance": 5
+		}
+	},
+
+	{
 		"id": "ShadowhideBattleAxe",
 		"type": "common",
 		"path": "",
@@ -639,7 +674,7 @@
 		},
 		"price": 300,
 		"settings": {
-			"cameraPosition": [0, 0, 3],
+			"cameraPosition": [0, 0, 3.2],
 			"centerPosition": [0, -0.3, 0],
 			"minDistance": 2,
 			"maxDistance": 5
@@ -1448,6 +1483,37 @@
 		"price": 300,
 		"settings": {
 			"cameraPosition": [0, 0, 4.6],
+			"centerPosition": [0, -0.25, 0]
+		}
+	},
+
+	{
+		"id": "NeretzekTheBloodDrinker",
+		"type": "epic",
+		"path": "",
+		"weaponType": "Двуручный Топор",
+		"label": "Эпическое",
+		"img": "/src/assets/img/weapons/bg/two-handed/axes/Neretzek-the-Blood-Drinkerpng",
+		"model3d": "/src/assets/img/weapons/bg/two-handed/axes/model3d/Neretzek-the-Blood-Drinker.glb",
+		"objectFit": false,
+		"title": "Неретзек, Сосущий Кровь",
+		"description": "Двуручный Топор, сокрушительная сила, проверенная веками. Рубит, сокрушает, уничтожает. Каждый взмах несет смерть. Никто не устоит перед его мощью.",
+		"stats": {
+			"general": [
+				{"value": "13", "name": "Уровень предмета"},
+				{"value": "5 - 12 (2.4 ед. урона в секунду)", "name": "Урон"},
+				{"value": 25, "name": "Требуется уровень"},
+				{"value": 3.6, "name": "Скорость"}
+			],
+			"main": [
+				{"value": "+3", "name": "к силе"},
+				{"value": "+2", "name": "к выносливости"}
+			]
+		},
+		"price": 300,
+		"effect": "Возможный эффект при попадании: Похищает у противника 12 ед. здоровья.",
+		"settings": {
+			"cameraPosition": [0, 0, 4.7],
 			"centerPosition": [0, -0.25, 0]
 		}
 	},
@@ -6822,6 +6888,109 @@
 	},
 
 	{
+		"id": "OrgrimmarAxe",
+		"type": "rare",
+		"path": "",
+		"weaponType": "Двуручный Топор",
+		"fraction": "Орда",
+		"label": "Редкое",
+		"img": "/src/assets/img/weapons/bg/two-handed/axes/Orgrimmar-Axe.png",
+		"model3d": "/src/assets/img/weapons/bg/two-handed/axes/model3d/Orgrimmar-Axe.glb",
+		"objectFit": false,
+		"title": "Оргриммарский Топор",
+		"description": "Двуручный Топор, сокрушительная сила, проверенная веками. Рубит, сокрушает, уничтожает. Каждый взмах несет смерть. Никто не устоит перед его мощью.",
+		"stats": {
+			"general": [
+				{"value": "17", "name": "Уровень предмета"},
+				{"value": "7 - 16 (3.2 ед. урона в секунду)", "name": "Урон"},
+				{"value": 35, "name": "Требуется уровень"},
+				{"value": 3.6, "name": "Скорость"}
+			],
+			"main": [
+				{"value": "+5", "name": "к силе"},
+				{"value": "+7", "name": "к выносливости"}
+			],
+			"secondary": [
+				{"value": "+5", "name": "к критическому удару"},
+				{"value": "+4", "name": "к скорости"}
+			]
+		},
+		"price": 300,
+		"settings": {
+			"cameraPosition": [0, 0, 3.5],
+			"centerPosition": [0, -0.4, 0]
+		}
+	},
+
+	{
+		"id": "VeteranGruntsChopper",
+		"type": "common",
+		"path": "",
+		"weaponType": "Двуручный Топор",
+		"label": "Необычное",
+		"img": "/src/assets/img/weapons/bg/two-handed/axes/Veteran-Grunts-Chopper.png",
+		"model3d": "/src/assets/img/weapons/bg/two-handed/axes/model3d/Veteran-Grunts-Chopper.glb",
+		"objectFit": false,
+		"title": "Секач Рубаки Ветерана",
+		"description": "Чего хочешь?",
+		"stats": {
+			"general": [
+				{"value": "17", "name": "Уровень предмета"},
+				{"value": "7 - 16 (3.2 ед. урона в секунду)", "name": "Урон"},
+				{"value": 35, "name": "Требуется уровень"},
+				{"value": 3.6, "name": "Скорость"}
+			],
+			"main": [
+				{"value": "+5", "name": "к силе"},
+				{"value": "+7", "name": "к выносливости"}
+			],
+			"secondary": [
+				{"value": "+5", "name": "к критическому удару"},
+				{"value": "+4", "name": "к скорости"}
+			]
+		},
+		"price": 300,
+		"settings": {
+			"cameraPosition": [0, 0, 3.5],
+			"centerPosition": [0, -0.4, 0]
+		}
+	},
+
+	{
+		"id": "VeteranGruntsChopperRecolor",
+		"type": "common",
+		"path": "",
+		"weaponType": "Двуручный Топор",
+		"label": "Необычное",
+		"img": "/src/assets/img/weapons/bg/two-handed/axes/Veteran-Grunts-Chopper-recolor.png",
+		"model3d": "/src/assets/img/weapons/bg/two-handed/axes/model3d/Veteran-Grunts-Chopper-recolor.glb",
+		"objectFit": false,
+		"title": "Секач Рубаки Ветерана из Другого Мира",
+		"description": "Чего хочешь?",
+		"stats": {
+			"general": [
+				{"value": "17", "name": "Уровень предмета"},
+				{"value": "7 - 16 (3.2 ед. урона в секунду)", "name": "Урон"},
+				{"value": 35, "name": "Требуется уровень"},
+				{"value": 3.6, "name": "Скорость"}
+			],
+			"main": [
+				{"value": "+5", "name": "к силе"},
+				{"value": "+7", "name": "к выносливости"}
+			],
+			"secondary": [
+				{"value": "+5", "name": "к критическому удару"},
+				{"value": "+4", "name": "к скорости"}
+			]
+		},
+		"price": 300,
+		"settings": {
+			"cameraPosition": [0, 0, 3.5],
+			"centerPosition": [0, -0.4, 0]
+		}
+	},
+
+	{
 		"id": "OverseersFinalWord",
 		"type": "epic",
 		"path": "",
@@ -9237,7 +9406,7 @@
 		"type": "common",
 		"path": "",
 		"weaponType": "Двуручный Топор",
-		"label": "необычное",
+		"label": "Необычное",
 		"img": "/src/assets/img/weapons/bg/two-handed/axes/Shorebreakers-Greataxe.png",
 		"model3d": "/src/assets/img/weapons/bg/two-handed/axes/model3d/Shorebreakers-Greataxe.glb",
 		"objectFit": false,
@@ -9267,7 +9436,7 @@
 		"type": "common",
 		"path": "",
 		"weaponType": "Двуручный Топор",
-		"label": "необычное",
+		"label": "Необычное",
 		"img": "/src/assets/img/weapons/bg/two-handed/axes/Shorebreakers-Greataxe-recolor.png",
 		"model3d": "/src/assets/img/weapons/bg/two-handed/axes/model3d/Shorebreakers-Greataxe-recolor.glb",
 		"objectFit": false,
@@ -9830,63 +9999,134 @@
 
 	{
 		"id": "FieryGreatAxeOfTheFrostwolf",
-		"type": "epic",
+		"type": "rare",
 		"path": "",
 		"weaponType": "Двуручный Топор",
-		"label": "Эпический",
+		"label": "Редкое",
 		"img": "/src/assets/img/weapons/bg/two-handed/axes/Fiery-Great-Axe-of-the-Frostwolf.png",
-		"model3d": "/src/assets/img/weapons/bg/two-handed/axes/model3d/nosite/Fiery-Great-Axe-of-the-Frostwolf.glb",
+		"model3d": "/src/assets/img/weapons/bg/two-handed/axes/model3d/Fiery-Great-Axe-of-the-Frostwolf.glb",
 		"objectFit": false,
 		"title": "Пылающий Большой Топор Северного Волка",
-		"description": "Декоративный эффект Уровень предмета: 1 Привязывается к отряду Двуручное Топор Урон: 1 - 3 Скорость 3.60 (0.6 ед. урона в секунду) Использование: добавляет эту иллюзию для трансмогрификации в коллекцию вашего отряда. Цена продажи: 14",
-		"dmg": 1000,
-		"speed": 2.6,
-		"price": 300
+		"description": "Двуручный Топор, сокрушительная сила, проверенная веками. Рубит, сокрушает, уничтожает. Каждый взмах несет смерть. Никто не устоит перед его мощью.",
+		"stats": {
+			"general": [
+				{"value": "100", "name": "Уровень предмета"},
+				{"value": "50 - 80 (18 ед. урона в секунду)", "name": "Урон"},
+				{"value": 3.6, "name": "Скорость"}
+			],
+			"main": [
+				{"value": "+45", "name": "к силе"},
+				{"value": "+45", "name": "к выносливости"}
+			],
+			"secondary": [
+				{"value": "+25", "name": "к критическому удару"},
+				{"value": "+25", "name": "к скорости"}
+			]
+		},
+		"price": 300,
+		"settings": {
+			"cameraPosition": [0, 0, 4.5],
+			"centerPosition": [0, -0.15, 0]
+		}
 	},
 
 	{
-		"id": "GlowingGreatAxeOfTheFrostwolf",
-		"type": "two-handed-weapons",
+		"id": "OminousEdgeOfTheFrostwolf",
+		"type": "rare",
 		"path": "",
 		"weaponType": "Двуручный Топор",
-		"label": "Эпический",
-		"img": "/src/assets/img/weapons/bg/two-handed/axes/Glowing-Great-Axe-of-the-Frostwolf.png",
+		"label": "Редкое",
+		"img": "/src/assets/img/weapons/bg/two-handed/axes/Ominous-Edge-of-the-Frostwolf.png",
+		"model3d": "/src/assets/img/weapons/bg/two-handed/axes/model3d/Ominous-Edge-of-the-Frostwolf.glb",
 		"objectFit": false,
-		"title": "Светящийся Большой Топор Северного Волка",
-		"description": "Декоративный эффект Уровень предмета: 1 Привязывается к отряду Двуручное Топор Урон: 1 - 3 Скорость 3.60 (0.6 ед. урона в секунду) Использование: добавляет эту иллюзию для трансмогрификации в коллекцию вашего отряда. Цена продажи: 14",
-		"dmg": 1000,
-		"speed": 2.6,
-		"price": 300
+		"title": "Зловещее Лезвие Северного Волка",
+		"description": "Обледенелое лезвие этого забытого оружия окружено странным неестественным ореолом.",
+		"stats": {
+			"general": [
+				{"value": "100", "name": "Уровень предмета"},
+				{"value": "50 - 80 (18 ед. урона в секунду)", "name": "Урон"},
+				{"value": 3.6, "name": "Скорость"}
+			],
+			"main": [
+				{"value": "+45", "name": "к силе"},
+				{"value": "+45", "name": "к выносливости"}
+			],
+			"secondary": [
+				{"value": "+25", "name": "к критическому удару"},
+				{"value": "+25", "name": "к скорости"}
+			]
+		},
+		"price": 300,
+		"settings": {
+			"cameraPosition": [0, 0, 4.5],
+			"centerPosition": [0, -0.15, 0]
+		}
 	},
 
 	{
 		"id": "FrozenGreatAxeOfTheFrostwolf",
-		"type": "two-handed-weapons",
+		"type": "rare",
 		"path": "",
 		"weaponType": "Двуручный Топор",
-		"label": "Эпический",
+		"label": "Редкое",
 		"img": "/src/assets/img/weapons/bg/two-handed/axes/Frozen-Great-Axe-of-the-Frostwolf.png",
+		"model3d": "/src/assets/img/weapons/bg/two-handed/axes/model3d/Frozen-Great-Axe-of-the-Frostwolf.glb",
 		"objectFit": false,
 		"title": "Морозный Большой Топор Северного Волка",
-		"description": "Декоративный эффект Уровень предмета: 1 Привязывается к отряду Двуручное Топор Урон: 1 - 3 Скорость 3.60 (0.6 ед. урона в секунду) Использование: добавляет эту иллюзию для трансмогрификации в коллекцию вашего отряда. Цена продажи: 14",
-		"dmg": 1000,
-		"speed": 2.6,
-		"price": 300
+		"description": "Погребен под снегами Альтеракской долины и забыт на окровавленном поле брани.",
+		"stats": {
+			"general": [
+				{"value": "100", "name": "Уровень предмета"},
+				{"value": "50 - 80 (18 ед. урона в секунду)", "name": "Урон"},
+				{"value": 3.6, "name": "Скорость"}
+			],
+			"main": [
+				{"value": "+45", "name": "к силе"},
+				{"value": "+45", "name": "к выносливости"}
+			],
+			"secondary": [
+				{"value": "+25", "name": "к критическому удару"},
+				{"value": "+25", "name": "к скорости"}
+			]
+		},
+		"price": 300,
+		"settings": {
+			"cameraPosition": [0, 0, 4.5],
+			"centerPosition": [0, -0.15, 0]
+		}
 	},
 
 	{
 		"id": "ArcaneGreatAxeOfTheFrostwolf",
-		"type": "two-handed-weapons",
+		"type": "rare",
 		"path": "",
 		"weaponType": "Двуручный Топор",
-		"label": "Эпический",
+		"label": "Редкое",
 		"img": "/src/assets/img/weapons/bg/two-handed/axes/Arcane-Great-Axe-of-the-Frostwolf.png",
+		"model3d": "/src/assets/img/weapons/bg/two-handed/axes/model3d/Arcane-Great-Axe-of-the-Frostwolf.glb",
 		"objectFit": false,
 		"title": "Чародейский Большой Топор Северного Волка",
-		"description": "Декоративный эффект Уровень предмета: 1 Привязывается к отряду Двуручное Топор Урон: 1 - 3 Скорость 3.60 (0.6 ед. урона в секунду) Использование: добавляет эту иллюзию для трансмогрификации в коллекцию вашего отряда. Цена продажи: 14",
-		"dmg": 1000,
-		"speed": 2.6,
-		"price": 300
+		"description": "Двуручный Топор, сокрушительная сила, проверенная веками. Рубит, сокрушает, уничтожает. Каждый взмах несет смерть. Никто не устоит перед его мощью.",
+		"stats": {
+			"general": [
+				{"value": "100", "name": "Уровень предмета"},
+				{"value": "50 - 80 (18 ед. урона в секунду)", "name": "Урон"},
+				{"value": 3.6, "name": "Скорость"}
+			],
+			"main": [
+				{"value": "+45", "name": "к силе"},
+				{"value": "+45", "name": "к выносливости"}
+			],
+			"secondary": [
+				{"value": "+25", "name": "к критическому удару"},
+				{"value": "+25", "name": "к скорости"}
+			]
+		},
+		"price": 300,
+		"settings": {
+			"cameraPosition": [0, 0, 4.5],
+			"centerPosition": [0, -0.15, 0]
+		}
 	},
 
 	{
@@ -9894,75 +10134,169 @@
 		"type": "epic",
 		"path": "",
 		"weaponType": "Двуручный Топор",
-		"label": "Эпический",
+		"label": "Эпическое",
 		"img": "/src/assets/img/weapons/bg/two-handed/axes/Crimson-Gladiators-Greataxe.png",
-		"model3d": "/src/assets/img/weapons/bg/two-handed/axes/model3d/nosite/Crimson-Gladiators-Greataxe.glb",
+		"model3d": "/src/assets/img/weapons/bg/two-handed/axes/model3d/Crimson-Gladiators-Greataxe.glb",
 		"objectFit": false,
 		"title": "Большой Топор Багрового Гладиатора",
-		"description": "Декоративный эффект Уровень предмета: 1 Привязывается к отряду Двуручное Топор Урон: 1 - 3 Скорость 3.60 (0.6 ед. урона в секунду) Использование: добавляет эту иллюзию для трансмогрификации в коллекцию вашего отряда. Цена продажи: 14",
-		"dmg": 1000,
-		"speed": 2.6,
-		"price": 300
+		"description": "Двуручный Топор, сокрушительная сила, проверенная веками. Рубит, сокрушает, уничтожает. Каждый взмах несет смерть. Никто не устоит перед его мощью.",
+		"stats": {
+			"general": [
+				{"value": "80", "name": "Уровень предмета"},
+				{"value": "28 - 60 (18 ед. урона в секунду)", "name": "Урон"},
+				{"value": 70, "name": "Требуется уровень"},
+				{"value": 3.6, "name": "Скорость"}
+			],
+			"main": [
+				{"value": "+18", "name": "к силе"},
+				{"value": "+29", "name": "к выносливости"}
+			],
+			"secondary": [
+				{"value": "+25", "name": "к критическому удару"},
+				{"value": "+11", "name": "к универсальности"}
+			]
+		},
+		"price": 300,
+		"settings": {
+			"cameraPosition": [0, 0, 4.8],
+			"centerPosition": [0, -0.3, 0]
+		}
 	},
 
 	{
 		"id": "IncarnateSkySplitter",
-		"type": "two-handed-weapons",
+		"type": "epic",
 		"path": "",
 		"weaponType": "Двуручный Топор",
-		"label": "Эпический",
+		"label": "Эпическое",
 		"img": "/src/assets/img/weapons/bg/two-handed/axes/Incarnate-Sky-Splitter.png",
+		"model3d": "/src/assets/img/weapons/bg/two-handed/axes/model3d/Incarnate-Sky-Splitter.glb",
 		"objectFit": false,
 		"title": "Воплощенный Раскалыватель Неба",
-		"description": "Уровень предмета: 79 Становится персональным при получении Двуручное Топор Урон: 28 - 60 Скорость 3.60 (13.1 ед. урона в секунду) +18 к силе +27 к выносливости +24 к критическому удару (0.52% на 90 ур.) +10 к универсальности (0.19% на 90 ур.) бесцветное гнездо Прочность: 120 / 120 Требуется 70-й ур. Цена продажи: 87 4 86 Добывается с: Рашагет",
-		"dmg": 1000,
-		"speed": 2.6,
-		"price": 300
+		"description": "Двуручный Топор, сокрушительная сила, проверенная веками. Рубит, сокрушает, уничтожает. Каждый взмах несет смерть. Никто не устоит перед его мощью.",
+		"stats": {
+			"general": [
+				{"value": "80", "name": "Уровень предмета"},
+				{"value": "28 - 60 (18 ед. урона в секунду)", "name": "Урон"},
+				{"value": 70, "name": "Требуется уровень"},
+				{"value": 3.6, "name": "Скорость"}
+			],
+			"main": [
+				{"value": "+18", "name": "к силе"},
+				{"value": "+29", "name": "к выносливости"}
+			],
+			"secondary": [
+				{"value": "+25", "name": "к критическому удару"},
+				{"value": "+11", "name": "к универсальности"}
+			]
+		},
+		"price": 300,
+		"settings": {
+			"cameraPosition": [0, 0, 4.8],
+			"centerPosition": [0, -0.3, 0]
+		}
 	},
 
 	{
 		"id": "VaultRaidersCrystalSplitter",
-		"type": "two-handed-weapons",
+		"type": "epic",
 		"path": "",
 		"weaponType": "Двуручный Топор",
-		"label": "Эпический",
+		"label": "Эпическое",
 		"img": "/src/assets/img/weapons/bg/two-handed/axes/Vault-Raiders-Crystal-Splitter.png",
+		"model3d": "/src/assets/img/weapons/bg/two-handed/axes/model3d/Vault-Raiders-Crystal-Splitter.glb",
 		"objectFit": false,
 		"title": "Кристальный Дробитель Расхитителя Хранилища",
-		"description": "Декоративный эффект Уровень предмета: 1 Привязывается к отряду Двуручное Топор Урон: 1 - 2 Скорость 2.60 (0.6 ед. урона в секунду) Прочность: 35 / 35 Требуется 70-й ур. Использование: добавляет эту иллюзию для трансмогрификации в коллекцию вашего отряда. Цена продажи: 38",
-		"dmg": 1000,
-		"speed": 2.6,
-		"price": 300
+		"description": "Двуручный Топор, сокрушительная сила, проверенная веками. Рубит, сокрушает, уничтожает. Каждый взмах несет смерть. Никто не устоит перед его мощью.",
+		"stats": {
+			"general": [
+				{"value": "80", "name": "Уровень предмета"},
+				{"value": "28 - 60 (18 ед. урона в секунду)", "name": "Урон"},
+				{"value": 70, "name": "Требуется уровень"},
+				{"value": 3.6, "name": "Скорость"}
+			],
+			"main": [
+				{"value": "+18", "name": "к силе"},
+				{"value": "+29", "name": "к выносливости"}
+			],
+			"secondary": [
+				{"value": "+25", "name": "к критическому удару"},
+				{"value": "+11", "name": "к универсальности"}
+			]
+		},
+		"price": 300,
+		"settings": {
+			"cameraPosition": [0, 0, 4.8],
+			"centerPosition": [0, -0.3, 0]
+		}
 	},
 
 	{
 		"id": "VaultRaidersFrozenSplitter",
-		"type": "two-handed-weapons",
+		"type": "epic",
 		"path": "",
 		"weaponType": "Двуручный Топор",
-		"label": "Эпический",
+		"label": "Эпическое",
 		"img": "/src/assets/img/weapons/bg/two-handed/axes/Vault-Raiders-Frozen-Splitter.png",
+		"model3d": "/src/assets/img/weapons/bg/two-handed/axes/model3d/Vault-Raiders-Frozen-Splitter.glb",
 		"objectFit": false,
 		"title": "Замерзший Дробитель Расхитителя Хранилища",
-		"description": "Декоративный эффект Уровень предмета: 1 Привязывается к отряду Двуручное Топор Урон: 1 - 2 Скорость 2.60 (0.6 ед. урона в секунду) Прочность: 35 / 35 Требуется 70-й ур. Использование: добавляет эту иллюзию для трансмогрификации в коллекцию вашего отряда. Цена продажи: 38",
-		"dmg": 1000,
-		"speed": 2.6,
-		"price": 300
+		"description": "Двуручный Топор, сокрушительная сила, проверенная веками. Рубит, сокрушает, уничтожает. Каждый взмах несет смерть. Никто не устоит перед его мощью.",
+		"stats": {
+			"general": [
+				{"value": "80", "name": "Уровень предмета"},
+				{"value": "28 - 60 (18 ед. урона в секунду)", "name": "Урон"},
+				{"value": 70, "name": "Требуется уровень"},
+				{"value": 3.6, "name": "Скорость"}
+			],
+			"main": [
+				{"value": "+18", "name": "к силе"},
+				{"value": "+29", "name": "к выносливости"}
+			],
+			"secondary": [
+				{"value": "+25", "name": "к критическому удару"},
+				{"value": "+11", "name": "к универсальности"}
+			]
+		},
+		"price": 300,
+		"settings": {
+			"cameraPosition": [0, 0, 4.8],
+			"centerPosition": [0, -0.3, 0]
+		}
 	},
 
 	{
 		"id": "VaultRaidersStormingSplitter",
-		"type": "two-handed-weapons",
+		"type": "epic",
 		"path": "",
 		"weaponType": "Двуручный Топор",
-		"label": "Эпический",
+		"label": "Эпическое",
 		"img": "/src/assets/img/weapons/bg/two-handed/axes/Vault-Raiders-Storming-Splitter.png",
+		"model3d": "/src/assets/img/weapons/bg/two-handed/axes/model3d/Vault-Raiders-Storming-Splitter.glb",
 		"objectFit": false,
 		"title": "Бушующий Дробитель Расхитителя Хранилища",
-		"description": "Декоративный эффект Уровень предмета: 1 Привязывается к отряду Двуручное Топор Урон: 1 - 2 Скорость 2.60 (0.6 ед. урона в секунду) Прочность: 35 / 35 Требуется 70-й ур. Использование: добавляет эту иллюзию для трансмогрификации в коллекцию вашего отряда. Цена продажи: 38",
-		"dmg": 1000,
-		"speed": 2.6,
-		"price": 300
+		"description": "Двуручный Топор, сокрушительная сила, проверенная веками. Рубит, сокрушает, уничтожает. Каждый взмах несет смерть. Никто не устоит перед его мощью.",
+		"stats": {
+			"general": [
+				{"value": "80", "name": "Уровень предмета"},
+				{"value": "28 - 60 (18 ед. урона в секунду)", "name": "Урон"},
+				{"value": 70, "name": "Требуется уровень"},
+				{"value": 3.6, "name": "Скорость"}
+			],
+			"main": [
+				{"value": "+18", "name": "к силе"},
+				{"value": "+29", "name": "к выносливости"}
+			],
+			"secondary": [
+				{"value": "+25", "name": "к критическому удару"},
+				{"value": "+11", "name": "к универсальности"}
+			]
+		},
+		"price": 300,
+		"settings": {
+			"cameraPosition": [0, 0, 4.8],
+			"centerPosition": [0, -0.3, 0]
+		}
 	},
 
 	{

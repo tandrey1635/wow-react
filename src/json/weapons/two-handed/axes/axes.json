@@ -231,6 +231,17 @@
 	},
 
 	{
+		"id": "LiberatedGreataxe",
+		"type": "weapons",
+		"path": "LiberatedGreataxe",
+		"img": "/src/assets/img/weapons/bg/two-handed/axes/Liberated-Greataxe.png",
+		"objectFit": false,
+		"title": "Спасенный Обоюдоострый Топор",
+		"description": "Двуручный Топор, сокрушительная сила, проверенная веками. Рубит, сокрушает, уничтожает. Каждый взмах несет смерть. Никто не устоит перед его мощью.",
+		"price": 300
+	},
+
+	{
 		"id": "ShadowhideBattleAxe",
 		"type": "weapons",
 		"path": "ShadowhideBattleAxe",
@@ -523,6 +534,17 @@
 		"img": "/src/assets/img/weapons/bg/two-handed/axes/Nightfall.png",
 		"objectFit": false,
 		"title": "Сумерки",
+		"description": "Двуручный Топор, сокрушительная сила, проверенная веками. Рубит, сокрушает, уничтожает. Каждый взмах несет смерть. Никто не устоит перед его мощью.",
+		"price": 300
+	},
+
+	{
+		"id": "NeretzekTheBloodDrinker",
+		"type": "weapons",
+		"path": "NeretzekTheBloodDrinker",
+		"img": "/src/assets/img/weapons/bg/two-handed/axes/Neretzek-the-Blood-Drinker.png",
+		"objectFit": false,
+		"title": "Неретзек, Сосущий Кровь",
 		"description": "Двуручный Топор, сокрушительная сила, проверенная веками. Рубит, сокрушает, уничтожает. Каждый взмах несет смерть. Никто не устоит перед его мощью.",
 		"price": 300
 	},
@@ -2244,6 +2266,39 @@
 	},
 
 	{
+		"id": "OrgrimmarAxe",
+		"type": "weapons",
+		"path": "OrgrimmarAxe",
+		"img": "/src/assets/img/weapons/bg/two-handed/axes/Orgrimmar-Axe.png",
+		"objectFit": false,
+		"title": "Оргриммарский Топор",
+		"description": "Двуручный Топор, сокрушительная сила, проверенная веками. Рубит, сокрушает, уничтожает. Каждый взмах несет смерть. Никто не устоит перед его мощью.",
+		"price": 300
+	},
+
+	{
+		"id": "VeteranGruntsChopper",
+		"type": "weapons",
+		"path": "VeteranGruntsChopper",
+		"img": "/src/assets/img/weapons/bg/two-handed/axes/Veteran-Grunts-Chopper.png",
+		"objectFit": false,
+		"title": "Секач Рубаки Ветерана",
+		"description": "Двуручный Топор, сокрушительная сила, проверенная веками. Рубит, сокрушает, уничтожает. Каждый взмах несет смерть. Никто не устоит перед его мощью.",
+		"price": 300
+	},
+
+	{
+		"id": "VeteranGruntsChopperRecolor",
+		"type": "weapons",
+		"path": "VeteranGruntsChopperRecolor",
+		"img": "/src/assets/img/weapons/bg/two-handed/axes/Veteran-Grunts-Chopper-recolor.png",
+		"objectFit": false,
+		"title": "Секач Рубаки Ветерана из Другого Мира",
+		"description": "Двуручный Топор, сокрушительная сила, проверенная веками. Рубит, сокрушает, уничтожает. Каждый взмах несет смерть. Никто не устоит перед его мощью.",
+		"price": 300
+	},
+
+	{
 		"id": "OverseersFinalWord",
 		"type": "weapons",
 		"path": "OverseersFinalWord",
@@ -3368,12 +3423,12 @@
 	},
 
 	{
-		"id": "GlowingGreatAxeOfTheFrostwolf",
+		"id": "OminousEdgeOfTheFrostwolf",
 		"type": "weapons",
-		"path": "GlowingGreatAxeOfTheFrostwolf",
-		"img": "/src/assets/img/weapons/bg/two-handed/axes/Glowing-Great-Axe-of-the-Frostwolf.png",
+		"path": "OminousEdgeOfTheFrostwolf",
+		"img": "/src/assets/img/weapons/bg/two-handed/axes/Ominous-Edge-of-the-Frostwolf.png",
 		"objectFit": false,
-		"title": "Светящийся Большой Топор Северного Волка",
+		"title": "Зловещее Лезвие Северного Волка",
 		"description": "Двуручный Топор, сокрушительная сила, проверенная веками. Рубит, сокрушает, уничтожает. Каждый взмах несет смерть. Никто не устоит перед его мощью.",
 		"price": 300
 	},
