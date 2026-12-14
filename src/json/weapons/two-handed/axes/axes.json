@@ -561,6 +561,17 @@
 	},
 
 	{
+		"id": "HellscreamsWillRecolor",
+		"type": "weapons",
+		"path": "HellscreamsWillRecolor",
+		"img": "/src/assets/img/weapons/bg/two-handed/axes/Hellscreams-Will-recolor.png",
+		"objectFit": false,
+		"title": "Воля Адского Крика из Другого Мира",
+		"description": "Двуручный Топор, сокрушительная сила, проверенная веками. Рубит, сокрушает, уничтожает. Каждый взмах несет смерть. Никто не устоит перед его мощью.",
+		"price": 300
+	},
+
+	{
 		"id": "ChilledAxe",
 		"type": "weapons",
 		"path": "ChilledAxe",
@@ -699,6 +710,28 @@
 		"img": "/src/assets/img/weapons/bg/two-handed/axes/Sun-Lute-of-the-Phoenix-King.png",
 		"objectFit": true,
 		"title": "Солнечная Лютня Короля Феникса",
+		"description": "Двуручный Топор, сокрушительная сила, проверенная веками. Рубит, сокрушает, уничтожает. Каждый взмах несет смерть. Никто не устоит перед его мощью.",
+		"price": 300
+	},
+
+	{
+		"id": "AxeOfTheGronnLords",
+		"type": "weapons",
+		"path": "AxeOfTheGronnLords",
+		"img": "/src/assets/img/weapons/bg/two-handed/axes/Axe-of-the-Gronn-Lords.png",
+		"objectFit": true,
+		"title": "Топор Лордов Гронна",
+		"description": "Двуручный Топор, сокрушительная сила, проверенная веками. Рубит, сокрушает, уничтожает. Каждый взмах несет смерть. Никто не устоит перед его мощью.",
+		"price": 300
+	},
+
+	{
+		"id": "EnvenomedElfcleaver",
+		"type": "weapons",
+		"path": "EnvenomedElfcleaver",
+		"img": "/src/assets/img/weapons/bg/two-handed/axes/Envenomed-Elfcleaver.png",
+		"objectFit": true,
+		"title": "Ядовитый Эльфийский Колун",
 		"description": "Двуручный Топор, сокрушительная сила, проверенная веками. Рубит, сокрушает, уничтожает. Каждый взмах несет смерть. Никто не устоит перед его мощью.",
 		"price": 300
 	},
@@ -1953,6 +1986,50 @@
 		"img": "/src/assets/img/weapons/bg/two-handed/axes/Splinterspear-Broadaxe-recolor.png",
 		"objectFit": false,
 		"title": "Широкий Топор Расщепленного Копья из Другого Мира",
+		"description": "Двуручный Топор, сокрушительная сила, проверенная веками. Рубит, сокрушает, уничтожает. Каждый взмах несет смерть. Никто не устоит перед его мощью.",
+		"price": 300
+	},
+
+	{
+		"id": "SpiritbladeDecimator",
+		"type": "weapons",
+		"path": "SpiritbladeDecimator",
+		"img": "/src/assets/img/weapons/bg/two-handed/axes/Spiritblade-Decimator.png",
+		"objectFit": false,
+		"title": "Крушащий Топор Духа",
+		"description": "Двуручный Топор, сокрушительная сила, проверенная веками. Рубит, сокрушает, уничтожает. Каждый взмах несет смерть. Никто не устоит перед его мощью.",
+		"price": 300
+	},
+
+	{
+		"id": "SpiritbladeDecimatorBronze",
+		"type": "weapons",
+		"path": "SpiritbladeDecimatorBronze",
+		"img": "/src/assets/img/weapons/bg/two-handed/axes/Spiritblade-Decimator-bronze.png",
+		"objectFit": false,
+		"title": "Крушащий Топор Духа из Другого Мира",
+		"description": "Двуручный Топор, сокрушительная сила, проверенная веками. Рубит, сокрушает, уничтожает. Каждый взмах несет смерть. Никто не устоит перед его мощью.",
+		"price": 300
+	},
+
+	{
+		"id": "SpiritbladeDecimatorOrange",
+		"type": "weapons",
+		"path": "SpiritbladeDecimatorOrange",
+		"img": "/src/assets/img/weapons/bg/two-handed/axes/Spiritblade-Decimator-orange.png",
+		"objectFit": false,
+		"title": "Крушащий Топор Духа из Другого Мира",
+		"description": "Двуручный Топор, сокрушительная сила, проверенная веками. Рубит, сокрушает, уничтожает. Каждый взмах несет смерть. Никто не устоит перед его мощью.",
+		"price": 300
+	},
+
+	{
+		"id": "SpiritbladeDecimatorRed",
+		"type": "weapons",
+		"path": "SpiritbladeDecimatorRed",
+		"img": "/src/assets/img/weapons/bg/two-handed/axes/Spiritblade-Decimator-red.png",
+		"objectFit": false,
+		"title": "Крушащий Топор Духа из Другого Мира",
 		"description": "Двуручный Топор, сокрушительная сила, проверенная веками. Рубит, сокрушает, уничтожает. Каждый взмах несет смерть. Никто не устоит перед его мощью.",
 		"price": 300
 	},

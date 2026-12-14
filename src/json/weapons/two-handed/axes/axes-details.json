@@ -1552,6 +1552,39 @@
 	},
 
 	{
+		"id": "HellscreamsWillRecolor",
+		"type": "rare",
+		"path": "",
+		"weaponType": "Двуручный Топор",
+		"fraction": "Орда",
+		"label": "Редкое",
+		"img": "/src/assets/img/weapons/bg/two-handed/axes/Hellscreams-Will-recolor.png",
+		"model3d": "/src/assets/img/weapons/bg/two-handed/axes/model3d/Hellscreams-Will-recolor.glb",
+		"objectFit": false,
+		"title": "Воля Адского Крика из Другого Мира",
+		"description": "Двуручный Топор, сокрушительная сила, проверенная веками. Рубит, сокрушает, уничтожает. Каждый взмах несет смерть. Никто не устоит перед его мощью.",
+		"stats": {
+			"general": [
+				{"value": "14", "name": "Уровень предмета"},
+				{"value": "6 - 13 (2.6 ед. урона в секунду)", "name": "Урон"},
+				{"value": 27, "name": "Требуется уровень"},
+				{"value": 3.6, "name": "Скорость"}
+			],
+			"main": [
+				{"value": "+4", "name": "к силе"}
+			],
+			"secondary": [
+				{"value": "+7", "name": "к критическому удару"}
+			]
+		},
+		"price": 300,
+		"settings": {
+			"cameraPosition": [0, 0, 4.7],
+			"centerPosition": [0, -0.25, 0]
+		}
+	},
+
+	{
 		"id": "ChilledAxe",
 		"type": "epic",
 		"path": "",
@@ -1967,6 +2000,65 @@
 		},
 		"effect": "Использование: Задать жару. (Восстановление: 1 минута).",
 		"price": 300
+	},
+
+	{
+		"id": "AxeOfTheGronnLords",
+		"type": "epic",
+		"path": "",
+		"weaponType": "Двуручный Топор",
+		"label": "Эпическое",
+		"img": "/src/assets/img/weapons/bg/two-handed/axes/Axe-of-the-Gronn-Lords.png",
+		"model3d": "/src/assets/img/weapons/bg/two-handed/axes/model3d/Axe-of-the-Gronn-Lords.glb",
+		"objectFit": false,
+		"title": "Топор Лордов Гронна",
+		"description": "Двуручный Топор, сокрушительная сила, проверенная веками. Рубит, сокрушает, уничтожает. Каждый взмах несет смерть. Никто не устоит перед его мощью.",
+		"stats": {
+			"general": [
+				{"value": "18", "name": "Уровень предмета"},
+				{"value": "6 - 13 (2.6 ед. урона в секунду)", "name": "Урон"},
+				{"value": 30, "name": "Требуется уровень"},
+				{"value": 3.6, "name": "Скорость"}
+			],
+			"main": [
+				{"value": "+8", "name": "к ловкости"},
+				{"value": "+12", "name": "к выносливости"}
+			]
+		},
+		"price": 300,
+		"settings": {
+			"cameraPosition": [0, 0, 3.5],
+			"centerPosition": [-0.05, -0.2, 0]
+		}
+	},
+
+	{
+		"id": "EnvenomedElfcleaver",
+		"type": "epic",
+		"path": "",
+		"weaponType": "Двуручный Топор",
+		"label": "Эпическое",
+		"img": "/src/assets/img/weapons/bg/two-handed/axes/Envenomed-Elfcleaver.png",
+		"model3d": "/src/assets/img/weapons/bg/two-handed/axes/model3d/Envenomed-Elfcleaver.glb",
+		"objectFit": false,
+		"title": "Ядовитый Эльфийский Колун",
+		"description": "Двуручный Топор, сокрушительная сила, проверенная веками. Рубит, сокрушает, уничтожает. Каждый взмах несет смерть. Никто не устоит перед его мощью.",
+		"stats": {
+			"general": [
+				{"value": "18", "name": "Уровень предмета"},
+				{"value": "6 - 13 (2.6 ед. урона в секунду)", "name": "Урон"},
+				{"value": 3.6, "name": "Скорость"}
+			],
+			"main": [
+				{"value": "+8", "name": "к ловкости"},
+				{"value": "+12", "name": "к выносливости"}
+			]
+		},
+		"price": 300,
+		"settings": {
+			"cameraPosition": [0, 0, 3.5],
+			"centerPosition": [-0.05, -0.2, 0]
+		}
 	},
 
 	{
@@ -5911,6 +6003,142 @@
 		"settings": {
 			"cameraPosition": [0, 0, 3.7],
 			"centerPosition": [0, -0.15, 0]
+		}
+	},
+
+	{
+		"id": "SpiritbladeDecimator",
+		"type": "rare",
+		"path": "",
+		"weaponType": "Двуручный Топор",
+		"label": "Редкое",
+		"img": "/src/assets/img/weapons/bg/two-handed/axes/Spiritblade-Decimator.png",
+		"model3d": "/src/assets/img/weapons/bg/two-handed/axes/model3d/Spiritblade-Decimator.glb",
+		"objectFit": false,
+		"title": "Крушащий Топор Духа",
+		"description": "Двуручный Топор, сокрушительная сила, проверенная веками. Рубит, сокрушает, уничтожает. Каждый взмах несет смерть. Никто не устоит перед его мощью.",
+		"stats": {
+			"general": [
+				{"value": "15", "name": "Уровень предмета"},
+				{"value": "7 - 15 (3.1 ед. урона в секунду)", "name": "Урон"},
+				{"value": 32, "name": "Требуется уровень"},
+				{"value": 3.6, "name": "Скорость"}
+			],
+			"main": [
+				{"value": "+4", "name": "к силе"},
+				{"value": "+6", "name": "к выносливости"}
+			],
+			"secondary": [
+				{"value": "+5", "name": "к критическому удару"},
+				{"value": "+4", "name": "к искусности"}
+			]
+		},
+		"price": 300,
+		"settings": {
+			"cameraPosition": [0, 0, 3.5],
+			"centerPosition": [0, -0.4, 0]
+		}
+	},
+
+	{
+		"id": "SpiritbladeDecimatorBronze",
+		"type": "rare",
+		"path": "",
+		"weaponType": "Двуручный Топор",
+		"label": "Редкое",
+		"img": "/src/assets/img/weapons/bg/two-handed/axes/Spiritblade-Decimator-bronze.png",
+		"model3d": "/src/assets/img/weapons/bg/two-handed/axes/model3d/Spiritblade-Decimator-bronze.glb",
+		"objectFit": false,
+		"title": "Крушащий Топор Духа из Другого Мира",
+		"description": "Двуручный Топор, сокрушительная сила, проверенная веками. Рубит, сокрушает, уничтожает. Каждый взмах несет смерть. Никто не устоит перед его мощью.",
+		"stats": {
+			"general": [
+				{"value": "15", "name": "Уровень предмета"},
+				{"value": "7 - 15 (3.1 ед. урона в секунду)", "name": "Урон"},
+				{"value": 32, "name": "Требуется уровень"},
+				{"value": 3.6, "name": "Скорость"}
+			],
+			"main": [
+				{"value": "+4", "name": "к силе"},
+				{"value": "+6", "name": "к выносливости"}
+			],
+			"secondary": [
+				{"value": "+5", "name": "к критическому удару"},
+				{"value": "+4", "name": "к искусности"}
+			]
+		},
+		"price": 300,
+		"settings": {
+			"cameraPosition": [0, 0, 3.5],
+			"centerPosition": [0, -0.4, 0]
+		}
+	},
+
+	{
+		"id": "SpiritbladeDecimatorOrange",
+		"type": "rare",
+		"path": "",
+		"weaponType": "Двуручный Топор",
+		"label": "Редкое",
+		"img": "/src/assets/img/weapons/bg/two-handed/axes/Spiritblade-Decimator-orange.png",
+		"model3d": "/src/assets/img/weapons/bg/two-handed/axes/model3d/Spiritblade-Decimator-orange.glb",
+		"objectFit": false,
+		"title": "Крушащий Топор Духа из Другого Мира",
+		"description": "Двуручный Топор, сокрушительная сила, проверенная веками. Рубит, сокрушает, уничтожает. Каждый взмах несет смерть. Никто не устоит перед его мощью.",
+		"stats": {
+			"general": [
+				{"value": "15", "name": "Уровень предмета"},
+				{"value": "7 - 15 (3.1 ед. урона в секунду)", "name": "Урон"},
+				{"value": 32, "name": "Требуется уровень"},
+				{"value": 3.6, "name": "Скорость"}
+			],
+			"main": [
+				{"value": "+4", "name": "к силе"},
+				{"value": "+6", "name": "к выносливости"}
+			],
+			"secondary": [
+				{"value": "+5", "name": "к критическому удару"},
+				{"value": "+4", "name": "к искусности"}
+			]
+		},
+		"price": 300,
+		"settings": {
+			"cameraPosition": [0, 0, 3.5],
+			"centerPosition": [0, -0.4, 0]
+		}
+	},
+
+	{
+		"id": "SpiritbladeDecimatorRed",
+		"type": "rare",
+		"path": "",
+		"weaponType": "Двуручный Топор",
+		"label": "Редкое",
+		"img": "/src/assets/img/weapons/bg/two-handed/axes/Spiritblade-Decimator-red.png",
+		"model3d": "/src/assets/img/weapons/bg/two-handed/axes/model3d/Spiritblade-Decimator-red.glb",
+		"objectFit": false,
+		"title": "Крушащий Топор Духа из Другого Мира",
+		"description": "Двуручный Топор, сокрушительная сила, проверенная веками. Рубит, сокрушает, уничтожает. Каждый взмах несет смерть. Никто не устоит перед его мощью.",
+		"stats": {
+			"general": [
+				{"value": "15", "name": "Уровень предмета"},
+				{"value": "7 - 15 (3.1 ед. урона в секунду)", "name": "Урон"},
+				{"value": 32, "name": "Требуется уровень"},
+				{"value": 3.6, "name": "Скорость"}
+			],
+			"main": [
+				{"value": "+4", "name": "к силе"},
+				{"value": "+6", "name": "к выносливости"}
+			],
+			"secondary": [
+				{"value": "+5", "name": "к критическому удару"},
+				{"value": "+4", "name": "к искусности"}
+			]
+		},
+		"price": 300,
+		"settings": {
+			"cameraPosition": [0, 0, 3.5],
+			"centerPosition": [0, -0.4, 0]
 		}
 	},
 
