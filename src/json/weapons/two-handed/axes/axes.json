@@ -3278,6 +3278,28 @@
 	},
 
 	{
+		"id": "PersistentThreatCleaver",
+		"type": "weapons",
+		"path": "PersistentThreatCleaver",
+		"img": "/src/assets/img/weapons/bg/two-handed/axes/Persistent-Threat-Cleaver.png",
+		"objectFit": false,
+		"title": "Колун Неизменной Угрозы",
+		"description": "Двуручный Топор, сокрушительная сила, проверенная веками. Рубит, сокрушает, уничтожает. Каждый взмах несет смерть. Никто не устоит перед его мощью.",
+		"price": 300
+	},
+
+	{
+		"id": "PersistentThreatCleaverRecolor",
+		"type": "weapons",
+		"path": "PersistentThreatCleaverRecolor",
+		"img": "/src/assets/img/weapons/bg/two-handed/axes/Persistent-Threat-Cleaver-recolor.png",
+		"objectFit": false,
+		"title": "Колун Неизменной Угрозы из Другого Мира",
+		"description": "Двуручный Топор, сокрушительная сила, проверенная веками. Рубит, сокрушает, уничтожает. Каждый взмах несет смерть. Никто не устоит перед его мощью.",
+		"price": 300
+	},
+
+	{
 		"id": "ValdrakkenGuardsSkullsplitter",
 		"type": "weapons",
 		"path": "ValdrakkenGuardsSkullsplitter",
@@ -3366,12 +3388,34 @@
 	},
 
 	{
+		"id": "LamplightersGreataxe",
+		"type": "weapons",
+		"path": "LamplightersGreataxe",
+		"img": "/src/assets/img/weapons/bg/two-handed/axes/Lamplighters-Greataxe.png",
+		"objectFit": false,
+		"title": "Большой Топор Фонарщика",
+		"description": "Двуручный Топор, сокрушительная сила, проверенная веками. Рубит, сокрушает, уничтожает. Каждый взмах несет смерть. Никто не устоит перед его мощью.",
+		"price": 300
+	},
+
+	{
 		"id": "EarthenLandlubbersGreataxe",
 		"type": "weapons",
 		"path": "EarthenLandlubbersGreataxe",
 		"img": "/src/assets/img/weapons/bg/two-handed/axes/Earthen-Landlubbers-Greataxe.png",
 		"objectFit": false,
 		"title": "Большой Топор Земельника Салаги",
+		"description": "Двуручный Топор, сокрушительная сила, проверенная веками. Рубит, сокрушает, уничтожает. Каждый взмах несет смерть. Никто не устоит перед его мощью.",
+		"price": 300
+	},
+
+	{
+		"id": "EarthenLandlubbersGreataxeRecolor",
+		"type": "weapons",
+		"path": "EarthenLandlubbersGreataxeRecolor",
+		"img": "/src/assets/img/weapons/bg/two-handed/axes/Earthen-Landlubbers-Greataxe-recolor.png",
+		"objectFit": false,
+		"title": "Большой Топор Земельника Салаги из Другого Мира",
 		"description": "Двуручный Топор, сокрушительная сила, проверенная веками. Рубит, сокрушает, уничтожает. Каждый взмах несет смерть. Никто не устоит перед его мощью.",
 		"price": 300
 	},
@@ -3388,12 +3432,12 @@
 	},
 
 	{
-		"id": "LamplightersGreataxe",
+		"id": "EverforgedGreataxeRecolor",
 		"type": "weapons",
-		"path": "LamplightersGreataxe",
-		"img": "/src/assets/img/weapons/bg/two-handed/axes/Lamplighters-Greataxe.png",
+		"path": "EverforgedGreataxeRecolor",
+		"img": "/src/assets/img/weapons/bg/two-handed/axes/Everforged-Greataxe-recolor.png",
 		"objectFit": false,
-		"title": "Большой Топор Фонарщика",
+		"title": "Выкованный Навеки Большой Топор из Другого Мира",
 		"description": "Двуручный Топор, сокрушительная сила, проверенная веками. Рубит, сокрушает, уничтожает. Каждый взмах несет смерть. Никто не устоит перед его мощью.",
 		"price": 300
 	},

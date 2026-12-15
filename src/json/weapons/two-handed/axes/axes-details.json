@@ -329,7 +329,7 @@
 			"main": [
 				{"value": "+28", "name": "к силе"},
 				{"value": "+28", "name": "к ловкости"},
-				{"value": "+38", "name": "к интелекту"},
+				{"value": "+38", "name": "к интеллекту"},
 				{"value": "+12", "name": "к выносливости"}
 			]
 		},
@@ -361,7 +361,7 @@
 			"main": [
 				{"value": "+28", "name": "к силе"},
 				{"value": "+28", "name": "к ловкости"},
-				{"value": "+38", "name": "к интелекту"},
+				{"value": "+38", "name": "к интеллекту"},
 				{"value": "+12", "name": "к выносливости"}
 			]
 		},
@@ -393,7 +393,7 @@
 			"main": [
 				{"value": "+28", "name": "к силе"},
 				{"value": "+28", "name": "к ловкости"},
-				{"value": "+38", "name": "к интелекту"},
+				{"value": "+38", "name": "к интеллекту"},
 				{"value": "+12", "name": "к выносливости"}
 			]
 		},
@@ -425,7 +425,7 @@
 			"main": [
 				{"value": "+28", "name": "к силе"},
 				{"value": "+28", "name": "к ловкости"},
-				{"value": "+38", "name": "к интелекту"},
+				{"value": "+38", "name": "к интеллекту"},
 				{"value": "+12", "name": "к выносливости"}
 			]
 		},
@@ -3722,7 +3722,7 @@
 			],
 			"secondary": [
 				{"value": "+5", "name": "к критическому удару"},
-				{"value": "+4", "name": "к к универсальности"}
+				{"value": "+4", "name": "к универсальности"}
 			]
 		},
 		"price": 300,
@@ -3755,7 +3755,7 @@
 			],
 			"secondary": [
 				{"value": "+5", "name": "к критическому удару"},
-				{"value": "+4", "name": "к к универсальности"}
+				{"value": "+4", "name": "к универсальности"}
 			]
 		},
 		"price": 300,
@@ -3788,7 +3788,7 @@
 			],
 			"secondary": [
 				{"value": "+4", "name": "к критическому удару"},
-				{"value": "+5", "name": "к к универсальности"}
+				{"value": "+5", "name": "к универсальности"}
 			],
 			"third": [
 				{"value": "", "name": "бесцветное гнездо"},
@@ -3826,7 +3826,7 @@
 			],
 			"secondary": [
 				{"value": "+4", "name": "к критическому удару"},
-				{"value": "+5", "name": "к к универсальности"}
+				{"value": "+5", "name": "к универсальности"}
 			],
 			"third": [
 				{"value": "", "name": "бесцветное гнездо"},
@@ -8282,7 +8282,7 @@
 			],
 			"secondary": [
 				{"value": "+5", "name": "к критическому удару"},
-				{"value": "+5", "name": "к искусност"}
+				{"value": "+5", "name": "к искусности"}
 			]
 		},
 		"price": 300,
@@ -8316,7 +8316,7 @@
 			],
 			"secondary": [
 				{"value": "+5", "name": "к критическому удару"},
-				{"value": "+5", "name": "к искусност"}
+				{"value": "+5", "name": "к искусности"}
 			]
 		},
 		"price": 300,
@@ -8350,7 +8350,7 @@
 			],
 			"secondary": [
 				{"value": "+5", "name": "к критическому удару"},
-				{"value": "+5", "name": "к искусност"}
+				{"value": "+5", "name": "к искусности"}
 			]
 		},
 		"price": 300,
@@ -9478,92 +9478,204 @@
 
 	{
 		"id": "HellscreamsRequiemRaidFinder",
-		"type": "two-handed-weapons",
+		"type": "epic",
 		"path": "",
 		"weaponType": "Двуручный Топор",
-		"label": "Эпический",
+		"version":"Поиск Рейда",
+		"label": "Эпическое",
 		"img": "/src/assets/img/weapons/bg/two-handed/axes/Hellscreams-Requiem-raid-finder.png",
+		"model3d": "/src/assets/img/weapons/bg/two-handed/axes/model3d/Hellscreams-Requiem-raid-finder.glb",
 		"objectFit": false,
-		"title": "Реквием Адского Крика (Поиск Рейда)",
-		"description": "Поиск рейда Уровень предмета: 49 Становится персональным при получении Двуручное Топор Урон: 17 - 36 Скорость 3.60 (7.4 ед. урона в секунду)+10 к силе +15 к выносливости +10 к критическому удару (0.22% на 90 ур.) +10 к искусности (0.22% на 90 ур.) Прочность: 120 / 120 Требуется 60-й ур. Цена продажи: 8 36 67 Добывается с: Раздиратель душ Дормацайн Вероятность получения: 7.89%",
-		"dmg": 1000,
-		"speed": 2.6,
-		"price": 300
+		"title": "Реквием Адского Крика",
+		"description": "Двуручный Топор, сокрушительная сила, проверенная веками. Рубит, сокрушает, уничтожает. Каждый взмах несет смерть. Никто не устоит перед его мощью.",
+		"stats": {
+			"general": [
+				{"value": "50", "name": "Уровень предмета"},
+				{"value": "17 - 36 (7.4 ед. урона в секунду)", "name": "Урон"},
+				{"value": 60, "name": "Требуется уровень"},
+				{"value": 3.6, "name": "Скорость"}
+			],
+			"main": [
+				{"value": "+10", "name": "к силе"},
+				{"value": "+15", "name": "к выносливости"}
+			],
+			"secondary": [
+				{"value": "+10", "name": "к критическому удару"},
+				{"value": "+10", "name": "к искусности"}
+			]
+		},
+		"price": 300,
+		"settings": {
+			"centerPosition": [0, -0.1, 0]
+		}
 	},
 
 	{
 		"id": "HellscreamsRequiemNormal",
-		"type": "two-handed-weapons",
+		"type": "epic",
 		"path": "",
 		"weaponType": "Двуручный Топор",
-		"label": "Эпический",
+		"label": "Эпическое",
 		"img": "/src/assets/img/weapons/bg/two-handed/axes/Hellscreams-Requiem-normal.png",
+		"model3d": "/src/assets/img/weapons/bg/two-handed/axes/model3d/Hellscreams-Requiem-normal.glb",
 		"objectFit": false,
 		"title": "Реквием Адского Крика",
-		"description": "Уровень предмета: 49 Становится персональным при получении Двуручное Топор Урон: 17 - 36 Скорость 3.60 (7.4 ед. урона в секунду) +10 к силе +15 к выносливости +10 к критическому удару (0.22% на 90 ур.) +10 к искусности (0.22% на 90 ур.) Прочность: 120 / 120 Требуется 60-й ур. Цена продажи: 8 36 67 Добывается с: Раздиратель душ Дормацайн Вероятность получения: 7.89%",
-		"dmg": 1000,
-		"speed": 2.6,
-		"price": 300
+		"description": "Двуручный Топор, сокрушительная сила, проверенная веками. Рубит, сокрушает, уничтожает. Каждый взмах несет смерть. Никто не устоит перед его мощью.",
+		"stats": {
+			"general": [
+				{"value": "52", "name": "Уровень предмета"},
+				{"value": "18 - 38 (7.7 ед. урона в секунду)", "name": "Урон"},
+				{"value": 60, "name": "Требуется уровень"},
+				{"value": 3.6, "name": "Скорость"}
+			],
+			"main": [
+				{"value": "+12", "name": "к силе"},
+				{"value": "+16", "name": "к выносливости"}
+			],
+			"secondary": [
+				{"value": "+12", "name": "к критическому удару"},
+				{"value": "+12", "name": "к искусности"}
+			]
+		},
+		"price": 300,
+		"settings": {
+			"centerPosition": [0, -0.1, 0]
+		}
 	},
 
 	{
 		"id": "HellscreamsRequiemHeroic",
-		"type": "two-handed-weapons",
+		"type": "epic",
 		"path": "",
 		"weaponType": "Двуручный Топор",
-		"label": "Эпический",
+		"version": "Героический",
+		"label": "Эпическое",
 		"img": "/src/assets/img/weapons/bg/two-handed/axes/Hellscreams-Requiem-heroic.png",
+		"model3d": "/src/assets/img/weapons/bg/two-handed/axes/model3d/Hellscreams-Requiem-heroic.glb",
 		"objectFit": false,
-		"title": "Реквием Адского Крика (Героический)",
-		"description": "Героический Уровень предмета: 49 Становится персональным при получении Двуручное Топор Урон: 17 - 36 Скорость 3.60 (7.4 ед. урона в секунду) +10 к силе +15 к выносливости +10 к критическому удару (0.22% на 90 ур.) +10 к искусности (0.22% на 90 ур.) Прочность: 120 / 120 Требуется 60-й ур. Цена продажи: 8 36 67 Добывается с: Раздиратель душ Дормацайн Вероятность получения: 7.89%",
-		"dmg": 1000,
-		"speed": 2.6,
-		"price": 300
+		"title": "Реквием Адского Крика",
+		"description": "Двуручный Топор, сокрушительная сила, проверенная веками. Рубит, сокрушает, уничтожает. Каждый взмах несет смерть. Никто не устоит перед его мощью.",
+		"stats": {
+			"general": [
+				{"value": "54", "name": "Уровень предмета"},
+				{"value": "20 - 40 (8.3 ед. урона в секунду)", "name": "Урон"},
+				{"value": 60, "name": "Требуется уровень"},
+				{"value": 3.6, "name": "Скорость"}
+			],
+			"main": [
+				{"value": "+15", "name": "к силе"},
+				{"value": "+20", "name": "к выносливости"}
+			],
+			"secondary": [
+				{"value": "+15", "name": "к критическому удару"},
+				{"value": "+15", "name": "к искусности"}
+			]
+		},
+		"price": 300,
+		"settings": {
+			"centerPosition": [0, -0.1, 0]
+		}
 	},
 
 	{
 		"id": "HellscreamsRequiemMythic",
-		"type": "two-handed-weapons",
+		"type": "epic",
 		"path": "",
 		"weaponType": "Двуручный Топор",
-		"label": "Эпический",
+		"version": "Эпохальный",
+		"label": "Эпическое",
 		"img": "/src/assets/img/weapons/bg/two-handed/axes/Hellscreams-Requiem-mythic.png",
+		"model3d": "/src/assets/img/weapons/bg/two-handed/axes/model3d/Hellscreams-Requiem-mythic.glb",
 		"objectFit": false,
-		"title": "Реквием Адского Крика (Эпохальный)",
-		"description": "Эпохальный Уровень предмета: 49 Становится персональным при получении Двуручное Топор Урон: 17 - 36 Скорость 3.60 (7.4 ед. урона в секунду) +10 к силе +15 к выносливости +10 к критическому удару (0.22% на 90 ур.) +10 к искусности (0.22% на 90 ур.) Прочность: 120 / 120 Требуется 60-й ур. Цена продажи: 8 36 67 Добывается с: Раздиратель душ Дормацайн Вероятность получения: 7.89%",
-		"dmg": 1000,
-		"speed": 2.6,
-		"price": 300
+		"title": "Реквием Адского Крика",
+		"description": "Двуручный Топор, сокрушительная сила, проверенная веками. Рубит, сокрушает, уничтожает. Каждый взмах несет смерть. Никто не устоит перед его мощью.",
+		"stats": {
+			"general": [
+				{"value": "56", "name": "Уровень предмета"},
+				{"value": "25 - 45 (9.7 ед. урона в секунду)", "name": "Урон"},
+				{"value": 60, "name": "Требуется уровень"},
+				{"value": 3.6, "name": "Скорость"}
+			],
+			"main": [
+				{"value": "+20", "name": "к силе"},
+				{"value": "+25", "name": "к выносливости"}
+			],
+			"secondary": [
+				{"value": "+25", "name": "к критическому удару"},
+				{"value": "+25", "name": "к искусности"}
+			]
+		},
+		"price": 300,
+		"settings": {
+			"centerPosition": [0, -0.1, 0]
+		}
 	},
 
 	{
 		"id": "UnchainedGladiatorsGreataxe",
-		"type": "two-handed-weapons",
+		"type": "epic",
 		"path": "",
 		"weaponType": "Двуручный Топор",
-		"label": "Эпический",
+		"label": "Эпическое",
 		"img": "/src/assets/img/weapons/bg/two-handed/axes/Unchained-Gladiators-Greataxe.png",
+		"model3d": "/src/assets/img/weapons/bg/two-handed/axes/model3d/Unchained-Gladiators-Greataxe.glb",
 		"objectFit": false,
 		"title": "Двуручный Топор Освобожденного Гладиатора",
-		"description": "Уровень предмета: 44 Становится персональным при получении Двуручное Топор Урон: 15 - 33 Скорость 3.60 (6.7 ед. урона в секунду) +9 к силе +14 к выносливости +12 к универсальности (0.22% на 90 ур.) +6 к искусности (0.13% на 90 ур.) Прочность: 120 / 120 Требуется 60-й ур. Цена продажи: 95 60 72",
-		"dmg": 1000,
-		"speed": 2.6,
-		"price": 300
+		"description": "Двуручный Топор, сокрушительная сила, проверенная веками. Рубит, сокрушает, уничтожает. Каждый взмах несет смерть. Никто не устоит перед его мощью.",
+		"stats": {
+			"general": [
+				{"value": "44", "name": "Уровень предмета"},
+				{"value": "15 - 33 (6.7 ед. урона в секунду)", "name": "Урон"},
+				{"value": 60, "name": "Требуется уровень"},
+				{"value": 3.6, "name": "Скорость"}
+			],
+			"main": [
+				{"value": "+9", "name": "к силе"},
+				{"value": "+14", "name": "к выносливости"}
+			],
+			"secondary": [
+				{"value": "+12", "name": "к универсальности"},
+				{"value": "+6", "name": "к искусности"}
+			]
+		},
+		"price": 300,
+		"settings": {
+			"centerPosition": [0, -0.1, 0]
+		}
 	},
 
 	{
 		"id": "UnchainedGladiatorsGreataxeElite",
-		"type": "two-handed-weapons",
+		"type": "epic",
 		"path": "",
 		"weaponType": "Двуручный Топор",
-		"label": "Эпический",
+		"version": "Элитный",
+		"label": "Эпическое",
 		"img": "/src/assets/img/weapons/bg/two-handed/axes/Unchained-Gladiators-Greataxe-elite.png",
+		"model3d": "/src/assets/img/weapons/bg/two-handed/axes/model3d/Unchained-Gladiators-Greataxe-elite.glb",
 		"objectFit": false,
-		"title": "Двуручный Топор Освобожденного Гладиатора (Элитный)",
-		"description": "Элитный Уровень предмета: 44 Становится персональным при получении Двуручное Топор Урон: 15 - 33 Скорость 3.60 (6.7 ед. урона в секунду) +9 к силе +14 к выносливости +12 к универсальности (0.22% на 90 ур.) +6 к искусности (0.13% на 90 ур.) Прочность: 120 / 120 Требуется 60-й ур. Цена продажи: 4 58 68",
-		"dmg": 1000,
-		"speed": 2.6,
-		"price": 300
+		"title": "Двуручный Топор Освобожденного Гладиатора",
+		"description": "Двуручный Топор, сокрушительная сила, проверенная веками. Рубит, сокрушает, уничтожает. Каждый взмах несет смерть. Никто не устоит перед его мощью.",
+		"stats": {
+			"general": [
+				{"value": "46", "name": "Уровень предмета"},
+				{"value": "20 - 35 (7.6 ед. урона в секунду)", "name": "Урон"},
+				{"value": 60, "name": "Требуется уровень"},
+				{"value": 3.6, "name": "Скорость"}
+			],
+			"main": [
+				{"value": "+12", "name": "к силе"},
+				{"value": "+16", "name": "к выносливости"}
+			],
+			"secondary": [
+				{"value": "+15", "name": "к универсальности"},
+				{"value": "+10", "name": "к искусности"}
+			]
+		},
+		"price": 300,
+		"settings": {
+			"centerPosition": [0, -0.1, 0]
+		}
 	},
 
 	{
@@ -9623,7 +9735,7 @@
 			],
 			"secondary": [
 				{"value": "+12", "name": "к критическому удару"},
-				{"value": "+12", "name": "к скорости "}
+				{"value": "+12", "name": "к скорости"}
 			]
 		},
 		"price": 300
@@ -9653,7 +9765,7 @@
 			],
 			"secondary": [
 				{"value": "+9", "name": "к критическому удару"},
-				{"value": "+9", "name": "к скорости "}
+				{"value": "+9", "name": "к скорости"}
 			]
 		},
 		"price": 300
@@ -9683,7 +9795,67 @@
 			],
 			"secondary": [
 				{"value": "+9", "name": "к критическому удару"},
-				{"value": "+9", "name": "к скорости "}
+				{"value": "+9", "name": "к скорости"}
+			]
+		},
+		"price": 300
+	},
+
+	{
+		"id": "PersistentThreatCleaver",
+		"type": "common",
+		"path": "",
+		"weaponType": "Двуручный Топор",
+		"label": "Необычное",
+		"img": "/src/assets/img/weapons/bg/two-handed/axes/Persistent-Threat-Cleaver.png",
+		"model3d": "/src/assets/img/weapons/bg/two-handed/axes/model3d/Persistent-Threat-Cleaver.glb",
+		"objectFit": false,
+		"title": "Колун Неизменной Угрозы",
+		"description": "Двуручный Топор, сокрушительная сила, проверенная веками. Рубит, сокрушает, уничтожает. Каждый взмах несет смерть. Никто не устоит перед его мощью.",
+		"stats": {
+			"general": [
+				{"value": "44", "name": "Уровень предмета"},
+				{"value": "15 - 33 (6.7 ед. урона в секунду)", "name": "Урон"},
+				{"value": 58, "name": "Требуется уровень"},
+				{"value": 3.6, "name": "Скорость"}
+			],
+			"main": [
+				{"value": "+9", "name": "к силе"},
+				{"value": "+14", "name": "к выносливости"}
+			],
+			"secondary": [
+				{"value": "+10", "name": "к скорости"},
+				{"value": "+8", "name": "к универсальности"}
+			]
+		},
+		"price": 300
+	},
+
+	{
+		"id": "PersistentThreatCleaverRecolor",
+		"type": "common",
+		"path": "",
+		"weaponType": "Двуручный Топор",
+		"label": "Необычное",
+		"img": "/src/assets/img/weapons/bg/two-handed/axes/Persistent-Threat-Cleaver-recolor.png",
+		"model3d": "/src/assets/img/weapons/bg/two-handed/axes/model3d/Persistent-Threat-Cleaver-recolor.glb",
+		"objectFit": false,
+		"title": "Колун Неизменной Угрозы из Другого Мира",
+		"description": "Двуручный Топор, сокрушительная сила, проверенная веками. Рубит, сокрушает, уничтожает. Каждый взмах несет смерть. Никто не устоит перед его мощью.",
+		"stats": {
+			"general": [
+				{"value": "44", "name": "Уровень предмета"},
+				{"value": "15 - 33 (6.7 ед. урона в секунду)", "name": "Урон"},
+				{"value": 58, "name": "Требуется уровень"},
+				{"value": 3.6, "name": "Скорость"}
+			],
+			"main": [
+				{"value": "+9", "name": "к силе"},
+				{"value": "+14", "name": "к выносливости"}
+			],
+			"secondary": [
+				{"value": "+10", "name": "к скорости"},
+				{"value": "+8", "name": "к универсальности"}
 			]
 		},
 		"price": 300
@@ -9713,7 +9885,7 @@
 			],
 			"secondary": [
 				{"value": "+8", "name": "к критическому удару"},
-				{"value": "+14", "name": "к скорости "}
+				{"value": "+14", "name": "к скорости"}
 			]
 		},
 		"price": 300,
@@ -9746,7 +9918,7 @@
 			],
 			"secondary": [
 				{"value": "+8", "name": "к критическому удару"},
-				{"value": "+14", "name": "к скорости "}
+				{"value": "+14", "name": "к скорости"}
 			]
 		},
 		"price": 300,
@@ -9779,7 +9951,7 @@
 			],
 			"secondary": [
 				{"value": "+8", "name": "к критическому удару"},
-				{"value": "+14", "name": "к скорости "}
+				{"value": "+14", "name": "к скорости"}
 			]
 		},
 		"price": 300,
@@ -9812,7 +9984,7 @@
 			],
 			"secondary": [
 				{"value": "+8", "name": "к критическому удару"},
-				{"value": "+14", "name": "к скорости "}
+				{"value": "+14", "name": "к скорости"}
 			]
 		},
 		"price": 300,
@@ -9845,7 +10017,7 @@
 			],
 			"secondary": [
 				{"value": "+8", "name": "к критическому удару"},
-				{"value": "+14", "name": "к скорости "}
+				{"value": "+14", "name": "к скорости"}
 			]
 		},
 		"price": 300,
@@ -9878,7 +10050,7 @@
 			],
 			"secondary": [
 				{"value": "+8", "name": "к критическому удару"},
-				{"value": "+14", "name": "к скорости "}
+				{"value": "+14", "name": "к скорости"}
 			]
 		},
 		"price": 300,
@@ -9952,48 +10124,169 @@
 	},
 
 	{
-		"id": "EarthenLandlubbersGreataxe",
-		"type": "two-handed-weapons",
+		"id": "LamplightersGreataxe",
+		"type": "common",
 		"path": "",
 		"weaponType": "Двуручный Топор",
-		"label": "Эпический",
+		"label": "Необычное",
+		"img": "/src/assets/img/weapons/bg/two-handed/axes/Lamplighters-Greataxe.png",
+		"model3d": "/src/assets/img/weapons/bg/two-handed/axes/model3d/Lamplighters-Greataxe.glb",
+		"objectFit": false,
+		"title": "Большой Топор Фонарщика",
+		"description": "Двуручный Топор, сокрушительная сила, проверенная веками. Рубит, сокрушает, уничтожает. Каждый взмах несет смерть. Никто не устоит перед его мощью.",
+		"stats": {
+			"general": [
+				{"value": "80", "name": "Уровень предмета"},
+				{"value": "20 - 40 (8.3 ед. урона в секунду)", "name": "Урон"},
+				{"value": 70, "name": "Требуется уровень"},
+				{"value": 3.6, "name": "Скорость"}
+			],
+			"main": [
+				{"value": "+18", "name": "к силе"},
+				{"value": "+27", "name": "к выносливости"}
+			]
+		},
+		"price": 300,
+		"settings": {
+			"cameraPosition": [0, 0, 4.7],
+			"centerPosition": [0, -0.1, 0]
+		}
+	},
+
+	{
+		"id": "EarthenLandlubbersGreataxe",
+		"type": "epic",
+		"path": "",
+		"weaponType": "Двуручный Топор",
+		"label": "Эпическое",
 		"img": "/src/assets/img/weapons/bg/two-handed/axes/Earthen-Landlubbers-Greataxe.png",
+		"model3d": "/src/assets/img/weapons/bg/two-handed/axes/model3d/Earthen-Landlubbers-Greataxe.glb",
 		"objectFit": false,
 		"title": "Большой Топор Земельника Салаги",
-		"description": "Уровень предмета: 89 Становится персональным при получении Двуручное Топор Урон: 33 - 70 Скорость 3.60 (14.3 ед. урона в секунду) +19 к силе +46 к выносливости +23 к критическому удару (0.50% на 90 ур.) +16 к скорости (0.36% на 90 ур.) Прочность: 120 / 120 Требуется 80-й ур. Цена продажи: 128 15 30",
-		"dmg": 1000,
-		"speed": 2.6,
-		"price": 300
+		"description": "Двуручный Топор, сокрушительная сила, проверенная веками. Рубит, сокрушает, уничтожает. Каждый взмах несет смерть. Никто не устоит перед его мощью.",
+		"stats": {
+			"general": [
+				{"value": "90", "name": "Уровень предмета"},
+				{"value": "15 - 30 (6.2 ед. урона в секунду)", "name": "Урон"},
+				{"value": 80, "name": "Требуется уровень"},
+				{"value": 3.6, "name": "Скорость"}
+			],
+			"main": [
+				{"value": "+19", "name": "к силе"},
+				{"value": "+51", "name": "к выносливости"}
+			],
+			"secondary": [
+				{"value": "+23", "name": "к критическому удару"},
+				{"value": "+16", "name": "к скорости"}
+			]
+		},
+		"price": 300,
+		"settings": {
+			"cameraPosition": [0, 0, 4.7],
+			"centerPosition": [0, -0.1, 0]
+		}
+	},
+
+	{
+		"id": "EarthenLandlubbersGreataxeRecolor",
+		"type": "epic",
+		"path": "",
+		"weaponType": "Двуручный Топор",
+		"label": "Эпическое",
+		"img": "/src/assets/img/weapons/bg/two-handed/axes/Earthen-Landlubbers-Greataxe-recolor.png",
+		"model3d": "/src/assets/img/weapons/bg/two-handed/axes/model3d/Earthen-Landlubbers-Greataxe-recolor.glb",
+		"objectFit": false,
+		"title": "Большой Топор Земельника Салаги из Другого Мира",
+		"description": "Двуручный Топор, сокрушительная сила, проверенная веками. Рубит, сокрушает, уничтожает. Каждый взмах несет смерть. Никто не устоит перед его мощью.",
+		"stats": {
+			"general": [
+				{"value": "90", "name": "Уровень предмета"},
+				{"value": "15 - 30 (6.2 ед. урона в секунду)", "name": "Урон"},
+				{"value": 80, "name": "Требуется уровень"},
+				{"value": 3.6, "name": "Скорость"}
+			],
+			"main": [
+				{"value": "+19", "name": "к силе"},
+				{"value": "+51", "name": "к выносливости"}
+			],
+			"secondary": [
+				{"value": "+23", "name": "к критическому удару"},
+				{"value": "+16", "name": "к скорости"}
+			]
+		},
+		"price": 300,
+		"settings": {
+			"cameraPosition": [0, 0, 4.7],
+			"centerPosition": [0, -0.1, 0]
+		}
 	},
 
 	{
 		"id": "EverforgedGreataxe",
-		"type": "two-handed-weapons",
+		"type": "epic",
 		"path": "",
 		"weaponType": "Двуручный Топор",
-		"label": "Эпический",
+		"label": "Эпическое",
 		"img": "/src/assets/img/weapons/bg/two-handed/axes/Everforged-Greataxe.png",
+		"model3d": "/src/assets/img/weapons/bg/two-handed/axes/model3d/Everforged-Greataxe.glb",
 		"objectFit": false,
 		"title": "Выкованный Навеки Большой Топор",
-		"description": "Уровень предмета: 593 Становится персональным при получении Двуручное Топор Урон: 31 - 65 Скорость 3.60 (1,585 ед. урона в секунду) +2 106 к [ловкости или силе] +40 977 к выносливости +695 к случайному параметру 1 (0.00% на 90 ур.) +695 к случайному параметру 2 (33.10% на 90 ур.) Прочность: 120 / 120 Требуется 80-й ур. Цена продажи: 180 3 13",
-		"dmg": 1000,
-		"speed": 2.6,
-		"price": 300
+		"description": "Двуручный Топор, сокрушительная сила, проверенная веками. Рубит, сокрушает, уничтожает. Каждый взмах несет смерть. Никто не устоит перед его мощью.",
+		"stats": {
+			"general": [
+				{"value": "90", "name": "Уровень предмета"},
+				{"value": "15 - 30 (6.2 ед. урона в секунду)", "name": "Урон"},
+				{"value": 80, "name": "Требуется уровень"},
+				{"value": 3.6, "name": "Скорость"}
+			],
+			"main": [
+				{"value": "+19", "name": "к силе"},
+				{"value": "+51", "name": "к выносливости"}
+			],
+			"secondary": [
+				{"value": "+23", "name": "к критическому удару"},
+				{"value": "+16", "name": "к искусности"}
+			]
+		},
+		"price": 300,
+		"settings": {
+			"cameraPosition": [0, 0, 4.7],
+			"centerPosition": [0, -0.1, 0]
+		}
 	},
 
 	{
-		"id": "LamplightersGreataxe",
-		"type": "two-handed-weapons",
+		"id": "EverforgedGreataxeRecolor",
+		"type": "epic",
 		"path": "",
 		"weaponType": "Двуручный Топор",
-		"label": "Эпический",
-		"img": "/src/assets/img/weapons/bg/two-handed/axes/Lamplighters-Greataxe.png",
+		"label": "Эпическое",
+		"img": "/src/assets/img/weapons/bg/two-handed/axes/Everforged-Greataxe-recolor.png",
+		"model3d": "/src/assets/img/weapons/bg/two-handed/axes/model3d/Everforged-Greataxe-recolor.glb",
 		"objectFit": false,
-		"title": "Большой Топор Фонарщика",
-		"description": "Уровень предмета: 79 Становится персональным при надевании Двуручное Топор Урон: 30 - 64 Скорость 3.60 (13.1 ед. урона в секунду) +18 к силе +26 к выносливости +367 Крит  (7.98% на 90 ур.)(7.98% @ L90) +367 Универсальность  (6.80% на 90 ур.)(6.8% @ L90) +367 Искусность  (7.98% на 90 ур.)(7.98 @ L90) +367 Скор  (8.34% на 90 ур.)(8.34% @ L90) Прочность: 100 / 100 Требуется 70-й ур. Цена продажи: 53 67 83",
-		"dmg": 1000,
-		"speed": 2.6,
-		"price": 300
+		"title": "Выкованный Навеки Большой Топор из Другого Мира",
+		"description": "Двуручный Топор, сокрушительная сила, проверенная веками. Рубит, сокрушает, уничтожает. Каждый взмах несет смерть. Никто не устоит перед его мощью.",
+		"stats": {
+			"general": [
+				{"value": "90", "name": "Уровень предмета"},
+				{"value": "15 - 30 (6.2 ед. урона в секунду)", "name": "Урон"},
+				{"value": 80, "name": "Требуется уровень"},
+				{"value": 3.6, "name": "Скорость"}
+			],
+			"main": [
+				{"value": "+19", "name": "к силе"},
+				{"value": "+51", "name": "к выносливости"}
+			],
+			"secondary": [
+				{"value": "+23", "name": "к критическому удару"},
+				{"value": "+16", "name": "к искусности"}
+			]
+		},
+		"price": 300,
+		"settings": {
+			"cameraPosition": [0, 0, 4.7],
+			"centerPosition": [0, -0.1, 0]
+		}
 	},
 
 	{
