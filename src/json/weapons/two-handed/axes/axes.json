@@ -770,6 +770,17 @@
 	},
 
 	{
+		"id": "OgreSplittingAxeRecolor",
+		"type": "weapons",
+		"path": "OgreSplittingAxeRecolor",
+		"img": "/src/assets/img/weapons/bg/two-handed/axes/Ogre-Splitting-Axe-recolor.png",
+		"objectFit": false,
+		"title": "Огрский Раскалывающий Топор из Другого Мира",
+		"description": "Двуручный Топор, сокрушительная сила, проверенная веками. Рубит, сокрушает, уничтожает. Каждый взмах несет смерть. Никто не устоит перед его мощью.",
+		"price": 300
+	},
+
+	{
 		"id": "GhostlyBattleAxe",
 		"type": "weapons",
 		"path": "GhostlyBattleAxe",
@@ -787,6 +798,17 @@
 		"img": "/src/assets/img/weapons/bg/two-handed/axes/Lucky-Strike-Axe.png",
 		"objectFit": false,
 		"title": "Топор Счастливого Удара",
+		"description": "Двуручный Топор, сокрушительная сила, проверенная веками. Рубит, сокрушает, уничтожает. Каждый взмах несет смерть. Никто не устоит перед его мощью.",
+		"price": 300
+	},
+
+	{
+		"id": "LuckyStrikeAxeRecolor",
+		"type": "weapons",
+		"path": "LuckyStrikeAxeRecolor",
+		"img": "/src/assets/img/weapons/bg/two-handed/axes/Lucky-Strike-Axe-recolor.png",
+		"objectFit": false,
+		"title": "Топор Счастливого Удара из Другого Мира",
 		"description": "Двуручный Топор, сокрушительная сила, проверенная веками. Рубит, сокрушает, уничтожает. Каждый взмах несет смерть. Никто не устоит перед его мощью.",
 		"price": 300
 	},

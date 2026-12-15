@@ -2150,6 +2150,35 @@
 	},
 
 	{
+		"id": "OgreSplittingAxeRecolor",
+		"type": "common",
+		"path": "",
+		"weaponType": "Двуручный Топор",
+		"label": "Необычное",
+		"img": "/src/assets/img/weapons/bg/two-handed/axes/Ogre-Splitting-Axe-recolor.png",
+		"model3d": "/src/assets/img/weapons/bg/two-handed/axes/model3d/Ogre-Splitting-Axe-recolor.glb",
+		"objectFit": false,
+		"title": "Огрский Раскалывающий Топор из Другого Мира",
+		"description": "Двуручный Топор, сокрушительная сила, проверенная веками. Рубит, сокрушает, уничтожает. Каждый взмах несет смерть. Никто не устоит перед его мощью.",
+		"stats": {
+			"general": [
+				{"value": "14", "name": "Уровень предмета"},
+				{"value": "6 - 13 (2.6 ед. урона в секунду)", "name": "Урон"},
+				{"value": 25, "name": "Требуется уровень"},
+				{"value": 3.6, "name": "Скорость"}
+			],
+			"main": [
+				{"value": "+4", "name": "к силе"},
+				{"value": "+6", "name": "к выносливости"}
+			]
+		},
+		"price": 300,
+		"settings": {
+			"centerPosition": [0, -0.4, 0]
+		}
+	},
+
+	{
 		"id": "GhostlyBattleAxe",
 		"type": "common",
 		"path": "",
@@ -2188,6 +2217,35 @@
 		"model3d": "/src/assets/img/weapons/bg/two-handed/axes/model3d/Lucky-Strike-Axe.glb",
 		"objectFit": false,
 		"title": "Топор Счастливого Удара",
+		"description": "Двуручный Топор, сокрушительная сила, проверенная веками. Рубит, сокрушает, уничтожает. Каждый взмах несет смерть. Никто не устоит перед его мощью.",
+		"stats": {
+			"general": [
+				{"value": "13", "name": "Уровень предмета"},
+				{"value": "5 - 12 (2.4 ед. урона в секунду)", "name": "Урон"},
+				{"value": 24, "name": "Требуется уровень"},
+				{"value": 3.6, "name": "Скорость"}
+			],
+			"main": [
+				{"value": "+3", "name": "к силе"},
+				{"value": "+5", "name": "к выносливости"}
+			]
+		},
+		"price": 300,
+		"settings": {
+			"centerPosition": [0, -0.4, 0]
+		}
+	},
+
+	{
+		"id": "LuckyStrikeAxeRecolor",
+		"type": "common",
+		"path": "",
+		"weaponType": "Двуручный Топор",
+		"label": "Необычное",
+		"img": "/src/assets/img/weapons/bg/two-handed/axes/Lucky-Strike-Axe-recolor.png",
+		"model3d": "/src/assets/img/weapons/bg/two-handed/axes/model3d/Lucky-Strike-Axe-recolor.glb",
+		"objectFit": false,
+		"title": "Топор Счастливого Удара из Другого Мира",
 		"description": "Двуручный Топор, сокрушительная сила, проверенная веками. Рубит, сокрушает, уничтожает. Каждый взмах несет смерть. Никто не устоит перед его мощью.",
 		"stats": {
 			"general": [
