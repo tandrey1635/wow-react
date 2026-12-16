@@ -352,6 +352,17 @@
 	},
 
 	{
+		"id": "BleakwoodHewRecolor",
+		"type": "weapons",
+		"path": "BleakwoodHewRecolor",
+		"img": "/src/assets/img/weapons/bg/two-handed/axes/Bleakwood-Hew-recolor.png",
+		"objectFit": false,
+		"title": "Мрачнолесская Секира из Другого Мира",
+		"description": "Двуручный Топор, сокрушительная сила, проверенная веками. Рубит, сокрушает, уничтожает. Каждый взмах несет смерть. Никто не устоит перед его мощью.",
+		"price": 300
+	},
+
+	{
 		"id": "HellslayerBattleAxe",
 		"type": "weapons",
 		"path": "HellslayerBattleAxe",
@@ -363,12 +374,34 @@
 	},
 
 	{
+		"id": "HellslayerBattleAxeRecolor",
+		"type": "weapons",
+		"path": "HellslayerBattleAxeRecolor",
+		"img": "/src/assets/img/weapons/bg/two-handed/axes/Hellslayer-Battle-Axe-recolor.png",
+		"objectFit": false,
+		"title": "Боевой Топор Рубаки из Другого Мира",
+		"description": "Двуручный Топор, сокрушительная сила, проверенная веками. Рубит, сокрушает, уничтожает. Каждый взмах несет смерть. Никто не устоит перед его мощью.",
+		"price": 300
+	},
+
+	{
 		"id": "WhirlwindAxe",
 		"type": "weapons",
 		"path": "WhirlwindAxe",
 		"img": "/src/assets/img/weapons/bg/two-handed/axes/Whirlwind-Axe.png",
 		"objectFit": false,
 		"title": "Топор Вихря",
+		"description": "Двуручный Топор, сокрушительная сила, проверенная веками. Рубит, сокрушает, уничтожает. Каждый взмах несет смерть. Никто не устоит перед его мощью.",
+		"price": 300
+	},
+
+	{
+		"id": "MokNathalBattleaxe",
+		"type": "weapons",
+		"path": "MokNathalBattleaxe",
+		"img": "/src/assets/img/weapons/bg/two-handed/axes/Mok-Nathal-Battleaxe.png",
+		"objectFit": false,
+		"title": "Боевой Топор Клана Мок'Натал",
 		"description": "Двуручный Топор, сокрушительная сила, проверенная веками. Рубит, сокрушает, уничтожает. Каждый взмах несет смерть. Никто не устоит перед его мощью.",
 		"price": 300
 	},
@@ -2547,6 +2580,50 @@
 		"img": "/src/assets/img/weapons/bg/two-handed/axes/Time-Lost-Wolfbite-Legacy-of-Garad.png",
 		"objectFit": false,
 		"title": "Затерянный во Времени Укус Волка, Наследие Гарада",
+		"description": "Двуручный Топор, сокрушительная сила, проверенная веками. Рубит, сокрушает, уничтожает. Каждый взмах несет смерть. Никто не устоит перед его мощью.",
+		"price": 300
+	},
+
+	{
+		"id": "SkettisBroadaxe",
+		"type": "weapons",
+		"path": "SkettisBroadaxe",
+		"img": "/src/assets/img/weapons/bg/two-handed/axes/Skettis-Broadaxe.png",
+		"objectFit": false,
+		"title": "Широкий Топор из Скеттиса",
+		"description": "Двуручный Топор, сокрушительная сила, проверенная веками. Рубит, сокрушает, уничтожает. Каждый взмах несет смерть. Никто не устоит перед его мощью.",
+		"price": 300
+	},
+
+	{
+		"id": "AuchenaiBroadaxe",
+		"type": "weapons",
+		"path": "AuchenaiBroadaxe",
+		"img": "/src/assets/img/weapons/bg/two-handed/axes/Auchenai-Broadaxe.png",
+		"objectFit": false,
+		"title": "Аукенайский Широкий Топор",
+		"description": "Двуручный Топор, сокрушительная сила, проверенная веками. Рубит, сокрушает, уничтожает. Каждый взмах несет смерть. Никто не устоит перед его мощью.",
+		"price": 300
+	},
+
+	{
+		"id": "GorianBroadaxe",
+		"type": "weapons",
+		"path": "GorianBroadaxe",
+		"img": "/src/assets/img/weapons/bg/two-handed/axes/Gorian-Broadaxe.png",
+		"objectFit": false,
+		"title": "Горианский Широкий Топор",
+		"description": "Двуручный Топор, сокрушительная сила, проверенная веками. Рубит, сокрушает, уничтожает. Каждый взмах несет смерть. Никто не устоит перед его мощью.",
+		"price": 300
+	},
+
+	{
+		"id": "LongclawBroadaxe",
+		"type": "weapons",
+		"path": "LongclawBroadaxe",
+		"img": "/src/assets/img/weapons/bg/two-handed/axes/Longclaw-Broadaxe.png",
+		"objectFit": false,
+		"title": "Широкий Топор Длинного Когтя",
 		"description": "Двуручный Топор, сокрушительная сила, проверенная веками. Рубит, сокрушает, уничтожает. Каждый взмах несет смерть. Никто не устоит перед его мощью.",
 		"price": 300
 	},

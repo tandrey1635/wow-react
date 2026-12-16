@@ -943,6 +943,36 @@
 	},
 
 	{
+		"id": "BleakwoodHewRecolor",
+		"type": "rare",
+		"path": "",
+		"weaponType": "Двуручный Топор",
+		"label": "Редкое",
+		"img": "/src/assets/img/weapons/bg/two-handed/axes/Bleakwood-Hew-recolor.png",
+		"model3d": "/src/assets/img/weapons/bg/two-handed/axes/model3d/Bleakwood-Hew-recolor.glb",
+		"objectFit": false,
+		"title": "Мрачнолесская Секира из Другого Мира",
+		"description": "Двуручный Топор, сокрушительная сила, проверенная веками. Рубит, сокрушает, уничтожает. Каждый взмах несет смерть. Никто не устоит перед его мощью.",
+		"stats": {
+			"general": [
+				{"value": "13", "name": "Уровень предмета"},
+				{"value": "5 - 12 (2.4 ед. урона в секунду)", "name": "Урон"},
+				{"value": 21, "name": "Требуется уровень"},
+				{"value": 3.6, "name": "Скорость"}
+			],
+			"main": [
+				{"value": "+2", "name": "к силе"},
+				{"value": "+1", "name": "к выносливости"}
+			]
+		},
+		"price": 300,
+		"settings": {
+			"cameraPosition": [0, 0, 4.5],
+			"centerPosition": [-0.1, -0.25, 0]
+		}
+	},
+
+	{
 		"id": "HellslayerBattleAxe",
 		"type": "rare",
 		"path": "",
@@ -952,6 +982,36 @@
 		"model3d": "/src/assets/img/weapons/bg/two-handed/axes/model3d/Hellslayer-Battle-Axe.glb",
 		"objectFit": false,
 		"title": "Боевой Топор Рубаки",
+		"description": "Двуручный Топор, сокрушительная сила, проверенная веками. Рубит, сокрушает, уничтожает. Каждый взмах несет смерть. Никто не устоит перед его мощью.",
+		"stats": {
+			"general": [
+				{"value": "12", "name": "Уровень предмета"},
+				{"value": "5 - 11 (2.2 ед. урона в секунду)", "name": "Урон"},
+				{"value": 15, "name": "Требуется уровень"},
+				{"value": 3.6, "name": "Скорость"}
+			],
+			"main": [
+				{"value": "+2", "name": "к выносливости"}
+			]
+		},
+		"effect": "Если на персонаже: Увеличение силы атаки на 1 ед. в бою с нежитью.",
+		"price": 300,
+		"settings": {
+			"cameraPosition": [0, 0, 4.5],
+			"centerPosition": [-0.1, -0.25, 0]
+		}
+	},
+
+	{
+		"id": "HellslayerBattleAxeRecolor",
+		"type": "rare",
+		"path": "",
+		"weaponType": "Двуручный Топор",
+		"label": "Редкое",
+		"img": "/src/assets/img/weapons/bg/two-handed/axes/Hellslayer-Battle-Axe-recolor.png",
+		"model3d": "/src/assets/img/weapons/bg/two-handed/axes/model3d/Hellslayer-Battle-Axe-recolor.glb",
+		"objectFit": false,
+		"title": "Боевой Топор Рубаки из Другого Мира",
 		"description": "Двуручный Топор, сокрушительная сила, проверенная веками. Рубит, сокрушает, уничтожает. Каждый взмах несет смерть. Никто не устоит перед его мощью.",
 		"stats": {
 			"general": [
@@ -992,6 +1052,36 @@
 			"main": [
 				{"value": "+4", "name": "к силе"},
 				{"value": "+4", "name": "к выносливости"}
+			]
+		},
+		"price": 300,
+		"settings": {
+			"cameraPosition": [0, 0, 4.5],
+			"centerPosition": [-0.1, -0.25, 0]
+		}
+	},
+
+	{
+		"id": "MokNathalBattleaxe",
+		"type": "common",
+		"path": "",
+		"weaponType": "Двуручный Топор",
+		"label": "Необычное",
+		"img": "/src/assets/img/weapons/bg/two-handed/axes/Mok-Nathal-Battleaxe.png",
+		"model3d": "/src/assets/img/weapons/bg/two-handed/axes/model3d/Mok-Nathal-Battleaxe.glb",
+		"objectFit": false,
+		"title": "Боевой Топор Клана Мок'Натал",
+		"description": "Двуручный Топор, сокрушительная сила, проверенная веками. Рубит, сокрушает, уничтожает. Каждый взмах несет смерть. Никто не устоит перед его мощью.",
+		"stats": {
+			"general": [
+				{"value": "14", "name": "Уровень предмета"},
+				{"value": "6 - 13 (2.2 ед. урона в секунду)", "name": "Урон"},
+				{"value": 24, "name": "Требуется уровень"},
+				{"value": 3.6, "name": "Скорость"}
+			],
+			"main": [
+				{"value": "+4", "name": "к силе"},
+				{"value": "+6", "name": "к выносливости"}
 			]
 		},
 		"price": 300,
@@ -7412,77 +7502,168 @@
 
 	{
 		"id": "AlgariHeavyAxe",
-		"type": "two-handed-weapons",
+		"type": "rare",
 		"path": "",
 		"weaponType": "Двуручный Топор",
-		"label": "Эпический",
+		"label": "Редкое",
 		"img": "/src/assets/img/weapons/bg/two-handed/axes/Algari-Heavy-Axe.png",
+		"model3d": "/src/assets/img/weapons/bg/two-handed/axes/model3d/Algari-Heavy-Axe.glb",
 		"objectFit": false,
 		"title": "Алгарийский Тяжелый Топор",
-		"description": "Уровень предмета: 558 Становится персональным при получении Двуручное Топор Урон: 30 - 64 Скорость 3.60 (1,144 ед. урона в секунду) +1 520 к силе +37 495 к выносливости +523 к критическому удару (11.37% на 90 ур.) +480 к скорости (10.91% на 90 ур.) Прочность: 85 / 85 Требуется 80-й ур. Цена продажи: 77 44 5",
-		"dmg": 1000,
-		"speed": 2.6,
-		"price": 300
+		"description": "Двуручный Топор, сокрушительная сила, проверенная веками. Рубит, сокрушает, уничтожает. Каждый взмах несет смерть. Никто не устоит перед его мощью.",
+		"stats": {
+			"general": [
+				{"value": "75", "name": "Уровень предмета"},
+				{"value": "29 - 62 (12.6 ед. урона в секунду)", "name": "Урон"},
+				{"value": 80, "name": "Требуется уровень"},
+				{"value": 3.6, "name": "Скорость"}
+			],
+			"main": [
+				{"value": "+17", "name": "к силе"},
+				{"value": "+25", "name": "к выносливости"}
+			],
+			"secondary": [
+				{"value": "+17", "name": "к критическому удару"},
+				{"value": "+17", "name": "к скорости"}
+			]
+		},
+		"price": 300,
+		"settings": {
+			"cameraPosition": [0, 0, 3.8],
+			"centerPosition": [-0.05, 0, 0]
+		}
 	},
 
 	{
 		"id": "IronclawGreatAxe",
-		"type": "two-handed-weapons",
+		"type": "rare",
 		"path": "",
 		"weaponType": "Двуручный Топор",
-		"label": "Эпический",
+		"label": "Редкое",
 		"img": "/src/assets/img/weapons/bg/two-handed/axes/Ironclaw-Great-Axe.png",
+		"model3d": "/src/assets/img/weapons/bg/two-handed/axes/model3d/Ironclaw-Great-Axe.glb",
 		"objectFit": false,
 		"title": "Большой Топор из Когтестали",
-		"description": "Уровень предмета: 545 Становится персональным при надевании Двуручное Топор Урон: 29 - 62 Скорость 3.60 (1,014 ед. урона в секунду) +1 347 к [ловкости или силе] +33 218 к выносливости +444 к случайному параметру 1 (0.00% на 90 ур.) +444 к случайному параметру 2 (21.14% на 90 ур.) Прочность: 100 / 100 Требуется 80-й ур. Цена продажи: 4 14 18",
-		"dmg": 1000,
-		"speed": 2.6,
-		"price": 300
+		"description": "Двуручный Топор, сокрушительная сила, проверенная веками. Рубит, сокрушает, уничтожает. Каждый взмах несет смерть. Никто не устоит перед его мощью.",
+		"stats": {
+			"general": [
+				{"value": "75", "name": "Уровень предмета"},
+				{"value": "29 - 62 (12.6 ед. урона в секунду)", "name": "Урон"},
+				{"value": 80, "name": "Требуется уровень"},
+				{"value": 3.6, "name": "Скорость"}
+			],
+			"main": [
+				{"value": "+17", "name": "к силе"},
+				{"value": "+25", "name": "к выносливости"}
+			],
+			"secondary": [
+				{"value": "+17", "name": "к критическому удару"},
+				{"value": "+17", "name": "к скорости"}
+			]
+		},
+		"price": 300,
+		"settings": {
+			"cameraPosition": [0, 0, 3.8],
+			"centerPosition": [-0.05, 0, 0]
+		}
 	},
 
 	{
 		"id": "ArathiGreataxe",
-		"type": "two-handed-weapons",
+		"type": "common",
 		"path": "",
 		"weaponType": "Двуручный Топор",
-		"label": "Эпический",
+		"label": "Необычное",
 		"img": "/src/assets/img/weapons/bg/two-handed/axes/Arathi-Greataxe.png",
+		"model3d": "/src/assets/img/weapons/bg/two-handed/axes/model3d/Arathi-Greataxe.glb",
 		"objectFit": false,
 		"title": "Аратийский Большой Топор",
-		"description": "Уровень предмета: 79 Становится персональным при надевании Двуручное Топор Урон: 30 - 64 Скорость 3.60 (13.1 ед. урона в секунду) +18 к силе +27 к выносливости +367 Крит  (7.98% на 90 ур.)(7.98% @ L90) +367 Универсальность  (6.80% на 90 ур.)(6.8% @ L90) +367 Искусность (7.98% на 90 ур.)(7.98 @ L90) +367 Скор (8.34% на 90 ур.)(8.34% @ L90) Прочность: 85 / 85 Требуется 70-й ур. Цена продажи: 51 92 29",
-		"dmg": 1000,
-		"speed": 2.6,
-		"price": 300
+		"description": "Двуручный Топор, сокрушительная сила, проверенная веками. Рубит, сокрушает, уничтожает. Каждый взмах несет смерть. Никто не устоит перед его мощью.",
+		"stats": {
+			"general": [
+				{"value": "79", "name": "Уровень предмета"},
+				{"value": "30 - 64 (13.1 ед. урона в секунду)", "name": "Урон"},
+				{"value": 70, "name": "Требуется уровень"},
+				{"value": 3.6, "name": "Скорость"}
+			],
+			"main": [
+				{"value": "+18", "name": "к силе"},
+				{"value": "+28", "name": "к выносливости"}
+			]
+		},
+		"price": 300,
+		"settings": {
+			"cameraPosition": [0, 0, 3.8],
+			"centerPosition": [-0.05, 0, 0]
+		}
 	},
 
 	{
 		"id": "EversongBattleaxe",
-		"type": "two-handed-weapons",
+		"type": "rare",
 		"path": "",
 		"weaponType": "Двуручный Топор",
-		"label": "Эпический",
+		"label": "Редкое",
 		"img": "/src/assets/img/weapons/bg/two-handed/axes/Eversong-Battleaxe.png",
+		"model3d": "/src/assets/img/weapons/bg/two-handed/axes/model3d/Eversong-Battleaxe.glb",
 		"objectFit": false,
 		"title": "Боевой Топор Вечной Песни",
-		"description": "Уровень предмета: 227 Уровень улучшения: Искатель приключений 3/6 Становится персональным при надевании Двуручное Топор Урон: 15 - 33 Скорость 3.60 (52.4 ед. урона в секунду) +70 к силе +1 116 к выносливости +62 к критическому удару (1.35% на 90 ур.) +52 к скорости (1.18% на 90 ур.) Прочность: 85 / 85 Требуется 90-й ур. Цена продажи: 73 53 41",
-		"dmg": 1000,
-		"speed": 2.6,
-		"price": 300
+		"description": "Двуручный Топор, сокрушительная сила, проверенная веками. Рубит, сокрушает, уничтожает. Каждый взмах несет смерть. Никто не устоит перед его мощью.",
+		"stats": {
+			"general": [
+				{"value": "75", "name": "Уровень предмета"},
+				{"value": "29 - 62 (12.6 ед. урона в секунду)", "name": "Урон"},
+				{"value": 80, "name": "Требуется уровень"},
+				{"value": 3.6, "name": "Скорость"}
+			],
+			"main": [
+				{"value": "+17", "name": "к силе"},
+				{"value": "+25", "name": "к выносливости"}
+			],
+			"secondary": [
+				{"value": "+17", "name": "к критическому удару"},
+				{"value": "+17", "name": "к скорости"}
+			]
+		},
+		"price": 300,
+		"settings": {
+			"cameraPosition": [0, 0, 3.8],
+			"centerPosition": [-0.05, 0, 0]
+		}
 	},
 
 	{
 		"id": "TimelyTouristsWaraxe",
-		"type": "two-handed-weapons",
+		"type": "rare",
 		"path": "",
 		"weaponType": "Двуручный Топор",
-		"label": "Эпический",
+		"label": "Редкое",
 		"img": "/src/assets/img/weapons/bg/two-handed/axes/Timely-Tourists-Waraxe.png",
+		"model3d": "/src/assets/img/weapons/bg/two-handed/axes/model3d/Timely-Tourists-Waraxe.glb",
 		"objectFit": false,
 		"title": "Боевой Топор Туриста во Времени",
-		"description": "Уровень предмета: 246 Становится персональным при получении Двуручное Топор Урон: 29 - 60 Скорость 3.60 (62.5 ед. урона в секунду) +83 к силе +1 385 к выносливости +70 к скорости (1.59% на 90 ур.) +59 к универсальности (1.09% на 90 ур.) Прочность: 120 / 120 Требуется 70-й ур. Цена продажи: 74 38 19",
-		"dmg": 1000,
-		"speed": 2.6,
-		"price": 300
+		"description": "Двуручный Топор, сокрушительная сила, проверенная веками. Рубит, сокрушает, уничтожает. Каждый взмах несет смерть. Никто не устоит перед его мощью.",
+		"stats": {
+			"general": [
+				{"value": "73", "name": "Уровень предмета"},
+				{"value": "29 - 60 (12.4 ед. урона в секунду)", "name": "Урон"},
+				{"value": 70, "name": "Требуется уровень"},
+				{"value": 3.6, "name": "Скорость"}
+			],
+			"main": [
+				{"value": "+16", "name": "к силе"},
+				{"value": "+25", "name": "к выносливости"}
+			],
+			"secondary": [
+				{"value": "+18", "name": "к скорости"},
+				{"value": "+15", "name": "к универсальности"}
+			]
+		},
+		"price": 300,
+		"settings": {
+			"cameraPosition": [0, 0, 3.8],
+			"centerPosition": [-0.05, 0, 0]
+		}
 	},
 
 	{
@@ -7625,6 +7806,126 @@
 		"settings": {
 			"cameraPosition": [0, 0, 4.6],
 			"centerPosition": [-0.1, -0.4, 0]
+		}
+	},
+
+	{
+		"id": "SkettisBroadaxe",
+		"type": "common",
+		"path": "",
+		"weaponType": "Двуручный Топор",
+		"label": "Необычное",
+		"img": "/src/assets/img/weapons/bg/two-handed/axes/Skettis-Broadaxe.png",
+		"model3d": "/src/assets/img/weapons/bg/two-handed/axes/model3d/Skettis-Broadaxe.glb",
+		"objectFit": false,
+		"title": "Широкий Топор из Скеттиса",
+		"description": "Двуручный Топор, сокрушительная сила, проверенная веками. Рубит, сокрушает, уничтожает. Каждый взмах несет смерть. Никто не устоит перед его мощью.",
+		"stats": {
+			"general": [
+				{"value": "16", "name": "Уровень предмета"},
+				{"value": "7 - 16 (3.2 ед. урона в секунду)", "name": "Урон"},
+				{"value": 38, "name": "Требуется уровень"},
+				{"value": 3.6, "name": "Скорость"}
+			],
+			"main": [
+				{"value": "+5", "name": "к силе"},
+				{"value": "+7", "name": "к выносливости"}
+			]
+		},
+		"price": 300,
+		"settings": {
+			"cameraPosition": [0, 0, 3.8],
+			"centerPosition": [0, -0.15, 0]
+		}
+	},
+
+	{
+		"id": "AuchenaiBroadaxe",
+		"type": "common",
+		"path": "",
+		"weaponType": "Двуручный Топор",
+		"label": "Необычное",
+		"img": "/src/assets/img/weapons/bg/two-handed/axes/Auchenai-Broadaxe.png",
+		"model3d": "/src/assets/img/weapons/bg/two-handed/axes/model3d/Auchenai-Broadaxe.glb",
+		"objectFit": false,
+		"title": "Аукенайский Широкий Топор",
+		"description": "Двуручный Топор, сокрушительная сила, проверенная веками. Рубит, сокрушает, уничтожает. Каждый взмах несет смерть. Никто не устоит перед его мощью.",
+		"stats": {
+			"general": [
+				{"value": "16", "name": "Уровень предмета"},
+				{"value": "7 - 16 (3.2 ед. урона в секунду)", "name": "Урон"},
+				{"value": 37, "name": "Требуется уровень"},
+				{"value": 3.6, "name": "Скорость"}
+			],
+			"main": [
+				{"value": "+5", "name": "к силе"},
+				{"value": "+7", "name": "к выносливости"}
+			]
+		},
+		"price": 300,
+		"settings": {
+			"cameraPosition": [0, 0, 3.8],
+			"centerPosition": [0, -0.15, 0]
+		}
+	},
+
+	{
+		"id": "GorianBroadaxe",
+		"type": "common",
+		"path": "",
+		"weaponType": "Двуручный Топор",
+		"label": "Необычное",
+		"img": "/src/assets/img/weapons/bg/two-handed/axes/Gorian-Broadaxe.png",
+		"model3d": "/src/assets/img/weapons/bg/two-handed/axes/model3d/Gorian-Broadaxe.glb",
+		"objectFit": false,
+		"title": "Горианский Широкий Топор",
+		"description": "Двуручный Топор, сокрушительная сила, проверенная веками. Рубит, сокрушает, уничтожает. Каждый взмах несет смерть. Никто не устоит перед его мощью.",
+		"stats": {
+			"general": [
+				{"value": "16", "name": "Уровень предмета"},
+				{"value": "7 - 16 (3.2 ед. урона в секунду)", "name": "Урон"},
+				{"value": 39, "name": "Требуется уровень"},
+				{"value": 3.6, "name": "Скорость"}
+			],
+			"main": [
+				{"value": "+5", "name": "к силе"},
+				{"value": "+7", "name": "к выносливости"}
+			]
+		},
+		"price": 300,
+		"settings": {
+			"cameraPosition": [0, 0, 3.8],
+			"centerPosition": [0, -0.15, 0]
+		}
+	},
+
+	{
+		"id": "LongclawBroadaxe",
+		"type": "common",
+		"path": "",
+		"weaponType": "Двуручный Топор",
+		"label": "Необычное",
+		"img": "/src/assets/img/weapons/bg/two-handed/axes/Longclaw-Broadaxe.png",
+		"model3d": "/src/assets/img/weapons/bg/two-handed/axes/model3d/Longclaw-Broadaxe.glb",
+		"objectFit": false,
+		"title": "Широкий Топор Длинного Когтя",
+		"description": "Двуручный Топор, сокрушительная сила, проверенная веками. Рубит, сокрушает, уничтожает. Каждый взмах несет смерть. Никто не устоит перед его мощью.",
+		"stats": {
+			"general": [
+				{"value": "16", "name": "Уровень предмета"},
+				{"value": "7 - 16 (3.2 ед. урона в секунду)", "name": "Урон"},
+				{"value": 38, "name": "Требуется уровень"},
+				{"value": 3.6, "name": "Скорость"}
+			],
+			"main": [
+				{"value": "+5", "name": "к силе"},
+				{"value": "+7", "name": "к выносливости"}
+			]
+		},
+		"price": 300,
+		"settings": {
+			"cameraPosition": [0, 0, 3.8],
+			"centerPosition": [0, -0.15, 0]
 		}
 	},
 
