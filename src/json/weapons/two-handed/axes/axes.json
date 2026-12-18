@@ -330,6 +330,39 @@
 	},
 
 	{
+		"id": "LimbCleaverPurple",
+		"type": "weapons",
+		"path": "LimbCleaverPurple",
+		"img": "/src/assets/img/weapons/bg/two-handed/axes/Limb-Cleaver-purple.png",
+		"objectFit": false,
+		"title": "Расчленитель из Другого Мира",
+		"description": "Двуручный Топор, сокрушительная сила, проверенная веками. Рубит, сокрушает, уничтожает. Каждый взмах несет смерть. Никто не устоит перед его мощью.",
+		"price": 300
+	},
+
+	{
+		"id": "LimbCleaverRed",
+		"type": "weapons",
+		"path": "LimbCleaverRed",
+		"img": "/src/assets/img/weapons/bg/two-handed/axes/Limb-Cleaver-red.png",
+		"objectFit": false,
+		"title": "Расчленитель из Другого Мира",
+		"description": "Двуручный Топор, сокрушительная сила, проверенная веками. Рубит, сокрушает, уничтожает. Каждый взмах несет смерть. Никто не устоит перед его мощью.",
+		"price": 300
+	},
+
+	{
+		"id": "LimbCleaverOrange",
+		"type": "weapons",
+		"path": "LimbCleaverOrange",
+		"img": "/src/assets/img/weapons/bg/two-handed/axes/Limb-Cleaver-orange.png",
+		"objectFit": false,
+		"title": "Расчленитель из Другого Мира",
+		"description": "Двуручный Топор, сокрушительная сила, проверенная веками. Рубит, сокрушает, уничтожает. Каждый взмах несет смерть. Никто не устоит перед его мощью.",
+		"price": 300
+	},
+
+	{
 		"id": "ExecutionersCleaver",
 		"type": "weapons",
 		"path": "ExecutionersCleaver",

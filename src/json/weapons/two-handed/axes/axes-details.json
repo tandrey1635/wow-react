@@ -881,6 +881,102 @@
 	},
 
 	{
+		"id": "LimbCleaverPurple",
+		"type": "rare",
+		"path": "",
+		"weaponType": "Двуручный Топор",
+		"label": "Редкое",
+		"img": "/src/assets/img/weapons/bg/two-handed/axes/Limb-Cleaver-purple.png",
+		"model3d": "/src/assets/img/weapons/bg/two-handed/axes/model3d/Limb-Cleaver-purple.glb",
+		"objectFit": false,
+		"title": "Расчленитель из Другого Мира",
+		"description": "Двуручный Топор, сокрушительная сила, проверенная веками. Рубит, сокрушает, уничтожает. Каждый взмах несет смерть. Никто не устоит перед его мощью.",
+		"stats": {
+			"general": [
+				{"value": "13", "name": "Уровень предмета"},
+				{"value": "5 - 12 (2.4 ед. урона в секунду)", "name": "Урон"},
+				{"value": 3.6, "name": "Скорость"}
+			],
+			"main": [
+				{"value": "+5", "name": "к силе"},
+				{"value": "+2", "name": "к выносливости"}
+			],
+			"secondary": [
+				{"value": "+3", "name": "к скорости"}
+			]
+		},
+		"price": 300,
+		"settings": {
+			"cameraPosition": [0, 0, 4.5],
+			"centerPosition": [-0.1, -0.25, 0]
+		}
+	},
+
+	{
+		"id": "LimbCleaverRed",
+		"type": "rare",
+		"path": "",
+		"weaponType": "Двуручный Топор",
+		"label": "Редкое",
+		"img": "/src/assets/img/weapons/bg/two-handed/axes/Limb-Cleaver-red.png",
+		"model3d": "/src/assets/img/weapons/bg/two-handed/axes/model3d/Limb-Cleaver-red.glb",
+		"objectFit": false,
+		"title": "Расчленитель из Другого Мира",
+		"description": "Двуручный Топор, сокрушительная сила, проверенная веками. Рубит, сокрушает, уничтожает. Каждый взмах несет смерть. Никто не устоит перед его мощью.",
+		"stats": {
+			"general": [
+				{"value": "13", "name": "Уровень предмета"},
+				{"value": "5 - 12 (2.4 ед. урона в секунду)", "name": "Урон"},
+				{"value": 3.6, "name": "Скорость"}
+			],
+			"main": [
+				{"value": "+5", "name": "к силе"},
+				{"value": "+2", "name": "к выносливости"}
+			],
+			"secondary": [
+				{"value": "+3", "name": "к скорости"}
+			]
+		},
+		"price": 300,
+		"settings": {
+			"cameraPosition": [0, 0, 4.5],
+			"centerPosition": [-0.1, -0.25, 0]
+		}
+	},
+
+	{
+		"id": "LimbCleaverOrange",
+		"type": "rare",
+		"path": "",
+		"weaponType": "Двуручный Топор",
+		"label": "Редкое",
+		"img": "/src/assets/img/weapons/bg/two-handed/axes/Limb-Cleaver-orange.png",
+		"model3d": "/src/assets/img/weapons/bg/two-handed/axes/model3d/Limb-Cleaver-orange.glb",
+		"objectFit": false,
+		"title": "Расчленитель из Другого Мира",
+		"description": "Двуручный Топор, сокрушительная сила, проверенная веками. Рубит, сокрушает, уничтожает. Каждый взмах несет смерть. Никто не устоит перед его мощью.",
+		"stats": {
+			"general": [
+				{"value": "13", "name": "Уровень предмета"},
+				{"value": "5 - 12 (2.4 ед. урона в секунду)", "name": "Урон"},
+				{"value": 3.6, "name": "Скорость"}
+			],
+			"main": [
+				{"value": "+5", "name": "к силе"},
+				{"value": "+2", "name": "к выносливости"}
+			],
+			"secondary": [
+				{"value": "+3", "name": "к скорости"}
+			]
+		},
+		"price": 300,
+		"settings": {
+			"cameraPosition": [0, 0, 4.5],
+			"centerPosition": [-0.1, -0.25, 0]
+		}
+	},
+
+	{
 		"id": "ExecutionersCleaver",
 		"type": "rare",
 		"path": "",
