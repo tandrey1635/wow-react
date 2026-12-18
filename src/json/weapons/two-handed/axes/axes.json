@@ -286,6 +286,72 @@
 	},
 
 	{
+		"id": "GreataxeOfTheHorde",
+		"type": "weapons",
+		"path": "GreataxeOfTheHorde",
+		"img": "/src/assets/img/weapons/bg/two-handed/axes/Greataxe-of-the-Horde.png",
+		"objectFit": true,
+		"title": "Большой Топор Орды",
+		"description": "Двуручный Топор, сокрушительная сила, проверенная веками. Рубит, сокрушает, уничтожает. Каждый взмах несет смерть. Никто не устоит перед его мощью.",
+		"price": 300
+	},
+
+	{
+		"id": "GreataxeOfTheHordeRecolor",
+		"type": "weapons",
+		"path": "GreataxeOfTheHordeRecolor",
+		"img": "/src/assets/img/weapons/bg/two-handed/axes/Greataxe-of-the-Horde-recolor.png",
+		"objectFit": true,
+		"title": "Большой Топор Орды из Другого Мира",
+		"description": "Двуручный Топор, сокрушительная сила, проверенная веками. Рубит, сокрушает, уничтожает. Каждый взмах несет смерть. Никто не устоит перед его мощью.",
+		"price": 300
+	},
+
+	{
+		"id": "GurubashiCarver",
+		"type": "weapons",
+		"path": "GurubashiCarver",
+		"img": "/src/assets/img/weapons/bg/two-handed/axes/Gurubashi-Carver.png",
+		"objectFit": true,
+		"title": "Резец Гурубаши",
+		"description": "Двуручный Топор, сокрушительная сила, проверенная веками. Рубит, сокрушает, уничтожает. Каждый взмах несет смерть. Никто не устоит перед его мощью.",
+		"price": 300
+	},
+
+	{
+		"id": "GurubashiCarverRecolor",
+		"type": "weapons",
+		"path": "GurubashiCarverRecolor",
+		"img": "/src/assets/img/weapons/bg/two-handed/axes/Gurubashi-Carver-recolor.png",
+		"objectFit": true,
+		"title": "Резец Гурубаши из Другого Мира",
+		"description": "Двуручный Топор, сокрушительная сила, проверенная веками. Рубит, сокрушает, уничтожает. Каждый взмах несет смерть. Никто не устоит перед его мощью.",
+		"price": 300
+	},
+
+	{
+		"id": "SilverEdgedAxe",
+		"type": "weapons",
+		"path": "SilverEdgedAxe",
+		"img": "/src/assets/img/weapons/bg/two-handed/axes/Silver-Edged-Axe.png",
+		"objectFit": true,
+		"title": "Топор с Серебряной Кромкой",
+		"description": "Двуручный Топор, сокрушительная сила, проверенная веками. Рубит, сокрушает, уничтожает. Каждый взмах несет смерть. Никто не устоит перед его мощью.",
+		"price": 300
+	},
+
+	{
+		"id": "SilverEdgedAxeRecolor",
+		"type": "weapons",
+		"path": "SilverEdgedAxeRecolor",
+		"img": "/src/assets/img/weapons/bg/two-handed/axes/Silver-Edged-Axe-recolor.png",
+		"objectFit": true,
+		"title": "Топор с Серебряной Кромкой из Другого Мира",
+		"description": "Двуручный Топор, сокрушительная сила, проверенная веками. Рубит, сокрушает, уничтожает. Каждый взмах несет смерть. Никто не устоит перед его мощью.",
+		"price": 300
+	},
+
+	{
 		"id": "Ravager",
 		"type": "weapons",
 		"path": "Ravager",

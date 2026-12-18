@@ -768,6 +768,186 @@
 	},
 
 	{
+		"id": "GreataxeOfTheHorde",
+		"type": "rare",
+		"path": "",
+		"weaponType": "Двуручный Топор",
+		"fraction": "Орда",
+		"label": "Редкое",
+		"img": "/src/assets/img/weapons/bg/two-handed/axes/Greataxe-of-the-Horde.png",
+		"model3d": "/src/assets/img/weapons/bg/two-handed/axes/model3d/Greataxe-of-the-Horde.glb",
+		"objectFit": false,
+		"title": "Большой Топор Орды",
+		"description": "Двуручный Топор, сокрушительная сила, проверенная веками. Рубит, сокрушает, уничтожает. Каждый взмах несет смерть. Никто не устоит перед его мощью.",
+		"stats": {
+			"general": [
+				{"value": "10", "name": "Уровень предмета"},
+				{"value": "4 - 9 (1.8 ед. урона в секунду)", "name": "Урон"},
+				{"value": 3.6, "name": "Скорость"}
+			],
+			"main": [
+				{"value": "+2", "name": "к силе"},
+				{"value": "+3", "name": "к выносливости"}
+			],
+			"secondary": [
+				{"value": "+3", "name": "к критическому удару"}
+			]
+		},
+		"price": 300,
+		"settings": {
+			"cameraPosition": [0, 0, 4.2],
+			"centerPosition": [-0.1, -0.4, 0]
+		}
+	},
+
+	{
+		"id": "GreataxeOfTheHordeRecolor",
+		"type": "rare",
+		"path": "",
+		"weaponType": "Двуручный Топор",
+		"fraction": "Орда",
+		"label": "Редкое",
+		"img": "/src/assets/img/weapons/bg/two-handed/axes/Greataxe-of-the-Horde-recolor.png",
+		"model3d": "/src/assets/img/weapons/bg/two-handed/axes/model3d/Greataxe-of-the-Horde-recolor.glb",
+		"objectFit": false,
+		"title": "Большой Топор Орды из Другого Мира",
+		"description": "Двуручный Топор, сокрушительная сила, проверенная веками. Рубит, сокрушает, уничтожает. Каждый взмах несет смерть. Никто не устоит перед его мощью.",
+		"stats": {
+			"general": [
+				{"value": "10", "name": "Уровень предмета"},
+				{"value": "4 - 9 (1.8 ед. урона в секунду)", "name": "Урон"},
+				{"value": 3.6, "name": "Скорость"}
+			],
+			"main": [
+				{"value": "+2", "name": "к силе"},
+				{"value": "+3", "name": "к выносливости"}
+			],
+			"secondary": [
+				{"value": "+3", "name": "к критическому удару"}
+			]
+		},
+		"price": 300,
+		"settings": {
+			"cameraPosition": [0, 0, 4.2],
+			"centerPosition": [-0.1, -0.4, 0]
+		}
+	},
+
+	{
+		"id": "GurubashiCarver",
+		"type": "rare",
+		"path": "",
+		"weaponType": "Двуручный Топор",
+		"label": "Редкое",
+		"img": "/src/assets/img/weapons/bg/two-handed/axes/Gurubashi-Carver.png",
+		"model3d": "/src/assets/img/weapons/bg/two-handed/axes/model3d/Gurubashi-Carver.glb",
+		"objectFit": false,
+		"title": "Резец Гурубаши",
+		"description": "Двуручный Топор, сокрушительная сила, проверенная веками. Рубит, сокрушает, уничтожает. Каждый взмах несет смерть. Никто не устоит перед его мощью.",
+		"stats": {
+			"general": [
+				{"value": "13", "name": "Уровень предмета"},
+				{"value": "5 - 12 (2.4 ед. урона в секунду)", "name": "Урон"},
+				{"value": 25, "name": "Требуется уровень"},
+				{"value": 3.6, "name": "Скорость"}
+			]
+		},
+		"price": 300,
+		"effect": "Если на персонаже: Увеличивает силу атаки на 5 в битве с драконами.",
+		"settings": {
+			"cameraPosition": [0, 0, 4.2],
+			"centerPosition": [-0.1, -0.4, 0]
+		}
+	},
+
+	{
+		"id": "GurubashiCarverRecolor",
+		"type": "rare",
+		"path": "",
+		"weaponType": "Двуручный Топор",
+		"label": "Редкое",
+		"img": "/src/assets/img/weapons/bg/two-handed/axes/Gurubashi-Carver-recolor.png",
+		"model3d": "/src/assets/img/weapons/bg/two-handed/axes/model3d/Gurubashi-Carver-recolor.glb",
+		"objectFit": false,
+		"title": "Резец Гурубаши из Другого Мира",
+		"description": "Двуручный Топор, сокрушительная сила, проверенная веками. Рубит, сокрушает, уничтожает. Каждый взмах несет смерть. Никто не устоит перед его мощью.",
+		"stats": {
+			"general": [
+				{"value": "13", "name": "Уровень предмета"},
+				{"value": "5 - 12 (2.4 ед. урона в секунду)", "name": "Урон"},
+				{"value": 25, "name": "Требуется уровень"},
+				{"value": 3.6, "name": "Скорость"}
+			]
+		},
+		"price": 300,
+		"effect": "Если на персонаже: Увеличивает силу атаки на 5 в битве с драконами.",
+		"settings": {
+			"cameraPosition": [0, 0, 4.2],
+			"centerPosition": [-0.1, -0.4, 0]
+		}
+	},
+
+	{
+		"id": "SilverEdgedAxe",
+		"type": "common",
+		"path": "",
+		"weaponType": "Двуручный Топор",
+		"label": "Необычное",
+		"img": "/src/assets/img/weapons/bg/two-handed/axes/Silver-Edged-Axe.png",
+		"model3d": "/src/assets/img/weapons/bg/two-handed/axes/model3d/Silver-Edged-Axe.glb",
+		"objectFit": false,
+		"title": "Топор с Серебряной Кромкой",
+		"description": "Двуручный Топор, сокрушительная сила, проверенная веками. Рубит, сокрушает, уничтожает. Каждый взмах несет смерть. Никто не устоит перед его мощью.",
+		"stats": {
+			"general": [
+				{"value": "14", "name": "Уровень предмета"},
+				{"value": "6 - 13 (2.6 ед. урона в секунду)", "name": "Урон"},
+				{"value": 25, "name": "Требуется уровень"},
+				{"value": 3.6, "name": "Скорость"}
+			],
+			"main": [
+				{"value": "+4", "name": "к силе"},
+				{"value": "+6", "name": "к выносливости"}
+			]
+		},
+		"price": 300,
+		"settings": {
+			"cameraPosition": [0, 0, 4.2],
+			"centerPosition": [-0.1, -0.4, 0]
+		}
+	},
+
+	{
+		"id": "SilverEdgedAxeRecolor",
+		"type": "common",
+		"path": "",
+		"weaponType": "Двуручный Топор",
+		"label": "Необычное",
+		"img": "/src/assets/img/weapons/bg/two-handed/axes/Silver-Edged-Axe-recolor.png",
+		"model3d": "/src/assets/img/weapons/bg/two-handed/axes/model3d/Silver-Edged-Axe-recolor.glb",
+		"objectFit": false,
+		"title": "Топор с Серебряной Кромкой из Другого Мира",
+		"description": "Двуручный Топор, сокрушительная сила, проверенная веками. Рубит, сокрушает, уничтожает. Каждый взмах несет смерть. Никто не устоит перед его мощью.",
+		"stats": {
+			"general": [
+				{"value": "14", "name": "Уровень предмета"},
+				{"value": "6 - 13 (2.6 ед. урона в секунду)", "name": "Урон"},
+				{"value": 25, "name": "Требуется уровень"},
+				{"value": 3.6, "name": "Скорость"}
+			],
+			"main": [
+				{"value": "+4", "name": "к силе"},
+				{"value": "+6", "name": "к выносливости"}
+			]
+		},
+		"price": 300,
+		"settings": {
+			"cameraPosition": [0, 0, 4.2],
+			"centerPosition": [-0.1, -0.4, 0]
+		}
+	},
+
+	{
 		"id": "Ravager",
 		"type": "rare",
 		"path": "",
