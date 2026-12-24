@@ -1,0 +1,177 @@
+[
+	{
+		"id": "CrimsonGreatswordOfTheEbonBlade",
+		"type": "epic",
+		"path": "",
+		"weaponType": "Двуручный Меч",
+		"label": "Эпическое",
+		"img": "/src/assets/img/weapons/bg/two-handed/swords/Crimson-Greatsword-of-the-Ebon-Blade.png",
+		"model3d": "/src/assets/img/weapons/bg/two-handed/swords/model3d/Crimson-Greatsword-of-the-Ebon-Blade.glb",
+		"objectFit": false,
+		"title": "Алый Меч Черного Клинка",
+		"description": "Уровень предмета: 80 Становится персональным при получении Двуручное Меч Урон: 6 - 11 Скорость 3.60 (13.2 ед. урона в секунду) +18 к силе +25 к выносливости +15 к скорости (0.34% на 90 ур.) +21 к универсальности (0.39% на 90 ур.) Прочность: 100 / 100 Классы: Рыцарь смерти Цена продажи: 3 9",
+		"dmg": 1000,
+		"speed": 2.6,
+		"price": 300
+	},
+
+	{
+		"id": "BurningGreatswordOfTheEbonBlade",
+		"type": "epic",
+		"path": "",
+		"weaponType": "Двуручный Меч",
+		"label": "Эпическое",
+		"img": "/src/assets/img/weapons/bg/two-handed/swords/Burning-Greatsword-of-the-Ebon-Blade.png",
+		"model3d": "/src/assets/img/weapons/bg/two-handed/swords/model3d/Burning-Greatsword-of-the-Ebon-Blade.glb",
+		"objectFit": false,
+		"title": "Пылающий Меч Черного Клинка",
+		"description": "",
+		"dmg": 1000,
+		"speed": 2.6,
+		"price": 300
+	},
+
+	{
+		"id": "UnholyGreatswordOfTheEbonBlade",
+		"type": "epic",
+		"path": "",
+		"weaponType": "Двуручный Меч",
+		"label": "Эпическое",
+		"img": "/src/assets/img/weapons/bg/two-handed/swords/Unholy-Greatsword-of-the-Ebon-Blade.png",
+		"model3d": "/src/assets/img/weapons/bg/two-handed/swords/model3d/Unholy-Greatsword-of-the-Ebon-Blade.glb",
+		"objectFit": false,
+		"title": "Нечестивый Меч Черного Клинка",
+		"description": "",
+		"dmg": 1000,
+		"speed": 2.6,
+		"price": 300
+	},
+
+	{
+		"id": "FreezingGreatswordOfTheEbonBlade",
+		"type": "epic",
+		"path": "",
+		"weaponType": "Двуручный Меч",
+		"label": "Эпическое",
+		"img": "/src/assets/img/weapons/bg/two-handed/swords/Freezing-Greatsword-of-the-Ebon-Blade.png",
+		"model3d": "/src/assets/img/weapons/bg/two-handed/swords/model3d/Freezing-Greatsword-of-the-Ebon-Blade.glb",
+		"objectFit": false,
+		"title": "Ледяной Меч Черного Клинка",
+		"description": "",
+		"dmg": 1000,
+		"speed": 2.6,
+		"price": 300
+	},
+
+	{
+		"id": "BloodiedEbonWarsword",
+		"type": "epic",
+		"path": "",
+		"weaponType": "Двуручный Меч",
+		"label": "Эпическое",
+		"img": "/src/assets/img/weapons/bg/two-handed/swords/Bloodied-Ebon-Warsword.png",
+		"model3d": "/src/assets/img/weapons/bg/two-handed/swords/model3d/Bloodied-Ebon-Warsword.glb",
+		"objectFit": false,
+		"title": "Окровавленный Боевой Меч Черного Клинка",
+		"description": "",
+		"dmg": 1000,
+		"speed": 2.6,
+		"price": 300
+	},
+
+	{
+		"id": "IcyEbonWarsword",
+		"type": "epic",
+		"path": "",
+		"weaponType": "Двуручный Меч",
+		"label": "Эпическое",
+		"img": "/src/assets/img/weapons/bg/two-handed/swords/Icy-Ebon-Warsword.png",
+		"model3d": "/src/assets/img/weapons/bg/two-handed/swords/model3d/Icy-Ebon-Warsword.glb",
+		"objectFit": false,
+		"title": "Большой Ледяной Боевой Меч Черного Клинка",
+		"description": "",
+		"dmg": 1000,
+		"speed": 2.6,
+		"price": 300
+	},
+
+	{
+		"id": "UnholyEbonWarsword",
+		"type": "epic",
+		"path": "",
+		"weaponType": "Двуручный Меч",
+		"label": "Эпическое",
+		"img": "/src/assets/img/weapons/bg/two-handed/swords/Unholy-Ebon-Warsword.png",
+		"model3d": "/src/assets/img/weapons/bg/two-handed/swords/model3d/Unholy-Ebon-Warsword.glb",
+		"objectFit": false,
+		"title": "Нечестивый Большой Боевой Меч Черного Клинка",
+		"description": "",
+		"dmg": 1000,
+		"speed": 2.6,
+		"price": 300
+	},
+
+	{
+		"id": "GreatswordOfTheEbonBlade",
+		"type": "epic",
+		"path": "",
+		"weaponType": "Двуручный Меч",
+		"label": "Эпическое",
+		"img": "/src/assets/img/weapons/bg/two-handed/swords/Greatsword-of-the-Ebon-Blade.png",
+		"model3d": "/src/assets/img/weapons/bg/two-handed/swords/model3d/Greatsword-of-the-Ebon-Blade.glb",
+		"objectFit": false,
+		"title": "Большой Меч Рыцаря Черного Клинка",
+		"description": "",
+		"dmg": 1000,
+		"speed": 2.6,
+		"price": 300
+	},
+
+	{
+		"id": "GreatswordOfTheEbonBladeRed",
+		"type": "epic",
+		"path": "",
+		"weaponType": "Двуручный Меч",
+		"label": "Эпическое",
+		"img": "/src/assets/img/weapons/bg/two-handed/swords/Greatsword-of-the-Ebon-Blade-red.png",
+		"model3d": "/src/assets/img/weapons/bg/two-handed/swords/model3d/Greatsword-of-the-Ebon-Blade-red.glb",
+		"objectFit": false,
+		"title": "Большой Меч Рыцаря Черного Клинка из Другого Мира",
+		"description": "",
+		"dmg": 1000,
+		"speed": 2.6,
+		"price": 300
+	},
+
+	{
+		"id": "GreatswordOfTheEbonBladeGreen",
+		"type": "epic",
+		"path": "",
+		"weaponType": "Двуручный Меч",
+		"label": "Эпическое",
+		"img": "/src/assets/img/weapons/bg/two-handed/swords/Greatsword-of-the-Ebon-Blade-green.png",
+		"model3d": "/src/assets/img/weapons/bg/two-handed/swords/model3d/Greatsword-of-the-Ebon-Blade-green.glb",
+		"objectFit": false,
+		"title": "Большой Меч Рыцаря Черного Клинка из Другого Мира",
+		"description": "",
+		"dmg": 1000,
+		"speed": 2.6,
+		"price": 300
+	},
+
+	{
+		"id": "GreatswordOfTheEbonBladePurple",
+		"type": "epic",
+		"path": "",
+		"weaponType": "Двуручный Меч",
+		"label": "Эпическое",
+		"img": "/src/assets/img/weapons/bg/two-handed/swords/Greatsword-of-the-Ebon-Blade-purple.png",
+		"model3d": "/src/assets/img/weapons/bg/two-handed/swords/model3d/Greatsword-of-the-Ebon-Blade-purple.glb",
+		"objectFit": false,
+		"title": "Большой Меч Рыцаря Черного Клинка из Другого Мира",
+		"description": "",
+		"dmg": 1000,
+		"speed": 2.6,
+		"price": 300
+	}
+]
