@@ -1,0 +1,597 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Клинок Рока - World of Warcraft</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #1e293b 0%, #581c87 50%, #1e293b 100%);
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 2rem;
+        }
+
+        .product-card {
+            max-width: 1200px;
+            width: 100%;
+            background: linear-gradient(135deg, rgba(120, 53, 15, 0.4) 0%, rgba(15, 23, 42, 0.6) 100%);
+            border-radius: 0.5rem;
+            overflow: hidden;
+            box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.5);
+            border: 4px solid rgba(180, 83, 9, 0.5);
+            backdrop-filter: blur(10px);
+            position: relative;
+        }
+
+        .corner-decoration {
+            position: absolute;
+            width: 8rem;
+            height: 8rem;
+            border: 4px solid rgba(245, 158, 11, 0.7);
+            pointer-events: none;
+            z-index: 1;
+        }
+
+        .corner-top-left { top: 0; left: 0; border-right: none; border-bottom: none; }
+        .corner-top-right { top: 0; right: 0; border-left: none; border-bottom: none; }
+        .corner-bottom-left { bottom: 0; left: 0; border-right: none; border-top: none; }
+        .corner-bottom-right { bottom: 0; right: 0; border-left: none; border-top: none; }
+
+        .card-content {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 2rem;
+            padding: 2rem;
+            position: relative;
+            z-index: 2;
+        }
+
+        .gallery {
+            display: flex;
+            flex-direction: column;
+            gap: 1rem;
+        }
+
+        .main-image-container {
+            position: relative;
+            border-radius: 0.5rem;
+            overflow: hidden;
+        }
+
+        .glow-effect {
+            position: absolute;
+            inset: 0;
+            background: linear-gradient(135deg, rgba(245, 158, 11, 0.2) 0%, rgba(147, 51, 234, 0.2) 100%);
+            filter: blur(40px);
+            transition: filter 0.3s;
+        }
+
+        .main-image-container:hover .glow-effect {
+            filter: blur(60px);
+        }
+
+        .main-image {
+            position: relative;
+            width: 100%;
+            height: 24rem;
+            object-fit: cover;
+            border: 2px solid rgba(217, 119, 6, 0.5);
+            border-radius: 0.5rem;
+            box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.5);
+        }
+
+        .rarity-badge {
+            position: absolute;
+            top: 1rem;
+            right: 1rem;
+            background: linear-gradient(to right, #9333ea, #ec4899);
+            color: white;
+            padding: 0.5rem 1rem;
+            border-radius: 9999px;
+            font-weight: bold;
+            font-size: 0.875rem;
+            box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.3);
+            border: 1px solid #a855f7;
+        }
+
+        .thumbnails {
+            display: flex;
+            gap: 0.75rem;
+        }
+
+        .thumbnail {
+            width: 6rem;
+            height: 6rem;
+            border-radius: 0.5rem;
+            overflow: hidden;
+            border: 2px solid rgba(120, 53, 15, 0.3);
+            cursor: pointer;
+            transition: all 0.3s;
+        }
+
+        .thumbnail:hover {
+            border-color: rgba(217, 119, 6, 0.5);
+        }
+
+        .thumbnail.active {
+            border-color: #f59e0b;
+            box-shadow: 0 0 20px rgba(245, 158, 11, 0.5);
+            transform: scale(1.05);
+        }
+
+        .thumbnail img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .product-info {
+            display: flex;
+            flex-direction: column;
+            gap: 1.5rem;
+        }
+
+        .product-title {
+            font-family: serif;
+            font-size: 2.25rem;
+            font-weight: bold;
+            background: linear-gradient(to right, #fbbf24, #fde047, #fbbf24);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            filter: drop-shadow(0 4px 6px rgba(0, 0, 0, 0.5));
+        }
+
+        .product-subtitle {
+            color: rgba(253, 230, 138, 0.8);
+            font-size: 0.875rem;
+        }
+
+        .rating {
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+
+        .stars {
+            display: flex;
+            gap: 0.25rem;
+        }
+
+        .star {
+            color: #fbbf24;
+            font-size: 1.25rem;
+        }
+
+        .review-count {
+            color: #fde68a;
+            margin-left: 0.5rem;
+        }
+
+        .stats {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 1rem;
+        }
+
+        .stat-card {
+            background: rgba(15, 23, 42, 0.6);
+            border: 1px solid rgba(180, 83, 9, 0.4);
+            border-radius: 0.5rem;
+            padding: 0.75rem;
+            text-align: center;
+        }
+
+        .stat-icon {
+            font-size: 1.5rem;
+            margin-bottom: 0.25rem;
+        }
+
+        .stat-label {
+            font-size: 0.75rem;
+            color: rgba(253, 230, 138, 0.7);
+        }
+
+        .stat-value {
+            font-size: 1.125rem;
+            font-weight: bold;
+            color: #fcd34d;
+        }
+
+        .price-section {
+            background: linear-gradient(to right, rgba(120, 53, 15, 0.4), rgba(133, 77, 14, 0.4));
+            border: 1px solid rgba(217, 119, 6, 0.5);
+            border-radius: 0.5rem;
+            padding: 1rem;
+        }
+
+        .price-main {
+            display: flex;
+            align-items: baseline;
+            gap: 0.75rem;
+        }
+
+        .price-amount {
+            font-size: 2.25rem;
+            font-weight: bold;
+            color: #fcd34d;
+        }
+
+        .price-currency {
+            font-size: 1.25rem;
+            color: #fbbf24;
+        }
+
+        .price-old {
+            font-size: 1.125rem;
+            color: #d97706;
+            text-decoration: line-through;
+            margin-left: auto;
+        }
+
+        .price-discount {
+            color: #4ade80;
+            font-size: 0.875rem;
+            margin-top: 0.25rem;
+        }
+
+        .quantity-and-actions {
+            display: flex;
+            gap: 0.75rem;
+        }
+
+        .quantity-selector {
+            display: flex;
+            align-items: center;
+            border: 2px solid rgba(180, 83, 9, 0.5);
+            border-radius: 0.5rem;
+            overflow: hidden;
+            background: rgba(15, 23, 42, 0.6);
+        }
+
+        .quantity-btn {
+            padding: 0.5rem 1rem;
+            background: none;
+            border: none;
+            color: #fcd34d;
+            font-size: 1.25rem;
+            font-weight: bold;
+            cursor: pointer;
+            transition: background 0.3s;
+        }
+
+        .quantity-btn:hover {
+            background: rgba(120, 53, 15, 0.3);
+        }
+
+        .quantity-display {
+            padding: 0.5rem 1.5rem;
+            color: #fde68a;
+            font-weight: bold;
+            border-left: 2px solid rgba(180, 83, 9, 0.5);
+            border-right: 2px solid rgba(180, 83, 9, 0.5);
+        }
+
+        .btn {
+            padding: 0.75rem 1.5rem;
+            border: none;
+            border-radius: 0.5rem;
+            font-weight: bold;
+            cursor: pointer;
+            transition: all 0.3s;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 0.5rem;
+        }
+
+        .btn-primary {
+            flex: 1;
+            background: linear-gradient(to right, #d97706, #eab308);
+            color: #0f172a;
+            box-shadow: 0 10px 15px -3px rgba(217, 119, 6, 0.5);
+            border: 2px solid #fbbf24;
+        }
+
+        .btn-primary:hover {
+            transform: scale(1.05);
+            box-shadow: 0 20px 25px -5px rgba(217, 119, 6, 0.5);
+        }
+
+        .btn-icon {
+            padding: 0.75rem;
+            background: rgba(15, 23, 42, 0.6);
+            border: 2px solid rgba(180, 83, 9, 0.5);
+        }
+
+        .btn-icon:hover {
+            border-color: #d97706;
+        }
+
+        .btn-icon.active {
+            background: #dc2626;
+            border-color: #ef4444;
+            box-shadow: 0 10px 15px -3px rgba(220, 38, 38, 0.5);
+        }
+
+        .tabs {
+            border-top: 2px solid rgba(180, 83, 9, 0.3);
+            padding-top: 1.5rem;
+        }
+
+        .tab-buttons {
+            display: flex;
+            gap: 1rem;
+            margin-bottom: 1rem;
+        }
+
+        .tab-btn {
+            padding: 0.5rem 1rem;
+            background: none;
+            border: 1px solid rgba(180, 83, 9, 0.3);
+            border-radius: 0.5rem;
+            color: #fcd34d;
+            font-weight: bold;
+            cursor: pointer;
+            transition: all 0.3s;
+        }
+
+        .tab-btn:hover {
+            color: #fde68a;
+        }
+
+        .tab-btn.active {
+            background: linear-gradient(to right, #d97706, #eab308);
+            color: #0f172a;
+            border-color: transparent;
+            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.3);
+        }
+
+        .tab-content {
+            background: rgba(15, 23, 42, 0.4);
+            border: 1px solid rgba(180, 83, 9, 0.3);
+            border-radius: 0.5rem;
+            padding: 1rem;
+            color: rgba(254, 243, 199, 0.9);
+            line-height: 1.6;
+        }
+
+        .tab-panel {
+            display: none;
+        }
+
+        .tab-panel.active {
+            display: block;
+        }
+
+        .stat-row {
+            display: flex;
+            justify-content: space-between;
+            margin-bottom: 0.5rem;
+        }
+
+        .stat-row span:first-child {
+            color: #fbbf24;
+        }
+
+        @media (max-width: 768px) {
+            .card-content {
+                grid-template-columns: 1fr;
+            }
+
+            .stats {
+                grid-template-columns: repeat(3, 1fr);
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="product-card">
+        <div class="corner-decoration corner-top-left"></div>
+        <div class="corner-decoration corner-top-right"></div>
+        <div class="corner-decoration corner-bottom-left"></div>
+        <div class="corner-decoration corner-bottom-right"></div>
+
+        <div class="card-content">
+            <div class="gallery">
+                <div class="main-image-container">
+                    <div class="glow-effect"></div>
+                    <img id="mainImage" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQn-8lxO9cSmkjZH2c0wkKZV35Xdp1Qj4TS8w&s?w=600&h=600&fit=crop" alt="Легендарный меч" class="main-image">
+                    <div class="rarity-badge">ЭПИЧЕСКИЙ</div>
+                </div>
+
+                <div class="thumbnails">
+                    <div class="thumbnail active" data-index="0">
+                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQn-8lxO9cSmkjZH2c0wkKZV35Xdp1Qj4TS8w&s?w=600&h=600&fit=crop" alt="Превью 1">
+                    </div>
+                    <div class="thumbnail" data-index="1">
+                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSVTlI_ZssYTnTRDVOyANDs_schtmJzKq7gTA&s?w=600&h=600&fit=crop" alt="Превью 2">
+                    </div>
+                    <div class="thumbnail" data-index="2">
+                        <img src="https://netrinoimages.s3.eu-west-2.amazonaws.com/2018/08/20/540075/207683/sword_of_the_damned_3d_model_c4d_max_obj_fbx_ma_lwo_3ds_3dm_stl_2190015_m.png?w=600&h=600&fit=crop" alt="Превью 3">
+                    </div>
+                </div>
+            </div>
+
+            <div class="product-info">
+                <div>
+                    <h1 class="product-title">Клинок Рока</h1>
+                    <p class="product-subtitle">Двуручный меч</p>
+                </div>
+
+                <div class="rating">
+                    <div class="stars">
+                        <span class="star">★</span>
+                        <span class="star">★</span>
+                        <span class="star">★</span>
+                        <span class="star">★</span>
+                        <span class="star">★</span>
+                    </div>
+                    <span class="review-count">(847 отзывов)</span>
+                </div>
+
+                <div class="stats">
+                    <div class="stat-card">
+                        <div class="stat-icon">🛡️</div>
+                        <div class="stat-label">Защита</div>
+                        <div class="stat-value">+250</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-icon">⚔️</div>
+                        <div class="stat-label">Урон</div>
+                        <div class="stat-value">+180</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-icon">⭐</div>
+                        <div class="stat-label">Редкость</div>
+                        <div class="stat-value">Эпический</div>
+                    </div>
+                </div>
+
+                <div class="price-section">
+                    <div class="price-main">
+                        <span class="price-amount">2,500</span>
+                        <span class="price-currency">золота</span>
+                        <span class="price-old">3,200</span>
+                    </div>
+                    <div class="price-discount">Скидка 22% • Осталось 3 дня</div>
+                </div>
+
+                <div class="quantity-and-actions">
+                    <div class="quantity-selector">
+                        <button class="quantity-btn" id="decreaseBtn">−</button>
+                        <span class="quantity-display" id="quantityDisplay">1</span>
+                        <button class="quantity-btn" id="increaseBtn">+</button>
+                    </div>
+
+                    <button class="btn btn-primary" id="addToCartBtn">
+                        <span>🛒</span>
+                        <span>В корзину</span>
+                    </button>
+
+                    <button class="btn btn-icon" id="favoriteBtn">❤️</button>
+                    <button class="btn btn-icon" id="shareBtn">📤</button>
+                </div>
+
+                <div class="tabs">
+                    <div class="tab-buttons">
+                        <button class="tab-btn active" data-tab="description">Описание</button>
+                        <button class="tab-btn" data-tab="stats">Характеристики</button>
+                        <button class="tab-btn" data-tab="reviews">Отзывы</button>
+                    </div>
+
+                    <div class="tab-content">
+                        <div class="tab-panel active" id="description">
+                            Легендарное оружие, выкованное в пламени древнего дракона. Говорят, что этот клинок принадлежал великому воину, павшему в битве с Пылающим Легионом. Каждый удар наполнен первозданной магией и способен пробить любую броню.
+                        </div>
+                        <div class="tab-panel" id="stats">
+                            <div class="stat-row">
+                                <span>Урон:</span>
+                                <span>450-680</span>
+                            </div>
+                            <div class="stat-row">
+                                <span>Скорость:</span>
+                                <span>2.8</span>
+                            </div>
+                            <div class="stat-row">
+                                <span>Прочность:</span>
+                                <span>850/850</span>
+                            </div>
+                            <div class="stat-row">
+                                <span>Требуется уровень:</span>
+                                <span>70</span>
+                            </div>
+                        </div>
+                        <div class="tab-panel" id="reviews">
+                            ⭐⭐⭐⭐⭐ "Невероятное оружие! Прошел с ним весь рейд. Очень рекомендую!" - Артас
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        var mainImage = document.getElementById('mainImage');
+        var thumbnails = document.querySelectorAll('.thumbnail');
+        var images = [
+            'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQn-8lxO9cSmkjZH2c0wkKZV35Xdp1Qj4TS8w&s?w=600&h=600&fit=crop',
+            'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSVTlI_ZssYTnTRDVOyANDs_schtmJzKq7gTA&s?w=600&h=600&fit=crop',
+            'https://netrinoimages.s3.eu-west-2.amazonaws.com/2018/08/20/540075/207683/sword_of_the_damned_3d_model_c4d_max_obj_fbx_ma_lwo_3ds_3dm_stl_2190015_m.png?w=600&h=600&fit=crop'
+        ];
+
+        for (var i = 0; i < thumbnails.length; i++) {
+            thumbnails[i].addEventListener('click', function() {
+                var index = this.getAttribute('data-index');
+                mainImage.src = images[index];
+                
+                for (var j = 0; j < thumbnails.length; j++) {
+                    thumbnails[j].classList.remove('active');
+                }
+                this.classList.add('active');
+            });
+        }
+
+        var quantity = 1;
+        var quantityDisplay = document.getElementById('quantityDisplay');
+        var decreaseBtn = document.getElementById('decreaseBtn');
+        var increaseBtn = document.getElementById('increaseBtn');
+
+        decreaseBtn.addEventListener('click', function() {
+            if (quantity > 1) {
+                quantity--;
+                quantityDisplay.textContent = quantity;
+            }
+        });
+
+        increaseBtn.addEventListener('click', function() {
+            quantity++;
+            quantityDisplay.textContent = quantity;
+        });
+
+        var favoriteBtn = document.getElementById('favoriteBtn');
+        favoriteBtn.addEventListener('click', function() {
+            favoriteBtn.classList.toggle('active');
+        });
+
+        var addToCartBtn = document.getElementById('addToCartBtn');
+        addToCartBtn.addEventListener('click', function() {
+            alert('Добавлено в корзину: ' + quantity + ' шт.');
+        });
+
+        var shareBtn = document.getElementById('shareBtn');
+        shareBtn.addEventListener('click', function() {
+            alert('Функция "Поделиться" активирована!');
+        });
+
+        var tabButtons = document.querySelectorAll('.tab-btn');
+        var tabPanels = document.querySelectorAll('.tab-panel');
+
+        for (var k = 0; k < tabButtons.length; k++) {
+            tabButtons[k].addEventListener('click', function() {
+                var tabName = this.getAttribute('data-tab');
+                
+                for (var m = 0; m < tabButtons.length; m++) {
+                    tabButtons[m].classList.remove('active');
+                }
+                this.classList.add('active');
+                
+                for (var n = 0; n < tabPanels.length; n++) {
+                    tabPanels[n].classList.remove('active');
+                }
+                document.getElementById(tabName).classList.add('active');
+            });
+        }
+    </script>
+</body>
+</html>
