@@ -1,0 +1,437 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+	<meta charset="UTF-8">
+	<meta http-equiv="X-UA-Compatible" content="IE=edge">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>Оформление заказа Рейдовая Броня из Испытания Крестоносца</title>
+	<link rel="shortcut icon" href="../../../img/icons/favicon.png">
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link href="https://fonts.googleapis.com/css2?family=Lato:wght@300;400;700;900&family=Montserrat:wght@400;600;700;900&family=Podkova:wght@400;600&display=swap" rel="stylesheet">
+	<link rel="stylesheet" href="../../../css/bootstrap.min.css">
+	<link rel="stylesheet" href="../../../style.css">
+</head>
+<body>
+    
+    <header class="header__top"></header>
+
+    <header class="header pt-5">
+		<div class="container">
+			<div class="burger-btn d-flex justify-content-end">
+				<button class="navbar-toggler" type="button" data-toggle="collapse"
+					data-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false"
+					aria-label="Toggle navigation">
+					<span class="navbar-toggler-icon"></span>
+					<span class="navbar-toggler-icon"></span>
+					<span class="navbar-toggler-icon"></span>
+				</button>
+			</div>
+
+			<nav class="navbar navbar-expand-lg navbar-light flex-wrap flex-column flex-lg-row">
+				<a class="navbar-brand" href="../../../index.html">
+					<img src="../../../img/logo/logo-dragonflight.png" alt="logo">
+				</a>
+				<ul class="navbar-nav mx-auto">
+					<li class="nav-item">
+						<a class="nav-link" href="https://worldofwarcraft.com/ru-ru/">Офицальный сайт World of Warcraft</a>
+					</li>
+					<li class="nav-item">
+						<a class="nav-link" href="https://www.noob-club.ru/">Гайды</a>
+					</li>
+					<li class="nav-item">
+						<a class="nav-link" href="https://raider.io/">Рейтинг</a>
+					</li>
+					<li class="nav-item">
+						<a class="nav-link" href=" https://www.wowprogress.com/">Лучшие игроки</a>
+					</li>
+				</ul>
+				<div class="collapse navbar-collapse mx-auto" id="navbarSupportedContent">
+					<form class="form-inline nav-form my-2 my-lg-0">
+						<input class="form-control col-10 col-lg-12 mx-auto" type="search" placeholder="Поиск" aria-label="Search">
+					</form>
+					<ul class="navbar-nav mx-auto">
+						<li class="nav-item dropdown">
+							<a class="nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button"
+								data-toggle="dropdown" aria-expanded="false">Рубли (&#8381;)</a>
+							<div class="dropdown-menu dropdown-menu-header" aria-labelledby="navbarDropdown">
+								<a class="dropdown-item" href="#">Рубли (&#8381;)</a>
+								<a class="dropdown-item" href="#">Доллары (&#36;)</a>
+								<a class="dropdown-item" href="#">Евро (&#8364;)</a>
+							</div>
+						</li>
+					</ul>
+					<div class="modal__open d-flex justify-content-center">
+						<button class="nav__btn nav__btn-enter" type="button" data-toggle="modal" data-target="#modal-enter">Войти</button>
+						<button class="nav__btn" type="button" data-toggle="modal" data-target="#modal">Зарегистрироваться</button>
+					</div>
+				</div>
+			</nav>
+		</div>
+	</header>
+
+    <section class="announcement">
+		<div class="container">
+			<div class="announcement__description d-flex flex-column justify-content-center mx-auto my-5">
+				<h1 class="announcement__header text-center">Испытание Крестоносца набор экипировки</h1>
+				<p class="announcement__text text-center">Покупайте полную экипировку Испытание Крестоносца, чтобы снарядить персонажа предметами из рейда в каждый слот. С нашим бустом экипировки Испытание Крестоносца вы можете сэкономить львиную часть своего свободного времени, пока наши сотрудники фармят рейд на Обычной или Героической сложности</p>
+			</div>	
+		</div>
+	</section>
+
+    <section class="promo">
+		<div class="container d-flex justify-content-between align-items-center flex-column flex-lg-row">
+			<div class="promo__info">
+				<div class="promo__descr">
+					<h2 class="promo__header main__header">Получите предметы вашей мечты и наслаждайтесь игрой</h2>
+					<p class="promo__text">На WowForAll можно купить и продать предметы или услуги с выгодой до 80% без посредников. Просто и безопасно.</p>
+				</div>
+				<div class="promo__btn d-flex justify-content-between mt-5 flex-column flex-lg-row">
+					<button class="promo-btn" data-toggle="modal" data-target="#modal">Создать Аккаунт</button>
+					<a href="#how-its-work" class="promo-btn mt-3 mt-lg-0 promo-btn_color">Как Это работает</a>
+				</div>
+			</div>
+			<div class="promo__raitings promo__raitings-trial-of-the-crusader mt-md-5">
+				<div class="promo__warnings promo__warnings-trial-of-the-crusader text-danger text-center">Это место станет вашей могилой! Стая поглотит вас!</div>
+				<div class="promo__warnings__audio"><audio src="../../../sounds/buy/raids-armours/trial-of-the-crusader.mp3"></audio></div>
+			</div>
+		</div>
+	</section>
+
+	<section class="announcement">
+		<div class="container">
+			<div class="announcement__description d-flex flex-column justify-content-center mx-auto my-5">
+				<h2 class="announcement__header text-center">Что вы получите</h2>
+				<ul class="announcement__menu mx-auto">
+					<li class="announcement__list announcement__text text-center">Несколько полных прохождений Испытания Крестоносца на Обычной или Героической сложности</li>
+					<li class="announcement__list announcement__text text-center">Экипировка из Испытания Крестоносца в каждый слот</li>
+					<li class="announcement__list announcement__text text-center">Все золото, реагенты, улучшения для предметов и другие ценные предметы, полученные бустерами во время прохождения Испытания Крестоносца</li>
+				</ul>
+			</div>	
+			<div class="announcement__description d-flex flex-column justify-content-center mx-auto my-5">
+				<h2 class="announcement__header text-center">Опции экипировки</h2>
+				<p class="announcement__text text-center">Экипировка Обычной или Героической сложности 105-111 илвл</p>
+			</div>	
+		</div>	
+	</section>
+
+    <section class="how-its-work">
+		<div class="container">
+			<div class="accordion" id="accordion">
+				<div class="accordeon my-5">
+					<div class="card card-buy">
+						<div class="card-header card-header-buy px-3" id="headingOne">
+							<h2 class="card-title card-title-buy py-3" data-toggle="collapse" data-target="#collapseOne" aria-expanded="false" aria-controls="collapseTwo">
+								Требования
+							</h2>
+						</div>
+						<div id="collapseOne" class="collapse" aria-labelledby="headingOne" data-parent="#accordion">
+							<div class="card-body">
+								<p class="card-text card-text-buy">Персонаж 80 уровня</p>	
+							</div>
+						</div>	
+					</div>
+				</div>
+				<div class="accordeon my-5">
+					<div class="card card-buy">
+						<div class="card-header card-header-buy px-3" id="headingTwo">
+							<h2 class="card-title card-title-buy py-3" data-toggle="collapse" data-target="#collapseTwo" aria-expanded="false" aria-controls="collapseTwo">
+								Как это работает
+							</h2>
+						</div>
+						<div id="collapseTwo" class="collapse" aria-labelledby="headingTwo" data-parent="#accordion">
+							<div class="card-body">
+								<ul class="card-menu card-menu-buy">
+									<li class="card-list card-list-buy"><p class="card-text card-text-buy">После того как вы сделаете заказ наш менеджер свяжется с вами в чате на сайте</p></li>
+									<li class="card-list card-list-buy"><p class="card-text card-text-buy">Мы уточним у вас все детали и утвердим время начала выполнения заказа</p></li>
+									<li class="card-list card-list-buy"><p class="card-text card-text-buy"><span class="card-text card-text-span card-text-span-buy">Если вы хотите играть сами:</span></p></li>
+									<li class="card-list card-list-buy"><p class="card-text card-text-buy">Вы получите приглашение в игре в назначенное время и последующий призыв в подземелье</p></li>
+									<li class="card-list card-list-buy"><p class="card-text card-text-buy"><span class="card-text card-text-span card-text-span-buy">Опция "Пилот":</span></p></li>
+									<li class="card-list card-list-buy"><p class="card-text card-text-buy">Вы передаете нам данные учетной записи. Наш игрок будет находиться на вашей учетной записи, выполняя задачи. Вы сможете авторизоваться на учетной записи после оказания услуги</p></li>
+								</ul>	
+							</div>
+						</div>
+					</div>
+				</div>
+				<div class="accordeon my-5">
+					<div class="card card-buy">
+						<div class="card-header card-header-buy px-3" id="headingThree">
+							<h2 class="card-title card-title-buy py-3" data-toggle="collapse" data-target="#collapseThree" aria-expanded="false" aria-controls="collapseThree">
+								Оформить заказ
+							</h2>
+						</div>
+						<div id="collapseThree" class="collapse" aria-labelledby="headingThree" data-parent="#accordion">
+							<div class="card-body">
+								<p class="card-text card-text-buy">Оформите прямо сейчас и получите скидку до 80%</p>
+								<a href="#" class="card-btn card-btn-buy text-center mt-3">Купить</a>
+							</div>
+						</div>
+					</div>
+				</div>
+			</div>  
+		</div>
+	</section>
+
+
+    <section class="registrations py-5">
+		<div class="container">
+			<div class="registrations__info" id="how-its-work">
+				<h2 class="registrations__header text-center">Шаги оформления заказа</h2>
+				<div class="registrations__box__info">
+					<div class="registrations__step mt-5 d-flex justify-content-between">
+						<div class="registrations__list">
+							<img class="registrations__img" src="../../../img/icons/registrations.svg" alt="registrations">
+							<h3 class="registrations__title">1. Регистрация</h3>
+							<p class="registrations__text">Зарегистрируйтесь бесплатно и получите скидку на первый заказ</p>
+						</div>
+						<div class="registrations__list">
+							<img class="registrations__img" src="../../../img/icons/details.svg" alt="details">
+							<span class="br"></span>
+							<h3 class="registrations__title">2. Детали</h3>
+							<p class="registrations__text">Пообщайтесь с исполнителем до оплаты, чтобы уточнить все детали</p>
+						</div>
+						<div class="registrations__list">
+							<img class="registrations__img" src="../../../img/icons/payment.svg" alt="payment">
+							<span class="br"></span>
+							<h3 class="registrations__title">3. Оплата</h3>
+							<p class="registrations__text">Оформите заказ и оплатите его</p>
+						</div>
+						<div class="registrations__list">
+							<img class="registrations__img" src="../../../img/icons/implementation.svg" alt="implementation">
+							<span class="br"></span>
+							<h3 class="registrations__title">4. Выполнениe</h3>
+							<p class="registrations__text">Дождитесь, пока исполнитель завершит заказ</p>
+						</div>
+						<div class="registrations__list">
+							<img class="registrations__img" src="../../../img/icons/confirmation.svg" alt="confirmation">
+							<span class="br"></span>
+							<h3 class="registrations__title">5. Подтверждение</h3>
+							<p class="registrations__text">Подтвердите выполнение заказа. Исполнитель получит деньги лишь после этого</p>
+						</div>
+						<div class="registrations__list">
+							<img class="registrations__img" src="../../../img/icons/feedback.svg" alt="feedback">
+							<span class="br"></span>
+							<h3 class="registrations__title">6. Отзыв</h3>
+							<p class="registrations__text">Оставьте отзыв о работе исполнителя, чтобы помочь другим сделать правильный выбор</p>
+						</div>
+					</div>
+				</div>
+			</div>
+
+			<div class="why__we__info py-3 px-2 mt-5">
+				<h2 class="registrations__header text-center">Почему Мы</h2>
+				<div class="why__we__box__info">
+					<div class="why__we mt-lg-5 d-flex flex-column flex-lg-row justify-content-between">
+						<div class="why__we__list mt-5 mt-lg-0">
+							<img class="why__we__img" src="../../../img/icons/ok.svg" alt="ok">
+							<h3 class="why__we__title">Самые низкие цены. Без посредников!</h3>
+						</div>
+						<div class="why__we__list mt-5 mt-lg-0">
+							<img class="why__we__img" src="../../../img/icons/communication.svg" alt="communication">
+							<h3 class="why__we__title">Общайтесь с исполнителями напрямую до оформления заказа</h3>
+						</div>
+						<div class="why__we__list mt-5 mt-lg-0">
+							<img class="why__we__img" src="../../../img/icons/community.svg" alt="community">
+							<h3 class="why__we__title">Опытная и дружелюбная служба поддержки всегда поможет</h3>
+						</div>
+						<div class="why__we__list mt-5 mt-lg-0">
+							<img class="why__we__img" src="../../../img/icons/protection.svg" alt="protection">
+							<h3 class="why__we__title">Мы пускаем только исполнителей, которые используют все меры предосторожности для безопасности вашего аккаунта</h3>
+						</div>
+						<div class="why__we__list mt-5 mt-lg-0">
+							<img class="why__we__img" src="../../../img/icons/money.svg" alt="money">
+							<h3 class="why__we__title">100% гарантия возврата средств на случай, если услуга не доставлена</h3>
+						</div>
+						<div class="why__we__list mt-5 mt-lg-0">
+							<img class="why__we__img" src="../../../img/icons/law.svg" alt="law">
+							<h3 class="why__we__title">Наша собственная система арбитража поможет решить спорные ситуации</h3>
+						</div>
+					</div>
+				</div>
+			</div>
+			<p class="about__text my-5">Прокачка в WoW помогает игрокам получить все, что оказывается недоступным по разным причинам. Одним игрокам не хватает времени на фарм, другие не играют в гильдиях, но хотят лучший гир. Причин много, а желания одни. Для этого и существует WowForAll — наш подход изменил представление о бустинге WoW. Как торговая площадка мы позволяем продавцам размещать свои услуги на собственных условиях. Это снижает цену — ведь посредников между продавцом и покупателем нет. Как итог: с WowForAll вы экономите свое время по самой честной цене. А если вас не устроили имеющиеся предложения, создайте Аукцион на своих условиях. Пусть наши продавцы сами поборются за него и предложат лучшую цену. Всё что нужно — пройти базовую регистрацию, пополнить баланс удобным способом и выбрать исполнителя. WowForAll выступит гарантом сделки, останется только наслаждаться результатом.</p>
+		</div>
+	</section>
+
+    <footer class="footer py-4">
+		<div class="container">
+			<div class="footer-dropdown">
+				<button class="footer__btn dropdown-toggle" type="button" id="dropdownMenuButton" data-toggle="dropdown" aria-expanded="false">Русский</button>
+				<div class="dropdown-menu dropdown-menu-footer" aria-labelledby="dropdownMenuButton">
+					<a class="dropdown-item" href="#">Русский</a>
+					<a class="dropdown-item" href="#">English</a>
+				</div>
+			</div>
+			<div class="footer__top">
+				<img class="footer__logo" src="../../../img/logo/logo-classic.png" alt="logo-classic">
+				<img class="footer__logo" src="../../../img/logo/logo-burning-crusade.png" alt="logo-burning-crusade">
+				<img class="footer__logo" src="../../../img/logo/logo-wrath-of-the-lich-king.png" alt="logo-wrath-of-the-lich-king">
+				<img class="footer__logo" src="../../../img/logo/logo-cataclysm.png" alt="logo-cataclysm">
+				<img class="footer__logo" src="../../../img/logo/logo-mist-of-pandaria.png" alt="logo-mist-of-pandaria">
+				<img class="footer__logo" src="../../../img/logo/logo-warlords-of-draenor.png" alt="logo-warlords-of-draenor">
+				<img class="footer__logo" src="../../../img/logo/logo-legion.png" alt="logo-legion">
+				<img class="footer__logo" src="../../../img/logo/logo-bfa.png" alt="logo-bfa">
+				<img class="footer__logo" src="../../../img/logo/logo-shadowland.png" alt="logo-shadowland">
+				<img class="footer__logo" src="../../../img/logo/logo-dragonflight.png" alt="logo-dragonflight">
+			</div>
+			<div class="footer__bottom"></div>
+			<div class="footer-copyright mt-5 mb-3">
+				<p class="footer__text">&copy; WowForAll Все права защищены декабрь 2021г</p>
+			</div>
+		</div>
+	</footer>
+
+
+    <div class="block-modals">
+		<div class="modal modal-registrations fade" id="modal" tabindex="-1">
+			<div class="modal-dialog">
+				<div class="modal-content">
+					<div class="modal-header">
+						<h3 class="modal-title">Станьте участником WowForAll</h3>
+						<button type="button" class="close" data-dismiss="modal" aria-label="Close">
+							<span aria-hidden="true">&times;</span>
+						</button>
+					</div>
+					<div class="modal-body">
+						<form>
+							<div class="form-group row">
+								<div class="col-sm-12 mx-auto">
+									<input type="email" placeholder="Электронная почта" class="form-control form-control-modal" id="inputEmail1" required>
+								</div>
+							</div>
+							<div class="form-group row">
+								<div class="col-sm-12 mx-auto">
+									<input type="password" placeholder="Пароль" class="form-control form-control-modal" id="inputPassword1" required>
+								</div>
+							</div>
+	
+							<div class="form-group row">
+								<div class="col-sm-12 mx-auto">
+									<div class="form-check d-flex align-items-center">
+										<input class="form-check-input" type="checkbox" id="gridCheck1">
+										<label class="form-check-label" for="gridCheck1">Я соглашаюсь с 
+											<a href="html/user-agreement/user-agreement.html" class="modal-user-ok">Пользовательским соглашением</a> и 
+											<a href="html/user-agreement/privacy-policy.html" class="modal-user-ok">Политикой конфиденциальности</a>
+										</label>
+									</div>
+									<div class="form-check d-flex align-items-center">
+										<input class="form-check-input" type="checkbox" id="gridCheck2">
+										<label class="form-check-label" for="gridCheck2">
+											Я хочу получать информацию об акциях, скидках и персональных предложениях
+										</label>
+									</div>
+								</div>
+							</div>
+							<div class="form-btn form-group row">
+								<div class="col-sm-12 modal-form-btn mx-auto mt-2">
+									<button type="submit" class="modal-btn">Зарегистрироваться</button>
+								</div>
+							</div>
+						</form>
+						<div class="modal-questions d-flex justify-content-center align-items-center">
+							<p class="modal-text text-dark mr-3">У вас уже есть аккаунт?</p>
+							<p class="modal-text modal-text-enter" data-toggle="modal" data-target="#modal-enter" data-dismiss="modal">Войти</p>
+						</div>
+					</div>
+					<div class="modal-footer">
+						<button type="button" class="btn-save" data-dismiss="modal">Сохранить</button>
+						<button type="button" class="btn-close" data-dismiss="modal">Закрыть</button>
+					</div>
+				</div>
+			</div>
+		</div>
+	
+		<div class="modal modal-enter fade" id="modal-enter" tabindex="-1">
+			<div class="modal-dialog">
+				<div class="modal-content">
+					<div class="modal-header">
+						<h3 class="modal-title">Войти</h3>
+						<button type="button" class="close" data-dismiss="modal" aria-label="Close">
+							<span aria-hidden="true">&times;</span>
+						</button>
+					</div>
+					<div class="modal-body">
+						<form>
+							<div class="form-group row">
+								<div class="col-sm-12 mx-auto">
+									<input type="email" placeholder="Электронная почта" class="form-control form-control-modal" id="inputEmail2" required>
+								</div>
+							</div>
+							<div class="form-group row">
+								<div class="col-sm-12 mx-auto">
+									<input type="password" placeholder="Пароль" class="form-control form-control-modal" id="inputPassword2" required>
+								</div>
+							</div>
+	
+							<div class="form-group row">
+								<div class="col-sm-12 d-flex justify-content-between align-items-center">
+									<div class="form-check d-flex align-items-center">
+										<input class="form-check-input form-check-input-enter" type="checkbox" id="gridCheck3">
+										<label class="form-check-label form-check-label-enter" for="gridCheck3">
+											Запомнить
+										</label>
+									</div>
+									<div class="form-check d-flex align-items-center">
+										<p class="modal-user-forget-password" data-dismiss="modal" data-target="#forget-password" data-toggle="modal">Я забыл пароль</p>
+									</div>
+								</div>
+							</div>
+							<div class="form-btn form-group row">
+								<div class="col-sm-12 modal-form-btn mx-auto mt-2">
+									<button type="submit" class="modal-btn">Войти</button>
+								</div>
+							</div>
+						</form>
+						<button type="button" class="modal-btn modal-btn-registration" data-target="#modal" data-toggle="modal" data-dismiss="modal">Зарегистрироваться</button>
+					</div>
+					<div class="modal-footer">
+						<button type="button" class="btn-save" data-dismiss="modal">Сохранить</button>
+						<button type="button" class="btn-close" data-dismiss="modal">Закрыть</button>
+					</div>
+				</div>
+			</div>
+		</div>
+	
+		<div class="modal modal-forget-password fade" id="forget-password" tabindex="-1">
+			<div class="modal-dialog">
+				<div class="modal-content">
+					<div class="modal-header">
+						<h3 class="modal-title">Восстановить Пароль</h3>
+						<button type="button" class="close" data-dismiss="modal" aria-label="Close">
+							<span aria-hidden="true">&times;</span>
+						</button>	
+					</div>
+					<div class="modal-body">
+						<p class="modal-text mb-3">Введите пожалуйста ваш e-mail и мы отправим на него ссылку для восстановления пароля</p>
+						<form>
+							<div class="form-group row">
+								<div class="col-sm-12 mx-auto">
+									<input type="email" placeholder="Электронная почта" class="form-control form-control-modal" id="inputEmail3" required>
+								</div>
+							</div>
+	
+							<div class="form-btn form-group row">
+								<div class="col-sm-12 modal-form-btn mx-auto mt-2">
+									<button type="submit" class="modal-btn">Сбросить пароль</button>
+								</div>
+							</div>
+						</form>
+					</div>
+					<div class="modal-footer">
+						<button type="button" class="btn-close" data-dismiss="modal">Закрыть</button>
+					</div>
+				</div>
+			</div>
+		</div>
+	</div>
+
+	<div class="arrow-up"></div>
+
+    <script src="../../../js/jQuery.js"></script>
+	<script src="../../../js/bootstrap.min.js.js"></script>
+    <script src="../../../js/scroll.js"></script>
+	<script src="../../../js/change-currencies.js"></script>
+	<script src="../../../js/promo-warnings.js"></script>
+	<script src="../../../js/audio.js"></script>
+</body>
+</html>
