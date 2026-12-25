@@ -173,5 +173,150 @@
 		"dmg": 1000,
 		"speed": 2.6,
 		"price": 300
+	},
+
+	{
+		"id": "Armageddon",
+		"type": "epic",
+		"path": "",
+		"weaponType": "Двуручный Меч",
+		"label": "Эпическое",
+		"img": "/src/assets/img/weapons/bg/two-handed/swords/Armageddon.png",
+		"model3d": "/src/assets/img/weapons/bg/two-handed/swords/model3d/Armageddon.glb",
+		"objectFit": false,
+		"title": "Армагеддон",
+		"description": "",
+		"dmg": 1000,
+		"speed": 2.6,
+		"price": 300
+	},
+
+	{
+		"id": "ArmageddonBrown",
+		"type": "epic",
+		"path": "",
+		"weaponType": "Двуручный Меч",
+		"label": "Эпическое",
+		"img": "/src/assets/img/weapons/bg/two-handed/swords/Armageddon-brown.png",
+		"model3d": "/src/assets/img/weapons/bg/two-handed/swords/model3d/Armageddon-brown.glb",
+		"objectFit": false,
+		"title": "Армагеддон из Другого Мира",
+		"description": "",
+		"dmg": 1000,
+		"speed": 2.6,
+		"price": 300
+	},
+
+	{
+		"id": "ArmageddonBronze",
+		"type": "epic",
+		"path": "",
+		"weaponType": "Двуручный Меч",
+		"label": "Эпическое",
+		"img": "/src/assets/img/weapons/bg/two-handed/swords/Armageddon-bronze.png",
+		"model3d": "/src/assets/img/weapons/bg/two-handed/swords/model3d/Armageddon-bronze.glb",
+		"objectFit": false,
+		"title": "Армагеддон из Другого Мира",
+		"description": "",
+		"dmg": 1000,
+		"speed": 2.6,
+		"price": 300
+	},
+
+	{
+		"id": "ArmageddonBlue",
+		"type": "epic",
+		"path": "",
+		"weaponType": "Двуручный Меч",
+		"label": "Эпическое",
+		"img": "/src/assets/img/weapons/bg/two-handed/swords/Armageddon-blue.png",
+		"model3d": "/src/assets/img/weapons/bg/two-handed/swords/model3d/Armageddon-blue.glb",
+		"objectFit": false,
+		"title": "Армагеддон из Другого Мира",
+		"description": "",
+		"dmg": 1000,
+		"speed": 2.6,
+		"price": 300
+	},
+
+	{
+		"id": "ArmageddonGreen",
+		"type": "epic",
+		"path": "",
+		"weaponType": "Двуручный Меч",
+		"label": "Эпическое",
+		"img": "/src/assets/img/weapons/bg/two-handed/swords/Armageddon-green.png",
+		"model3d": "/src/assets/img/weapons/bg/two-handed/swords/model3d/Armageddon-green.glb",
+		"objectFit": false,
+		"title": "Армагеддон из Другого Мира",
+		"description": "",
+		"dmg": 1000,
+		"speed": 2.6,
+		"price": 300
+	},
+
+	{
+		"id": "GurthalakVoiceOfTheDeepsRaidFinder",
+		"type": "epic",
+		"path": "",
+		"weaponType": "Двуручный Меч",
+		"label": "Эпическое",
+		"img": "/src/assets/img/weapons/bg/two-handed/swords/Gurthalak-Voice-of-the-Deeps-raid-finder.png",
+		"model3d": "/src/assets/img/weapons/bg/two-handed/swords/model3d/Gurthalak-Voice-of-the-Deeps-raid-finder.glb",
+		"objectFit": false,
+		"title": "Гурталак, Глас Глубин (Поиск Рейда)",
+		"description": "",
+		"dmg": 1000,
+		"speed": 2.6,
+		"price": 300
+	},
+
+	{
+		"id": "GurthalakVoiceOfTheDeepsRaidFinderRecolor",
+		"type": "epic",
+		"path": "",
+		"weaponType": "Двуручный Меч",
+		"label": "Эпическое",
+		"img": "/src/assets/img/weapons/bg/two-handed/swords/Gurthalak-Voice-of-the-Deeps-raid-finder-recolor.png",
+		"model3d": "/src/assets/img/weapons/bg/two-handed/swords/model3d/Gurthalak-Voice-of-the-Deeps-raid-finder-recolor.glb",
+		"objectFit": false,
+		"title": "Гурталак, Глас Глубин из Другого Мира (Поиск Рейда)",
+		"description": "",
+		"dmg": 1000,
+		"speed": 2.6,
+		"price": 300
+	},
+
+	{
+		"id": "GurthalakVoiceOfTheDeepsNormal",
+		"type": "epic",
+		"path": "",
+		"weaponType": "Двуручный Меч",
+		"label": "Эпическое",
+		"img": "/src/assets/img/weapons/bg/two-handed/swords/Gurthalak-Voice-of-the-Deeps-normal.png",
+		"model3d": "/src/assets/img/weapons/bg/two-handed/swords/model3d/Gurthalak-Voice-of-the-Deeps-normal.glb",
+		"objectFit": false,
+		"title": "Гурталак, Глас Глубин",
+		"description": "",
+		"dmg": 1000,
+		"speed": 2.6,
+		"price": 300
+	},
+
+	{
+		"id": "GurthalakVoiceOfTheDeepsHeroic",
+		"type": "epic",
+		"path": "",
+		"weaponType": "Двуручный Меч",
+		"label": "Эпическое",
+		"img": "/src/assets/img/weapons/bg/two-handed/swords/Gurthalak-Voice-of-the-Deeps-heroic.png",
+		"model3d": "/src/assets/img/weapons/bg/two-handed/swords/model3d/Gurthalak-Voice-of-the-Deeps-heroic.glb",
+		"model3d": "/src/assets/img/weapons/bg/two-handed/swords/model3d/Azeroth.glb",
+		"objectFit": false,
+		"title": "Гурталак, Глас Глубин (Героический)",
+		"description": "",
+		"dmg": 1000,
+		"speed": 2.6,
+		"price": 300
 	}
 ]

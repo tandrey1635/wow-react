@@ -110,12 +110,100 @@
 	},
 
 	{
-		"id": "GreatswordOfTheEbonBladePurple",
+		"id": "Armageddon",
 		"type": "weapons",
-		"path": "GreatswordOfTheEbonBladePurple",
-		"img": "/src/assets/img/weapons/bg/two-handed/swords/Freezing Greatsword-of-the-Ebon-Blade-purple.png",
+		"path": "Armageddon",
+		"img": "/src/assets/img/weapons/bg/two-handed/swords/Armageddon.png",
 		"objectFit": false,
-		"title": "Большой Меч Рыцаря Черного Клинка из Другого Мира",
+		"title": "Армагеддон",
+		"description": "Двуручный Меч, символ доблести и чести. Рассекает броню, режет плоть, сеет ужас. Каждый взмах, приговор. Никто не устоит перед его клинком.",
+		"price": 300
+	},
+
+	{
+		"id": "ArmageddonBrown",
+		"type": "weapons",
+		"path": "ArmageddonBrown",
+		"img": "/src/assets/img/weapons/bg/two-handed/swords/Armageddon-brown.png",
+		"objectFit": false,
+		"title": "Армагеддон из Другого Мира",
+		"description": "Двуручный Меч, символ доблести и чести. Рассекает броню, режет плоть, сеет ужас. Каждый взмах, приговор. Никто не устоит перед его клинком.",
+		"price": 300
+	},
+
+	{
+		"id": "ArmageddonBronze",
+		"type": "weapons",
+		"path": "ArmageddonBronze",
+		"img": "/src/assets/img/weapons/bg/two-handed/swords/Armageddon-bronze.png",
+		"objectFit": false,
+		"title": "Армагеддон из Другого Мира",
+		"description": "Двуручный Меч, символ доблести и чести. Рассекает броню, режет плоть, сеет ужас. Каждый взмах, приговор. Никто не устоит перед его клинком.",
+		"price": 300
+	},
+
+	{
+		"id": "ArmageddonBlue",
+		"type": "weapons",
+		"path": "ArmageddonBlue",
+		"img": "/src/assets/img/weapons/bg/two-handed/swords/Armageddon-blue.png",
+		"objectFit": false,
+		"title": "Армагеддон из Другого Мира",
+		"description": "Двуручный Меч, символ доблести и чести. Рассекает броню, режет плоть, сеет ужас. Каждый взмах, приговор. Никто не устоит перед его клинком.",
+		"price": 300
+	},
+
+	{
+		"id": "ArmageddonGreen",
+		"type": "weapons",
+		"path": "ArmageddonGreen",
+		"img": "/src/assets/img/weapons/bg/two-handed/swords/Armageddon-green.png",
+		"objectFit": false,
+		"title": "Армагеддон из Другого Мира",
+		"description": "Двуручный Меч, символ доблести и чести. Рассекает броню, режет плоть, сеет ужас. Каждый взмах, приговор. Никто не устоит перед его клинком.",
+		"price": 300
+	},
+
+	{
+		"id": "GurthalakVoiceOfTheDeepsRaidFinder",
+		"type": "weapons",
+		"path": "GurthalakVoiceOfTheDeepsRaidFinder",
+		"img": "/src/assets/img/weapons/bg/two-handed/swords/Gurthalak-Voice-of-the-Deeps-raid-finder.png",
+		"objectFit": false,
+		"title": "Гурталак, Глас Глубин (Поиск Рейда)",
+		"description": "Двуручный Меч, символ доблести и чести. Рассекает броню, режет плоть, сеет ужас. Каждый взмах, приговор. Никто не устоит перед его клинком.",
+		"price": 300
+	},
+
+	{
+		"id": "GurthalakVoiceOfTheDeepsRaidFinderRecolor",
+		"type": "weapons",
+		"path": "GurthalakVoiceOfTheDeepsRaidFinderRecolor",
+		"img": "/src/assets/img/weapons/bg/two-handed/swords/Gurthalak-Voice-of-the-Deeps-raid-finder-recolor.png",
+		"objectFit": false,
+		"title": "Гурталак, Глас Глубин из Другого Мира (Поиск Рейда)",
+		"description": "Двуручный Меч, символ доблести и чести. Рассекает броню, режет плоть, сеет ужас. Каждый взмах, приговор. Никто не устоит перед его клинком.",
+		"price": 300
+	},
+
+	{
+		"id": "GurthalakVoiceOfTheDeepsNormal",
+		"type": "weapons",
+		"path": "GurthalakVoiceOfTheDeepsNormal",
+		"img": "/src/assets/img/weapons/bg/two-handed/swords/Gurthalak-Voice-of-the-Deeps-normal.png",
+		"objectFit": false,
+		"title": "Гурталак, Глас Глубин",
+		"description": "Двуручный Меч, символ доблести и чести. Рассекает броню, режет плоть, сеет ужас. Каждый взмах, приговор. Никто не устоит перед его клинком.",
+		"price": 300
+	},
+
+	{
+		"id": "GurthalakVoiceOfTheDeepsHeroic",
+		"type": "weapons",
+		"path": "GurthalakVoiceOfTheDeepsHeroic",
+		"img": "/src/assets/img/weapons/bg/two-handed/swords/Gurthalak-Voice-of-the-Deeps-heroic.png",
+		"objectFit": false,
+		"title": "Гурталак, Глас Глубин (Героический)",
 		"description": "Двуручный Меч, символ доблести и чести. Рассекает броню, режет плоть, сеет ужас. Каждый взмах, приговор. Никто не устоит перед его клинком.",
 		"price": 300
 	}
