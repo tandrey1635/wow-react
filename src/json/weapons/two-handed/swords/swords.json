@@ -206,5 +206,225 @@
 		"title": "Гурталак, Глас Глубин (Героический)",
 		"description": "Двуручный Меч, символ доблести и чести. Рассекает броню, режет плоть, сеет ужас. Каждый взмах, приговор. Никто не устоит перед его клинком.",
 		"price": 300
+	},
+
+	{
+		"id": "GreatswordOfCruelty",
+		"type": "weapons",
+		"path": "GreatswordOfCruelty",
+		"img": "/src/assets/img/weapons/bg/two-handed/swords/Greatsword-of-Cruelty.png",
+		"objectFit": false,
+		"title": "Большой Меч Жестокости",
+		"description": "Двуручный Меч, символ доблести и чести. Рассекает броню, режет плоть, сеет ужас. Каждый взмах, приговор. Никто не устоит перед его клинком.",
+		"price": 300
+	},
+
+	{
+		"id": "AshkandiGreatswordOfTheBrotherhood",
+		"type": "weapons",
+		"path": "AshkandiGreatswordOfTheBrotherhood",
+		"img": "/src/assets/img/weapons/bg/two-handed/swords/Ashkandi-Greatsword-of-the-Brotherhood.png",
+		"objectFit": false,
+		"title": "Ашканди, Большой Меч Братства",
+		"description": "Двуручный Меч, символ доблести и чести. Рассекает броню, режет плоть, сеет ужас. Каждый взмах, приговор. Никто не устоит перед его клинком.",
+		"price": 300
+	},
+
+	{
+		"id": "AshkandurFallOfTheBrotherhoodRaidFinder",
+		"type": "weapons",
+		"path": "AshkandurFallOfTheBrotherhoodRaidFinder",
+		"img": "/src/assets/img/weapons/bg/two-handed/swords/Ashkandur-Fall-of-the-Brotherhood-raid-finder.png",
+		"objectFit": false,
+		"title": "Ашкандур, Падение Братства (Поиск Рейда)",
+		"description": "Двуручный Меч, символ доблести и чести. Рассекает броню, режет плоть, сеет ужас. Каждый взмах, приговор. Никто не устоит перед его клинком.",
+		"price": 300
+	},
+
+	{
+		"id": "AshkandurFallOfTheBrotherhooNormal",
+		"type": "weapons",
+		"path": "AshkandurFallOfTheBrotherhooNormal",
+		"img": "/src/assets/img/weapons/bg/two-handed/swords/Ashkandur-Fall-of-the-Brotherhood-normal.png",
+		"objectFit": false,
+		"title": "Ашкандур, Падение Братства",
+		"description": "Двуручный Меч, символ доблести и чести. Рассекает броню, режет плоть, сеет ужас. Каждый взмах, приговор. Никто не устоит перед его клинком.",
+		"price": 300
+	},
+
+	{
+		"id": "AshkandurFallOfTheBrotherhooHeroic",
+		"type": "weapons",
+		"path": "AshkandurFallOfTheBrotherhooHeroic",
+		"img": "/src/assets/img/weapons/bg/two-handed/swords/Ashkandur-Fall-of-the-Brotherhood-heroic.png",
+		"objectFit": false,
+		"title": "Ашкандур, Падение Братства (Героический)",
+		"description": "Двуручный Меч, символ доблести и чести. Рассекает броню, режет плоть, сеет ужас. Каждый взмах, приговор. Никто не устоит перед его клинком.",
+		"price": 300
+	},
+
+	{
+		"id": "AshkandurFallOfTheBrotherhooMythic",
+		"type": "weapons",
+		"path": "AshkandurFallOfTheBrotherhooMythic",
+		"img": "/src/assets/img/weapons/bg/two-handed/swords/Ashkandur-Fall-of-the-Brotherhood-mythic.png",
+		"objectFit": false,
+		"title": "Ашкандур, Падение Братства (Эпохальный)",
+		"description": "Двуручный Меч, символ доблести и чести. Рассекает броню, режет плоть, сеет ужас. Каждый взмах, приговор. Никто не устоит перед его клинком.",
+		"price": 300
+	},
+
+	{
+		"id": "ObsidianGladiatorsGreatsword",
+		"type": "weapons",
+		"path": "ObsidianGladiatorsGreatsword",
+		"img": "/src/assets/img/weapons/bg/two-handed/swords/Obsidian-Gladiators-Greatsword.png",
+		"objectFit": false,
+		"title": "Двуручный Меч Обсидианового Гладиатора",
+		"description": "Двуручный Меч, символ доблести и чести. Рассекает броню, режет плоть, сеет ужас. Каждый взмах, приговор. Никто не устоит перед его клинком.",
+		"price": 300
+	},
+
+	{
+		"id": "HighWarlordsGreatsword",
+		"type": "weapons",
+		"path": "HighWarlordsGreatsword",
+		"img": "/src/assets/img/weapons/bg/two-handed/swords/High-Warlords-Greatsword.png",
+		"objectFit": false,
+		"title": "Большой Меч Верховного Вождя",
+		"description": "Двуручный Меч, символ доблести и чести. Рассекает броню, режет плоть, сеет ужас. Каждый взмах, приговор. Никто не устоит перед его клинком.",
+		"price": 300
+	},
+
+	{
+		"id": "GrandMarshalsWarblade",
+		"type": "weapons",
+		"path": "GrandMarshalsWarblade",
+		"img": "/src/assets/img/weapons/bg/two-handed/swords/Grand-Marshals-Warblade.png",
+		"objectFit": false,
+		"title": "Боевой Клинок Главнокомандующего",
+		"description": "Двуручный Меч, символ доблести и чести. Рассекает броню, режет плоть, сеет ужас. Каждый взмах, приговор. Никто не устоит перед его клинком.",
+		"price": 300
+	},
+
+	{
+		"id": "SeetherasBroadswordOfTheSunderer",
+		"type": "weapons",
+		"path": "SeetherasBroadswordOfTheSunderer",
+		"img": "/src/assets/img/weapons/bg/two-handed/swords/Seetheras-Broadsword-of-the-Sunderer.png",
+		"objectFit": false,
+		"title": "Ярос, Палаш Рассекателя",
+		"description": "Двуручный Меч, символ доблести и чести. Рассекает броню, режет плоть, сеет ужас. Каждый взмах, приговор. Никто не устоит перед его клинком.",
+		"price": 300
+	},
+
+	{
+		"id": "AnubisathsEtherealGreatblade",
+		"type": "weapons",
+		"path": "AnubisathsEtherealGreatblade",
+		"img": "/src/assets/img/weapons/bg/two-handed/swords/Anubisaths-Ethereal-Greatblade.png",
+		"objectFit": false,
+		"title": "Большой Астральный Меч Анубисата",
+		"description": "Двуручный Меч, символ доблести и чести. Рассекает броню, режет плоть, сеет ужас. Каждый взмах, приговор. Никто не устоит перед его клинком.",
+		"price": 300
+	},
+
+	{
+		"id": "GreatswordOfTheSindorei",
+		"type": "weapons",
+		"path": "GreatswordOfTheSindorei",
+		"img": "/src/assets/img/weapons/bg/two-handed/swords/Greatsword-of-the-Sindorei.png",
+		"objectFit": false,
+		"title": "Большой Синдорайский Меч",
+		"description": "Двуручный Меч, символ доблести и чести. Рассекает броню, режет плоть, сеет ужас. Каждый взмах, приговор. Никто не устоит перед его клинком.",
+		"price": 300
+	},
+
+	{
+		"id": "ClaymoreOfTheProphet",
+		"type": "weapons",
+		"path": "ClaymoreOfTheProphet",
+		"img": "/src/assets/img/weapons/bg/two-handed/swords/Claymore-of-the-Prophet.png",
+		"objectFit": false,
+		"title": "Клеймор Пророка",
+		"description": "Двуручный Меч, символ доблести и чести. Рассекает броню, режет плоть, сеет ужас. Каждый взмах, приговор. Никто не устоит перед его клинком.",
+		"price": 300
+	},
+
+	{
+		"id": "StarshatterRaidFinder",
+		"type": "weapons",
+		"path": "StarshatterRaidFinder",
+		"img": "/src/assets/img/weapons/bg/two-handed/swords/Starshatter-raid-finder.png",
+		"objectFit": false,
+		"title": "Звездокол (Поиск Рейда)",
+		"description": "Двуручный Меч, символ доблести и чести. Рассекает броню, режет плоть, сеет ужас. Каждый взмах, приговор. Никто не устоит перед его клинком.",
+		"price": 300
+	},
+
+	{
+		"id": "Starslicer",
+		"type": "weapons",
+		"path": "Starslicer",
+		"img": "/src/assets/img/weapons/bg/two-handed/swords/Starslicer.png",
+		"objectFit": false,
+		"title": "Звездорез",
+		"description": "Двуручный Меч, символ доблести и чести. Рассекает броню, режет плоть, сеет ужас. Каждый взмах, приговор. Никто не устоит перед его клинком.",
+		"price": 300
+	},
+
+	{
+		"id": "StarshatterNormal",
+		"type": "weapons",
+		"path": "StarshatterNormal",
+		"img": "/src/assets/img/weapons/bg/two-handed/swords/Starshatter-normal.png",
+		"objectFit": false,
+		"title": "Звездокол",
+		"description": "Двуручный Меч, символ доблести и чести. Рассекает броню, режет плоть, сеет ужас. Каждый взмах, приговор. Никто не устоит перед его клинком.",
+		"price": 300
+	},
+
+	{
+		"id": "StarshatterHeroic",
+		"type": "weapons",
+		"path": "StarshatterHeroic",
+		"img": "/src/assets/img/weapons/bg/two-handed/swords/Starshatter-heroic.png",
+		"objectFit": false,
+		"title": "Звездокол (Героический)",
+		"description": "Двуручный Меч, символ доблести и чести. Рассекает броню, режет плоть, сеет ужас. Каждый взмах, приговор. Никто не устоит перед его клинком.",
+		"price": 300
+	},
+
+	{
+		"id": "TyrannicalGladiatorsGreatswordHorde",
+		"type": "weapons",
+		"path": "TyrannicalGladiatorsGreatswordHorde",
+		"img": "/src/assets/img/weapons/bg/two-handed/swords/Tyrannical-Gladiators-Greatsword-horde.png",
+		"objectFit": false,
+		"title": "Большой Меч Деспотичного Гладиатора (Орда)",
+		"description": "Двуручный Меч, символ доблести и чести. Рассекает броню, режет плоть, сеет ужас. Каждый взмах, приговор. Никто не устоит перед его клинком.",
+		"price": 300
+	},
+
+	{
+		"id": "TyrannicalGladiatorsGreatswordAlliance",
+		"type": "weapons",
+		"path": "TyrannicalGladiatorsGreatswordAlliance",
+		"img": "/src/assets/img/weapons/bg/two-handed/swords/Tyrannical-Gladiators-Greatsword-alliance.png",
+		"objectFit": false,
+		"title": "Большой Меч Деспотичного Гладиатора (Альянс)",
+		"description": "Двуручный Меч, символ доблести и чести. Рассекает броню, режет плоть, сеет ужас. Каждый взмах, приговор. Никто не устоит перед его клинком.",
+		"price": 300
+	},
+
+	{
+		"id": "TyrannicalGladiatorsGreatswordElite",
+		"type": "weapons",
+		"path": "TyrannicalGladiatorsGreatswordElite",
+		"img": "/src/assets/img/weapons/bg/two-handed/swords/Tyrannical-Gladiators-Greatsword-elite.png",
+		"objectFit": false,
+		"title": "Большой Меч Деспотичного Гладиатора (Элитный)",
+		"description": "Двуручный Меч, символ доблести и чести. Рассекает броню, режет плоть, сеет ужас. Каждый взмах, приговор. Никто не устоит перед его клинком.",
+		"price": 300
 	}
 ]
