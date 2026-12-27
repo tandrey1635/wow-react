@@ -1,5 +1,37 @@
 [
 	{
+		"id": "MogroshToothpick",
+		"type": "epic",
+		"path": "",
+		"weaponType": "Двуручный Меч",
+		"label": "Эпическое",
+		"img": "/src/assets/img/weapons/bg/two-handed/swords/Mogrosh-Toothpick.png",
+		"model3d": "/src/assets/img/weapons/bg/two-handed/swords/model3d/Mogrosh-Toothpick.glb",
+		"objectFit": false,
+		"title": "Могрошская Зубочистка",
+		"description": "",
+		"dmg": 1000,
+		"speed": 2.6,
+		"price": 300
+	},
+
+	{
+		"id": "ShinBlade",
+		"type": "epic",
+		"path": "",
+		"weaponType": "Двуручный Меч",
+		"label": "Эпическое",
+		"img": "/src/assets/img/weapons/bg/two-handed/swords/Shin-Blade.png",
+		"model3d": "/src/assets/img/weapons/bg/two-handed/swords/model3d/Shin-Blade.glb",
+		"objectFit": false,
+		"title": "Берцовый Клинок",
+		"description": "",
+		"dmg": 1000,
+		"speed": 2.6,
+		"price": 300
+	},
+
+	{
 		"id": "CrimsonGreatswordOfTheEbonBlade",
 		"type": "epic",
 		"path": "",
@@ -192,22 +224,6 @@
 	},
 
 	{
-		"id": "ArmageddonBrown",
-		"type": "epic",
-		"path": "",
-		"weaponType": "Двуручный Меч",
-		"label": "Эпическое",
-		"img": "/src/assets/img/weapons/bg/two-handed/swords/Armageddon-brown.png",
-		"model3d": "/src/assets/img/weapons/bg/two-handed/swords/model3d/Armageddon-brown.glb",
-		"objectFit": false,
-		"title": "Армагеддон из Другого Мира",
-		"description": "",
-		"dmg": 1000,
-		"speed": 2.6,
-		"price": 300
-	},
-
-	{
 		"id": "ArmageddonBronze",
 		"type": "epic",
 		"path": "",
@@ -224,16 +240,16 @@
 	},
 
 	{
-		"id": "ArmageddonBlue",
+		"id": "Conquest",
 		"type": "epic",
 		"path": "",
 		"weaponType": "Двуручный Меч",
 		"label": "Эпическое",
-		"img": "/src/assets/img/weapons/bg/two-handed/swords/Armageddon-blue.png",
-		"model3d": "/src/assets/img/weapons/bg/two-handed/swords/model3d/Armageddon-blue.glb",
+		"img": "/src/assets/img/weapons/bg/two-handed/swords/Conquest.png",
+		"model3d": "/src/assets/img/weapons/bg/two-handed/swords/model3d/Conquest.glb",
 		"objectFit": false,
-		"title": "Армагеддон из Другого Мира",
-		"description": "",
+		"title": "Завоевание",
+		"description": "Надежно держится на изоленте и вере в Свет.",
 		"dmg": 1000,
 		"speed": 2.6,
 		"price": 300
@@ -249,6 +265,22 @@
 		"model3d": "/src/assets/img/weapons/bg/two-handed/swords/model3d/Armageddon-green.glb",
 		"objectFit": false,
 		"title": "Армагеддон из Другого Мира",
+		"description": "",
+		"dmg": 1000,
+		"speed": 2.6,
+		"price": 300
+	},
+
+	{
+		"id": "Sorrowbane",
+		"type": "epic",
+		"path": "",
+		"weaponType": "Двуручный Меч",
+		"label": "Эпическое",
+		"img": "/src/assets/img/weapons/bg/two-handed/swords/Sorrowbane.png",
+		"model3d": "/src/assets/img/weapons/bg/two-handed/swords/model3d/Sorrowbane.glb",
+		"objectFit": false,
+		"title": "Гибельная Тоска",
 		"description": "",
 		"dmg": 1000,
 		"speed": 2.6,
@@ -496,6 +528,38 @@
 	},
 
 	{
+		"id": "AnubisathsLifesurgedGreatblade",
+		"type": "epic",
+		"path": "",
+		"weaponType": "Двуручный Меч",
+		"label": "Эпическое",
+		"img": "/src/assets/img/weapons/bg/two-handed/swords/Anubisaths-Lifesurged-Greatblade.png",
+		"model3d": "/src/assets/img/weapons/bg/two-handed/swords/model3d/Anubisaths-Lifesurged-Greatblade.glb",
+		"objectFit": false,
+		"title": "Большой Животворный Меч Анубисата",
+		"description": "Выкован из пагубного хаоса и создан, чтобы поражать жертву в самое сердце. Его темный огонь так и манит души, в которых пылает всепоглощающая ярость.",
+		"dmg": 1000,
+		"speed": 2.6,
+		"price": 300
+	},
+
+	{
+		"id": "AnubisathsGoldenGreatblade",
+		"type": "epic",
+		"path": "",
+		"weaponType": "Двуручный Меч",
+		"label": "Эпическое",
+		"img": "/src/assets/img/weapons/bg/two-handed/swords/Anubisaths-Golden-Greatblade.png",
+		"model3d": "/src/assets/img/weapons/bg/two-handed/swords/model3d/Anubisaths-Golden-Greatblade.glb",
+		"objectFit": false,
+		"title": "Большой Золоченый Меч Анубисата",
+		"description": "Клинок отсчитывает время жизни, как песок в часах.",
+		"dmg": 1000,
+		"speed": 2.6,
+		"price": 300
+	},
+
+	{
 		"id": "GreatswordOfTheSindorei",
 		"type": "epic",
 		"path": "",
@@ -634,6 +698,150 @@
 		"objectFit": false,
 		"title": "Большой Меч Деспотичного Гладиатора (Элитный)",
 		"description": "Выкован из пагубного хаоса и создан, чтобы поражать жертву в самое сердце. Его темный огонь так и манит души, в которых пылает всепоглощающая ярость.",
+		"dmg": 1000,
+		"speed": 2.6,
+		"price": 300
+	},
+
+	{
+		"id": "CataclysmicGladiatorsGreatsword",
+		"type": "epic",
+		"path": "",
+		"weaponType": "Двуручный Меч",
+		"label": "Эпическое",
+		"img": "/src/assets/img/weapons/bg/two-handed/swords/Cataclysmic-Gladiators-Greatsword.png",
+		"model3d": "/src/assets/img/weapons/bg/two-handed/swords/model3d/Cataclysmic-Gladiators-Greatsword.glb",
+		"objectFit": false,
+		"title": "Большой Меч Гладиатора Катаклизма",
+		"description": "Выкован из пагубного хаоса и создан, чтобы поражать жертву в самое сердце. Его темный огонь так и манит души, в которых пылает всепоглощающая ярость.",
+		"dmg": 1000,
+		"speed": 2.6,
+		"price": 300
+	},
+
+	{
+		"id": "CataclysmicGladiatorsGreatswordElite",
+		"type": "epic",
+		"path": "",
+		"weaponType": "Двуручный Меч",
+		"label": "Эпическое",
+		"img": "/src/assets/img/weapons/bg/two-handed/swords/Cataclysmic-Gladiators-Greatsword-elite.png",
+		"model3d": "/src/assets/img/weapons/bg/two-handed/swords/model3d/Cataclysmic-Gladiators-Greatsword-elite.glb",
+		"objectFit": false,
+		"title": "Большой Меч Гладиатора Катаклизма (Элитный)",
+		"description": "Выкован из пагубного хаоса и создан, чтобы поражать жертву в самое сердце. Его темный огонь так и манит души, в которых пылает всепоглощающая ярость.",
+		"dmg": 1000,
+		"speed": 2.6,
+		"price": 300
+	},
+
+	{
+		"id": "GreatswordOfTheInferno",
+		"type": "epic",
+		"path": "",
+		"weaponType": "Двуручный Меч",
+		"label": "Эпическое",
+		"img": "/src/assets/img/weapons/bg/two-handed/swords/Greatsword-of-the-Inferno.png",
+		"model3d": "/src/assets/img/weapons/bg/two-handed/swords/model3d/Greatsword-of-the-Inferno.glb",
+		"objectFit": false,
+		"title": "Большой Меч Преисподней",
+		"description": "Выкован из пагубного хаоса и создан, чтобы поражать жертву в самое сердце. Его темный огонь так и манит души, в которых пылает всепоглощающая ярость.",
+		"dmg": 1000,
+		"speed": 2.6,
+		"price": 300
+	},
+
+	{
+		"id": "VororGleamingBladeOfTheStalwartRaidFinder",
+		"type": "epic",
+		"path": "",
+		"weaponType": "Двуручный Меч",
+		"label": "Эпическое",
+		"img": "/src/assets/img/weapons/bg/two-handed/swords/Voror-Gleaming-Blade-of-the-Stalwart-raid-finder.png",
+		"model3d": "/src/assets/img/weapons/bg/two-handed/swords/model3d/Voror-Gleaming-Blade-of-the-Stalwart-raid-finder.glb",
+		"objectFit": false,
+		"title": "Ворор, Мерцающий Клинок Доблести (Поиск Рейда)",
+		"description": "",
+		"dmg": 1000,
+		"speed": 2.6,
+		"price": 300
+	},
+
+	{
+		"id": "VororGleamingBladeOfTheStalwartNormal",
+		"type": "epic",
+		"path": "",
+		"weaponType": "Двуручный Меч",
+		"label": "Эпическое",
+		"img": "/src/assets/img/weapons/bg/two-handed/swords/Voror-Gleaming-Blade-of-the-Stalwart-normal.png",
+		"model3d": "/src/assets/img/weapons/bg/two-handed/swords/model3d/Voror-Gleaming-Blade-of-the-Stalwart-normal.glb",
+		"objectFit": false,
+		"title": "Ворор, Мерцающий Клинок Доблести",
+		"description": "",
+		"dmg": 1000,
+		"speed": 2.6,
+		"price": 300
+	},
+
+	{
+		"id": "VororGleamingBladeOfTheStalwartHeroic",
+		"type": "epic",
+		"path": "",
+		"weaponType": "Двуручный Меч",
+		"label": "Эпическое",
+		"img": "/src/assets/img/weapons/bg/two-handed/swords/Voror-Gleaming-Blade-of-the-Stalwart-heroic.png",
+		"model3d": "/src/assets/img/weapons/bg/two-handed/swords/model3d/Voror-Gleaming-Blade-of-the-Stalwart-heroic.glb",
+		"objectFit": false,
+		"title": "Ворор, Мерцающий Клинок Доблести (Героический)",
+		"description": "",
+		"dmg": 1000,
+		"speed": 2.6,
+		"price": 300
+	},
+
+	{
+		"id": "VororGleamingBladeOfTheStalwartMythic",
+		"type": "epic",
+		"path": "",
+		"weaponType": "Двуручный Меч",
+		"label": "Эпическое",
+		"img": "/src/assets/img/weapons/bg/two-handed/swords/Voror-Gleaming-Blade-of-the-Stalwart-mythic.png",
+		"model3d": "/src/assets/img/weapons/bg/two-handed/swords/model3d/Voror-Gleaming-Blade-of-the-Stalwart-mythic.glb",
+		"objectFit": false,
+		"title": "Ворор, Мерцающий Клинок Доблести (Эпохальный)",
+		"description": "",
+		"dmg": 1000,
+		"speed": 2.6,
+		"price": 300
+	},
+
+	{
+		"id": "AdmiralTaylorsGreatsword",
+		"type": "epic",
+		"path": "",
+		"weaponType": "Двуручный Меч",
+		"label": "Эпическое",
+		"img": "/src/assets/img/weapons/bg/two-handed/swords/VAdmiral-Taylors-Greatsword.png",
+		"model3d": "/src/assets/img/weapons/bg/two-handed/swords/model3d/Admiral-Taylors-Greatsword.glb",
+		"objectFit": false,
+		"title": "Большой Меч Адмирала Тейлора",
+		"description": "Награда за пять лет выдающейся службы",
+		"dmg": 1000,
+		"speed": 2.6,
+		"price": 300
+	},
+
+	{
+		"id": "QuelDelarMightOfTheFaithful",
+		"type": "epic",
+		"path": "",
+		"weaponType": "Двуручный Меч",
+		"label": "Эпическое",
+		"img": "/src/assets/img/weapons/bg/two-handed/swords/QuelDelar-Might-of-the-Faithful.png",
+		"model3d": "/src/assets/img/weapons/bg/two-handed/swords/model3d/QuelDelar-Might-of-the-Faithful.glb",
+		"objectFit": false,
+		"title": "КельДелар, Могущество Верных",
+		"description": "Награда за пять лет выдающейся службы",
 		"dmg": 1000,
 		"speed": 2.6,
 		"price": 300

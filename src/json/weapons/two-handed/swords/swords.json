@@ -1,5 +1,27 @@
 [
 	{
+		"id": "MogroshToothpick",
+		"type": "weapons",
+		"path": "MogroshToothpick",
+		"img": "/src/assets/img/weapons/bg/two-handed/swords/Mogrosh-Toothpick.png",
+		"objectFit": false,
+		"title": "Могрошская Зубочистка",
+		"description": "Двуручный Меч, символ доблести и чести. Рассекает броню, режет плоть, сеет ужас. Каждый взмах, приговор. Никто не устоит перед его клинком.",
+		"price": 300
+	},
+
+	{
+		"id": "ShinBlade",
+		"type": "weapons",
+		"path": "ShinBlade",
+		"img": "/src/assets/img/weapons/bg/two-handed/swords/Shin-Blade.png",
+		"objectFit": false,
+		"title": "Берцовый Клинок",
+		"description": "Двуручный Меч, символ доблести и чести. Рассекает броню, режет плоть, сеет ужас. Каждый взмах, приговор. Никто не устоит перед его клинком.",
+		"price": 300
+	},
+
+	{
 		"id": "CrimsonGreatswordOfTheEbonBlade",
 		"type": "weapons",
 		"path": "CrimsonGreatswordOfTheEbonBlade",
@@ -121,17 +143,6 @@
 	},
 
 	{
-		"id": "ArmageddonBrown",
-		"type": "weapons",
-		"path": "ArmageddonBrown",
-		"img": "/src/assets/img/weapons/bg/two-handed/swords/Armageddon-brown.png",
-		"objectFit": false,
-		"title": "Армагеддон из Другого Мира",
-		"description": "Двуручный Меч, символ доблести и чести. Рассекает броню, режет плоть, сеет ужас. Каждый взмах, приговор. Никто не устоит перед его клинком.",
-		"price": 300
-	},
-
-	{
 		"id": "ArmageddonBronze",
 		"type": "weapons",
 		"path": "ArmageddonBronze",
@@ -143,12 +154,12 @@
 	},
 
 	{
-		"id": "ArmageddonBlue",
+		"id": "Conquest",
 		"type": "weapons",
-		"path": "ArmageddonBlue",
-		"img": "/src/assets/img/weapons/bg/two-handed/swords/Armageddon-blue.png",
+		"path": "Conquest",
+		"img": "/src/assets/img/weapons/bg/two-handed/swords/Conquest.png",
 		"objectFit": false,
-		"title": "Армагеддон из Другого Мира",
+		"title": "Завоевание",
 		"description": "Двуручный Меч, символ доблести и чести. Рассекает броню, режет плоть, сеет ужас. Каждый взмах, приговор. Никто не устоит перед его клинком.",
 		"price": 300
 	},
@@ -160,6 +171,17 @@
 		"img": "/src/assets/img/weapons/bg/two-handed/swords/Armageddon-green.png",
 		"objectFit": false,
 		"title": "Армагеддон из Другого Мира",
+		"description": "Двуручный Меч, символ доблести и чести. Рассекает броню, режет плоть, сеет ужас. Каждый взмах, приговор. Никто не устоит перед его клинком.",
+		"price": 300
+	},
+
+	{
+		"id": "Sorrowbane",
+		"type": "weapons",
+		"path": "Sorrowbane",
+		"img": "/src/assets/img/weapons/bg/two-handed/swords/Sorrowbane.png",
+		"objectFit": false,
+		"title": "Гибельная Тоска",
 		"description": "Двуручный Меч, символ доблести и чести. Рассекает броню, режет плоть, сеет ужас. Каждый взмах, приговор. Никто не устоит перед его клинком.",
 		"price": 300
 	},
@@ -330,6 +352,28 @@
 	},
 
 	{
+		"id": "AnubisathsLifesurgedGreatblade",
+		"type": "weapons",
+		"path": "AnubisathsLifesurgedGreatblade",
+		"img": "/src/assets/img/weapons/bg/two-handed/swords/Anubisaths-Lifesurged-Greatblade.png",
+		"objectFit": false,
+		"title": "Большой Животворный Меч Анубисата",
+		"description": "Двуручный Меч, символ доблести и чести. Рассекает броню, режет плоть, сеет ужас. Каждый взмах, приговор. Никто не устоит перед его клинком.",
+		"price": 300
+	},
+
+	{
+		"id": "AnubisathsGoldenGreatblade",
+		"type": "weapons",
+		"path": "AnubisathsGoldenGreatblade",
+		"img": "/src/assets/img/weapons/bg/two-handed/swords/Anubisaths-Golden-Greatblade.png",
+		"objectFit": false,
+		"title": "Большой Золоченый Меч Анубисата",
+		"description": "Двуручный Меч, символ доблести и чести. Рассекает броню, режет плоть, сеет ужас. Каждый взмах, приговор. Никто не устоит перед его клинком.",
+		"price": 300
+	},
+
+	{
 		"id": "GreatswordOfTheSindorei",
 		"type": "weapons",
 		"path": "GreatswordOfTheSindorei",
@@ -424,6 +468,105 @@
 		"img": "/src/assets/img/weapons/bg/two-handed/swords/Tyrannical-Gladiators-Greatsword-elite.png",
 		"objectFit": false,
 		"title": "Большой Меч Деспотичного Гладиатора (Элитный)",
+		"description": "Двуручный Меч, символ доблести и чести. Рассекает броню, режет плоть, сеет ужас. Каждый взмах, приговор. Никто не устоит перед его клинком.",
+		"price": 300
+	},
+
+	{
+		"id": "CataclysmicGladiatorsGreatsword",
+		"type": "weapons",
+		"path": "CataclysmicGladiatorsGreatsword",
+		"img": "/src/assets/img/weapons/bg/two-handed/swords/Cataclysmic-Gladiators-Greatsword.png",
+		"objectFit": false,
+		"title": "Большой Меч Гладиатора Катаклизма",
+		"description": "Двуручный Меч, символ доблести и чести. Рассекает броню, режет плоть, сеет ужас. Каждый взмах, приговор. Никто не устоит перед его клинком.",
+		"price": 300
+	},
+
+	{
+		"id": "CataclysmicGladiatorsGreatswordElite",
+		"type": "weapons",
+		"path": "CataclysmicGladiatorsGreatswordElite",
+		"img": "/src/assets/img/weapons/bg/two-handed/swords/Cataclysmic-Gladiators-Greatsword-elite.png",
+		"objectFit": false,
+		"title": "Большой Меч Гладиатора Катаклизма (Элитный)",
+		"description": "Двуручный Меч, символ доблести и чести. Рассекает броню, режет плоть, сеет ужас. Каждый взмах, приговор. Никто не устоит перед его клинком.",
+		"price": 300
+	},
+
+	{
+		"id": "GreatswordOfTheInferno",
+		"type": "weapons",
+		"path": "GreatswordOfTheInferno",
+		"img": "/src/assets/img/weapons/bg/two-handed/swords/Greatsword-of-the-Inferno.png",
+		"objectFit": false,
+		"title": "Большой Меч Преисподней",
+		"description": "Двуручный Меч, символ доблести и чести. Рассекает броню, режет плоть, сеет ужас. Каждый взмах, приговор. Никто не устоит перед его клинком.",
+		"price": 300
+	},
+
+	{
+		"id": "VororGleamingBladeOfTheStalwartRaidFinder",
+		"type": "weapons",
+		"path": "VororGleamingBladeOfTheStalwartRaidFinder",
+		"img": "/src/assets/img/weapons/bg/two-handed/swords/Voror-Gleaming-Blade-of-the-Stalwart-raid-finder.png",
+		"objectFit": false,
+		"title": "Ворор, Мерцающий Клинок Доблести (Поиск Рейда)",
+		"description": "Двуручный Меч, символ доблести и чести. Рассекает броню, режет плоть, сеет ужас. Каждый взмах, приговор. Никто не устоит перед его клинком.",
+		"price": 300
+	},
+
+	{
+		"id": "VororGleamingBladeOfTheStalwartNormal",
+		"type": "weapons",
+		"path": "VororGleamingBladeOfTheStalwartNormal",
+		"img": "/src/assets/img/weapons/bg/two-handed/swords/Voror-Gleaming-Blade-of-the-Stalwart-normal.png",
+		"objectFit": false,
+		"title": "Ворор, Мерцающий Клинок Доблести",
+		"description": "Двуручный Меч, символ доблести и чести. Рассекает броню, режет плоть, сеет ужас. Каждый взмах, приговор. Никто не устоит перед его клинком.",
+		"price": 300
+	},
+
+	{
+		"id": "VororGleamingBladeOfTheStalwartHeroic",
+		"type": "weapons",
+		"path": "VororGleamingBladeOfTheStalwartHeroic",
+		"img": "/src/assets/img/weapons/bg/two-handed/swords/Voror-Gleaming-Blade-of-the-Stalwart-heroic.png",
+		"objectFit": false,
+		"title": "Ворор, Мерцающий Клинок Доблести (Героический)",
+		"description": "Двуручный Меч, символ доблести и чести. Рассекает броню, режет плоть, сеет ужас. Каждый взмах, приговор. Никто не устоит перед его клинком.",
+		"price": 300
+	},
+
+	{
+		"id": "VororGleamingBladeOfTheStalwartMythic",
+		"type": "weapons",
+		"path": "VororGleamingBladeOfTheStalwartMythic",
+		"img": "/src/assets/img/weapons/bg/two-handed/swords/Voror-Gleaming-Blade-of-the-Stalwart-mythic.png",
+		"objectFit": false,
+		"title": "Ворор, Мерцающий Клинок Доблести (Эпохальный)",
+		"description": "Двуручный Меч, символ доблести и чести. Рассекает броню, режет плоть, сеет ужас. Каждый взмах, приговор. Никто не устоит перед его клинком.",
+		"price": 300
+	},
+
+	{
+		"id": "AdmiralTaylorsGreatsword",
+		"type": "weapons",
+		"path": "AdmiralTaylorsGreatsword",
+		"img": "/src/assets/img/weapons/bg/two-handed/swords/Admiral-Taylors-Greatsword.png",
+		"objectFit": false,
+		"title": "Большой Меч Адмирала Тейлора",
+		"description": "Двуручный Меч, символ доблести и чести. Рассекает броню, режет плоть, сеет ужас. Каждый взмах, приговор. Никто не устоит перед его клинком.",
+		"price": 300
+	},
+
+	{
+		"id": "QuelDelarMightOfTheFaithful",
+		"type": "weapons",
+		"path": "QuelDelarMightOfTheFaithful",
+		"img": "/src/assets/img/weapons/bg/two-handed/swords/QuelDelar-Might-of-the-Faithful.png",
+		"objectFit": false,
+		"title": "КельДелар, Могущество Верных",
 		"description": "Двуручный Меч, символ доблести и чести. Рассекает броню, режет плоть, сеет ужас. Каждый взмах, приговор. Никто не устоит перед его клинком.",
 		"price": 300
 	}
