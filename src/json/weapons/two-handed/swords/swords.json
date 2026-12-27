@@ -352,6 +352,17 @@
 	},
 
 	{
+		"id": "AnubisathsSunscorchedGreatblade",
+		"type": "weapons",
+		"path": "AnubisathsSunscorchedGreatblade",
+		"img": "/src/assets/img/weapons/bg/two-handed/swords/Anubisaths-Sunscorched-Greatblade.png",
+		"objectFit": false,
+		"title": "Большой Опаленный Меч Анубисата",
+		"description": "Двуручный Меч, символ доблести и чести. Рассекает броню, режет плоть, сеет ужас. Каждый взмах, приговор. Никто не устоит перед его клинком.",
+		"price": 300
+	},
+
+	{
 		"id": "AnubisathsLifesurgedGreatblade",
 		"type": "weapons",
 		"path": "AnubisathsLifesurgedGreatblade",
@@ -567,6 +578,149 @@
 		"img": "/src/assets/img/weapons/bg/two-handed/swords/QuelDelar-Might-of-the-Faithful.png",
 		"objectFit": false,
 		"title": "КельДелар, Могущество Верных",
+		"description": "Двуручный Меч, символ доблести и чести. Рассекает броню, режет плоть, сеет ужас. Каждый взмах, приговор. Никто не устоит перед его клинком.",
+		"price": 300
+	},
+
+	{
+		"id": "ZoidsFirelitGreatswordNormal",
+		"type": "weapons",
+		"path": "ZoidsFirelitGreatswordNormal",
+		"img": "/src/assets/img/weapons/bg/two-handed/swords/Zoids-Firelit-Greatsword-normal.png",
+		"objectFit": false,
+		"title": "Большой Пламенеющий Меч Зоида",
+		"description": "Двуручный Меч, символ доблести и чести. Рассекает броню, режет плоть, сеет ужас. Каждый взмах, приговор. Никто не устоит перед его клинком.",
+		"price": 300
+	},
+
+	{
+		"id": "ZoidsFirelitGreatswordHeroic",
+		"type": "weapons",
+		"path": "ZoidsFirelitGreatswordHeroic",
+		"img": "/src/assets/img/weapons/bg/two-handed/swords/Zoids-Firelit-Greatsword-heroic.png",
+		"objectFit": false,
+		"title": "Большой Пламенеющий Меч Зоида (Героический)",
+		"description": "Двуручный Меч, символ доблести и чести. Рассекает броню, режет плоть, сеет ужас. Каждый взмах, приговор. Никто не устоит перед его клинком.",
+		"price": 300
+	},
+
+	{
+		"id": "ViciousGladiatorsGreatsword",
+		"type": "weapons",
+		"path": "ViciousGladiatorsGreatsword",
+		"img": "/src/assets/img/weapons/bg/two-handed/swords/Vicious-Gladiators-Greatsword.png",
+		"objectFit": false,
+		"title": "Большой Меч Яростного Гладиатора",
+		"description": "Двуручный Меч, символ доблести и чести. Рассекает броню, режет плоть, сеет ужас. Каждый взмах, приговор. Никто не устоит перед его клинком.",
+		"price": 300
+	},
+
+	{
+		"id": "ViciousGladiatorsGreatswordElite",
+		"type": "weapons",
+		"path": "ViciousGladiatorsGreatswordElite",
+		"img": "/src/assets/img/weapons/bg/two-handed/swords/Vicious-Gladiators-Greatsword-elite.png",
+		"objectFit": false,
+		"title": "Большой Меч Яростного Гладиатора (Элитный)",
+		"description": "Двуручный Меч, символ доблести и чести. Рассекает броню, режет плоть, сеет ужас. Каждый взмах, приговор. Никто не устоит перед его клинком.",
+		"price": 300
+	},
+
+	{
+		"id": "CalamitysEdgeNormal",
+		"type": "weapons",
+		"path": "CalamitysEdgeNormal",
+		"img": "/src/assets/img/weapons/bg/two-handed/swords/Calamitys-Edge-normal.png",
+		"objectFit": false,
+		"title": "Клинок Бедствия",
+		"description": "Двуручный Меч, символ доблести и чести. Рассекает броню, режет плоть, сеет ужас. Каждый взмах, приговор. Никто не устоит перед его клинком.",
+		"price": 300
+	},
+
+	{
+		"id": "CalamitysEdgeHeroic",
+		"type": "weapons",
+		"path": "CalamitysEdgeHeroic",
+		"img": "/src/assets/img/weapons/bg/two-handed/swords/Calamitys-Edge-heroic.png",
+		"objectFit": false,
+		"title": "Клинок Бедствия (Героический)",
+		"description": "Двуручный Меч, символ доблести и чести. Рассекает броню, режет плоть, сеет ужас. Каждый взмах, приговор. Никто не устоит перед его клинком.",
+		"price": 300
+	},
+
+	{
+		"id": "CalamitysEdgeMythic",
+		"type": "weapons",
+		"path": "CalamitysEdgeMythic",
+		"img": "/src/assets/img/weapons/bg/two-handed/swords/Calamitys-Edge-mythic.png",
+		"objectFit": false,
+		"title": "Клинок Бедствия (Эпохальный)",
+		"description": "Двуручный Меч, символ доблести и чести. Рассекает броню, режет плоть, сеет ужас. Каждый взмах, приговор. Никто не устоит перед его клинком.",
+		"price": 300
+	},
+
+	{
+		"id": "CatastrophesEdge",
+		"type": "weapons",
+		"path": "CatastrophesEdge",
+		"img": "/src/assets/img/weapons/bg/two-handed/swords/Catastrophes-Edge.png",
+		"objectFit": false,
+		"title": "Грань Катастрофы",
+		"description": "Двуручный Меч, символ доблести и чести. Рассекает броню, режет плоть, сеет ужас. Каждый взмах, приговор. Никто не устоит перед его клинком.",
+		"price": 300
+	},
+
+	{
+		"id": "WrathfulGladiatorsGreatsword",
+		"type": "weapons",
+		"path": "WrathfulGladiatorsGreatsword",
+		"img": "/src/assets/img/weapons/bg/two-handed/swords/Wrathful-Gladiators-Greatsword.png",
+		"objectFit": false,
+		"title": "Большой Меч Разгневанного Гладиатора",
+		"description": "Двуручный Меч, символ доблести и чести. Рассекает броню, режет плоть, сеет ужас. Каждый взмах, приговор. Никто не устоит перед его клинком.",
+		"price": 300
+	},
+
+	{
+		"id": "CitadelEnforcersClaymoreNormal",
+		"type": "weapons",
+		"path": "CitadelEnforcersClaymoreNormal",
+		"img": "/src/assets/img/weapons/bg/two-handed/swords/Citadel-Enforcers-Claymore-normal.png",
+		"objectFit": false,
+		"title": "Клеймор Охранника Цитадели",
+		"description": "Двуручный Меч, символ доблести и чести. Рассекает броню, режет плоть, сеет ужас. Каждый взмах, приговор. Никто не устоит перед его клинком.",
+		"price": 300
+	},
+
+	{
+		"id": "CitadelEnforcersClaymoreHeroic",
+		"type": "weapons",
+		"path": "CitadelEnforcersClaymoreHeroic",
+		"img": "/src/assets/img/weapons/bg/two-handed/swords/Citadel-Enforcers-Claymore-heroic.png",
+		"objectFit": false,
+		"title": "Клеймор Охранника Цитадели (Героический)",
+		"description": "Двуручный Меч, символ доблести и чести. Рассекает броню, режет плоть, сеет ужас. Каждый взмах, приговор. Никто не устоит перед его клинком.",
+		"price": 300
+	},
+
+	{
+		"id": "GlorenzelgHighBladeOfTheSilverHandNormal",
+		"type": "weapons",
+		"path": "GlorenzelgHighBladeOfTheSilverHandNormal",
+		"img": "/src/assets/img/weapons/bg/two-handed/swords/Glorenzelg-High-Blade-of-the-Silver-Hand-normal.png",
+		"objectFit": false,
+		"title": "Глоренцельг, Священный Клинок Серебряной Длани",
+		"description": "Двуручный Меч, символ доблести и чести. Рассекает броню, режет плоть, сеет ужас. Каждый взмах, приговор. Никто не устоит перед его клинком.",
+		"price": 300
+	},
+
+	{
+		"id": "GlorenzelgHighBladeOfTheSilverHandHeroic",
+		"type": "weapons",
+		"path": "GlorenzelgHighBladeOfTheSilverHandHeroic",
+		"img": "/src/assets/img/weapons/bg/two-handed/swords/Glorenzelg-High-Blade-of-the-Silver-Hand-heroic.png",
+		"objectFit": false,
+		"title": "Глоренцельг, Священный Клинок Серебряной Длани (Героический)",
 		"description": "Двуручный Меч, символ доблести и чести. Рассекает броню, режет плоть, сеет ужас. Каждый взмах, приговор. Никто не устоит перед его клинком.",
 		"price": 300
 	}
