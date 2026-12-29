@@ -572,6 +572,28 @@
 	},
 
 	{
+		"id": "ForgottenChampionsBlade",
+		"type": "weapons",
+		"path": "ForgottenChampionsBlade",
+		"img": "/src/assets/img/weapons/bg/two-handed/swords/Forgotten-Champions-Blade.png",
+		"objectFit": false,
+		"title": "Клинок Позабытого Воина",
+		"description": "Двуручный Меч, символ доблести и чести. Рассекает броню, режет плоть, сеет ужас. Каждый взмах, приговор. Никто не устоит перед его клинком.",
+		"price": 300
+	},
+
+	{
+		"id": "SharpenedObsidianEdgedBlade",
+		"type": "weapons",
+		"path": "SharpenedObsidianEdgedBlade",
+		"img": "/src/assets/img/weapons/bg/two-handed/swords/Sharpened-Obsidian-Edged-Blade.png",
+		"objectFit": false,
+		"title": "Клинок с Заостренным Обсидиановым Лезвием",
+		"description": "Двуручный Меч, символ доблести и чести. Рассекает броню, режет плоть, сеет ужас. Каждый взмах, приговор. Никто не устоит перед его клинком.",
+		"price": 300
+	},
+
+	{
 		"id": "QuelDelarMightOfTheFaithful",
 		"type": "weapons",
 		"path": "QuelDelarMightOfTheFaithful",
@@ -721,6 +743,94 @@
 		"img": "/src/assets/img/weapons/bg/two-handed/swords/Glorenzelg-High-Blade-of-the-Silver-Hand-heroic.png",
 		"objectFit": false,
 		"title": "Глоренцельг, Священный Клинок Серебряной Длани (Героический)",
+		"description": "Двуручный Меч, символ доблести и чести. Рассекает броню, режет плоть, сеет ужас. Каждый взмах, приговор. Никто не устоит перед его клинком.",
+		"price": 300
+	},
+
+	{
+		"id": "SpiritTouchedGreatBlade",
+		"type": "weapons",
+		"path": "SpiritTouchedGreatBlade",
+		"img": "/src/assets/img/weapons/bg/two-handed/swords/Spirit-Touched-Great-Blade.png",
+		"objectFit": false,
+		"title": "Большой Клинок Касания Духа",
+		"description": "Двуручный Меч, символ доблести и чести. Рассекает броню, режет плоть, сеет ужас. Каждый взмах, приговор. Никто не устоит перед его клинком.",
+		"price": 300
+	},
+
+	{
+		"id": "SoulTouchedGreatBlade",
+		"type": "weapons",
+		"path": "SoulTouchedGreatBlade",
+		"img": "/src/assets/img/weapons/bg/two-handed/swords/Soul-Touched-Great-Blade.png",
+		"objectFit": false,
+		"title": "Большой Кинок Касания Души",
+		"description": "Двуручный Меч, символ доблести и чести. Рассекает броню, режет плоть, сеет ужас. Каждый взмах, приговор. Никто не устоит перед его клинком.",
+		"price": 300
+	},
+
+	{
+		"id": "SoulweaveGreatBlade",
+		"type": "weapons",
+		"path": "SoulweaveGreatBlade",
+		"img": "/src/assets/img/weapons/bg/two-handed/swords/Soulweave-Great-Blade.png",
+		"objectFit": false,
+		"title": "Большой Клинок Сотканных Душ",
+		"description": "Двуручный Меч, символ доблести и чести. Рассекает броню, режет плоть, сеет ужас. Каждый взмах, приговор. Никто не устоит перед его клинком.",
+		"price": 300
+	},
+
+	{
+		"id": "PrimalGladiatorsGreatswordHorde",
+		"type": "weapons",
+		"path": "PrimalGladiatorsGreatswordHorde",
+		"img": "/src/assets/img/weapons/bg/two-handed/swords/Primal-Gladiators-Greatsword-horde.png",
+		"objectFit": false,
+		"title": "Большой Меч Необузданного Гладиатора (Орда)",
+		"description": "Двуручный Меч, символ доблести и чести. Рассекает броню, режет плоть, сеет ужас. Каждый взмах, приговор. Никто не устоит перед его клинком.",
+		"price": 300
+	},
+
+	{
+		"id": "PrimalGladiatorsGreatswordAlliance",
+		"type": "weapons",
+		"path": "PrimalGladiatorsGreatswordAlliance",
+		"img": "/src/assets/img/weapons/bg/two-handed/swords/Primal-Gladiators-Greatsword-alliance.png",
+		"objectFit": false,
+		"title": "Большой Меч Необузданного Гладиатора (Альянс)",
+		"description": "Двуручный Меч, символ доблести и чести. Рассекает броню, режет плоть, сеет ужас. Каждый взмах, приговор. Никто не устоит перед его клинком.",
+		"price": 300
+	},
+
+	{
+		"id": "PrimalGladiatorsGreatswordElite",
+		"type": "weapons",
+		"path": "PrimalGladiatorsGreatswordElite",
+		"img": "/src/assets/img/weapons/bg/two-handed/swords/Primal-Gladiators-Greatsword-elite.png",
+		"objectFit": false,
+		"title": "Большой Меч Необузданного Гладиатора (Элитный)",
+		"description": "Двуручный Меч, символ доблести и чести. Рассекает броню, режет плоть, сеет ужас. Каждый взмах, приговор. Никто не устоит перед его клинком.",
+		"price": 300
+	},
+
+	{
+		"id": "TwinbladeOfThePhoenix",
+		"type": "weapons",
+		"path": "TwinbladeOfThePhoenix",
+		"img": "/src/assets/img/weapons/bg/two-handed/swords/Twinblade-of-the-Phoenix.png",
+		"objectFit": false,
+		"title": "Двойной Клинок Феникса",
+		"description": "Двуручный Меч, символ доблести и чести. Рассекает броню, режет плоть, сеет ужас. Каждый взмах, приговор. Никто не устоит перед его клинком.",
+		"price": 300
+	},
+
+	{
+		"id": "EdgeOfAgony",
+		"type": "weapons",
+		"path": "EdgeOfAgony",
+		"img": "/src/assets/img/weapons/bg/two-handed/swords/Edge-of-Agony.png",
+		"objectFit": false,
+		"title": "Лезвие Агонии",
 		"description": "Двуручный Меч, символ доблести и чести. Рассекает броню, режет плоть, сеет ужас. Каждый взмах, приговор. Никто не устоит перед его клинком.",
 		"price": 300
 	}
