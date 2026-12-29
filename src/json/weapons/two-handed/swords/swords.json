@@ -407,6 +407,39 @@
 	},
 
 	{
+		"id": "PhaseLostGreatsword",
+		"type": "weapons",
+		"path": "PhaseLostGreatsword",
+		"img": "/src/assets/img/weapons/bg/two-handed/swords/Phase-Lost-Greatsword.png",
+		"objectFit": false,
+		"title": "Межфазовый Большой Меч",
+		"description": "Двуручный Меч, символ доблести и чести. Рассекает броню, режет плоть, сеет ужас. Каждый взмах, приговор. Никто не устоит перед его клинком.",
+		"price": 300
+	},
+
+	{
+		"id": "PhaseLostZweihander",
+		"type": "weapons",
+		"path": "PhaseLostZweihander",
+		"img": "/src/assets/img/weapons/bg/two-handed/swords/Phase-Lost-Zweihander.png",
+		"objectFit": false,
+		"title": "Межфазовый Цвайхандер",
+		"description": "Двуручный Меч, символ доблести и чести. Рассекает броню, режет плоть, сеет ужас. Каждый взмах, приговор. Никто не устоит перед его клинком.",
+		"price": 300
+	},
+
+	{
+		"id": "FluorescentSplitblade",
+		"type": "weapons",
+		"path": "FluorescentSplitblade",
+		"img": "/src/assets/img/weapons/bg/two-handed/swords/Fluorescent-Splitblade.png",
+		"objectFit": false,
+		"title": "Светящийся Раздвоенный Клинок",
+		"description": "Двуручный Меч, символ доблести и чести. Рассекает броню, режет плоть, сеет ужас. Каждый взмах, приговор. Никто не устоит перед его клинком.",
+		"price": 300
+	},
+
+	{
 		"id": "StarshatterRaidFinder",
 		"type": "weapons",
 		"path": "StarshatterRaidFinder",
@@ -831,6 +864,204 @@
 		"img": "/src/assets/img/weapons/bg/two-handed/swords/Edge-of-Agony.png",
 		"objectFit": false,
 		"title": "Лезвие Агонии",
+		"description": "Двуручный Меч, символ доблести и чести. Рассекает броню, режет плоть, сеет ужас. Каждый взмах, приговор. Никто не устоит перед его клинком.",
+		"price": 300
+	},
+
+	{
+		"id": "LostFrostwolfsStand",
+		"type": "weapons",
+		"path": "LostFrostwolfsStand",
+		"img": "/src/assets/img/weapons/bg/two-handed/swords/Lost-Frostwolfs-Stand.png",
+		"objectFit": false,
+		"title": "Потерянный Оплот Клана Северного Волка",
+		"description": "Двуручный Меч, символ доблести и чести. Рассекает броню, режет плоть, сеет ужас. Каждый взмах, приговор. Никто не устоит перед его клинком.",
+		"price": 300
+	},
+
+	{
+		"id": "KagrazsBurningBladeNormal",
+		"type": "weapons",
+		"path": "KagrazsBurningBladeNormal",
+		"img": "/src/assets/img/weapons/bg/two-handed/swords/Kagrazs-Burning-Blade-normal.png",
+		"objectFit": false,
+		"title": "Пылающий Клинок Каграз",
+		"description": "Двуручный Меч, символ доблести и чести. Рассекает броню, режет плоть, сеет ужас. Каждый взмах, приговор. Никто не устоит перед его клинком.",
+		"price": 300
+	},
+
+	{
+		"id": "KagrazsBurningBladeHeroic",
+		"type": "weapons",
+		"path": "KagrazsBurningBladeHeroic",
+		"img": "/src/assets/img/weapons/bg/two-handed/swords/Kagrazs-Burning-Blade-heroic.png",
+		"objectFit": false,
+		"title": "Пылающий Клинок Каграз (Героический)",
+		"description": "Двуручный Меч, символ доблести и чести. Рассекает броню, режет плоть, сеет ужас. Каждый взмах, приговор. Никто не устоит перед его клинком.",
+		"price": 300
+	},
+
+	{
+		"id": "KagrazsBurningBladeMythic",
+		"type": "weapons",
+		"path": "KagrazsBurningBladeMythic",
+		"img": "/src/assets/img/weapons/bg/two-handed/swords/Kagrazs-Burning-Blade-mythic.png",
+		"objectFit": false,
+		"title": "Пылающий Клинок Каграз (Эпохальный)",
+		"description": "Двуручный Меч, символ доблести и чести. Рассекает броню, режет плоть, сеет ужас. Каждый взмах, приговор. Никто не устоит перед его клинком.",
+		"price": 300
+	},
+
+	{
+		"id": "DawnbreakerRaidFinder",
+		"type": "weapons",
+		"path": "DawnbreakerRaidFinder",
+		"img": "/src/assets/img/weapons/bg/two-handed/swords/Dawnbreaker-raid-finder.png",
+		"objectFit": false,
+		"title": "Сияющий Рассвет (Поиск Рейда)",
+		"description": "Двуручный Меч, символ доблести и чести. Рассекает броню, режет плоть, сеет ужас. Каждый взмах, приговор. Никто не устоит перед его клинком.",
+		"price": 300
+	},
+
+	{
+		"id": "DawnbreakerNormal",
+		"type": "weapons",
+		"path": "DawnbreakerNormal",
+		"img": "/src/assets/img/weapons/bg/two-handed/swords/Dawnbreaker-normal.png",
+		"objectFit": false,
+		"title": "Сияющий Рассвет",
+		"description": "Двуручный Меч, символ доблести и чести. Рассекает броню, режет плоть, сеет ужас. Каждый взмах, приговор. Никто не устоит перед его клинком.",
+		"price": 300
+	},
+
+	{
+		"id": "DawnbreakerHeroic",
+		"type": "weapons",
+		"path": "DawnbreakerHeroic",
+		"img": "/src/assets/img/weapons/bg/two-handed/swords/Dawnbreaker-heroic.png",
+		"objectFit": false,
+		"title": "Сияющий Рассвет (Героический)",
+		"description": "Двуручный Меч, символ доблести и чести. Рассекает броню, режет плоть, сеет ужас. Каждый взмах, приговор. Никто не устоит перед его клинком.",
+		"price": 300
+	},
+
+	{
+		"id": "DawnbreakerMythic",
+		"type": "weapons",
+		"path": "DawnbreakerMythic",
+		"img": "/src/assets/img/weapons/bg/two-handed/swords/Dawnbreaker-mythic.png",
+		"objectFit": false,
+		"title": "Сияющий Рассвет (Эпохальный)",
+		"description": "Двуручный Меч, символ доблести и чести. Рассекает броню, режет плоть, сеет ужас. Каждый взмах, приговор. Никто не устоит перед его клинком.",
+		"price": 300
+	},
+
+	{
+		"id": "GladiatorsBatteredGreatsword",
+		"type": "weapons",
+		"path": "GladiatorsBatteredGreatsword",
+		"img": "/src/assets/img/weapons/bg/two-handed/swords/Gladiators-Battered-Greatsword.png",
+		"objectFit": false,
+		"title": "Видавший Виды Большой Меч Гладиатора",
+		"description": "Двуручный Меч, символ доблести и чести. Рассекает броню, режет плоть, сеет ужас. Каждый взмах, приговор. Никто не устоит перед его клинком.",
+		"price": 300
+	},
+
+	{
+		"id": "GladiatorsRaggedGreatsword",
+		"type": "weapons",
+		"path": "GladiatorsRaggedGreatsword",
+		"img": "/src/assets/img/weapons/bg/two-handed/swords/Gladiators-Ragged-Greatsword.png",
+		"objectFit": false,
+		"title": "Обколотый Большой Меч Гладиатора",
+		"description": "Двуручный Меч, символ доблести и чести. Рассекает броню, режет плоть, сеет ужас. Каждый взмах, приговор. Никто не устоит перед его клинком.",
+		"price": 300
+	},
+
+	{
+		"id": "JinrohkTheGreatApocalypse",
+		"type": "weapons",
+		"path": "JinrohkTheGreatApocalypse",
+		"img": "/src/assets/img/weapons/bg/two-handed/swords/Jinrohk-the-Great-Apocalypse.png",
+		"objectFit": false,
+		"title": "Джинрок, Великий Апокалипсис",
+		"description": "Двуручный Меч, символ доблести и чести. Рассекает броню, режет плоть, сеет ужас. Каждый взмах, приговор. Никто не устоит перед его клинком.",
+		"price": 300
+	},
+
+	{
+		"id": "ZinrokhDestroyerOfWorlds",
+		"type": "weapons",
+		"path": "ZinrokhDestroyerOfWorlds",
+		"img": "/src/assets/img/weapons/bg/two-handed/swords/Zinrokh-Destroyer-of-Worlds.png",
+		"objectFit": false,
+		"title": "Зинрок, Разрушитель Миров",
+		"description": "Двуручный Меч, символ доблести и чести. Рассекает броню, режет плоть, сеет ужас. Каждый взмах, приговор. Никто не устоит перед его клинком.",
+		"price": 300
+	},
+
+	{
+		"id": "HolyGoldenGreatsword",
+		"type": "weapons",
+		"path": "HolyGoldenGreatsword",
+		"img": "/src/assets/img/weapons/bg/two-handed/swords/Holy-Golden-Greatsword.png",
+		"objectFit": false,
+		"title": "Священный Большой Меч из Золота",
+		"description": "Двуручный Меч, символ доблести и чести. Рассекает броню, режет плоть, сеет ужас. Каждый взмах, приговор. Никто не устоит перед его клинком.",
+		"price": 300
+	},
+
+	{
+		"id": "HolyHologemGreatsword",
+		"type": "weapons",
+		"path": "HolyHologemGreatsword",
+		"img": "/src/assets/img/weapons/bg/two-handed/swords/Holy-Hologem-Greatsword.png",
+		"objectFit": false,
+		"title": "Священный Большой Меч с Голографитом",
+		"description": "Двуручный Меч, символ доблести и чести. Рассекает броню, режет плоть, сеет ужас. Каждый взмах, приговор. Никто не устоит перед его клинком.",
+		"price": 300
+	},
+
+	{
+		"id": "CorruptedAshbringer",
+		"type": "weapons",
+		"path": "CorruptedAshbringer",
+		"img": "/src/assets/img/weapons/bg/two-handed/swords/Corrupted-Ashbringer.png",
+		"objectFit": false,
+		"title": "Оскверненный Испепелитель",
+		"description": "Двуручный Меч, символ доблести и чести. Рассекает броню, режет плоть, сеет ужас. Каждый взмах, приговор. Никто не устоит перед его клинком.",
+		"price": 300
+	},
+
+	{
+		"id": "LionheartChampion",
+		"type": "weapons",
+		"path": "LionheartChampion",
+		"img": "/src/assets/img/weapons/bg/two-handed/swords/Lionheart-Champion.png",
+		"objectFit": false,
+		"title": "Защитник Львиного Сердца",
+		"description": "Двуручный Меч, символ доблести и чести. Рассекает броню, режет плоть, сеет ужас. Каждый взмах, приговор. Никто не устоит перед его клинком.",
+		"price": 300
+	},
+
+	{
+		"id": "LustrousDaybreakGreatsword",
+		"type": "weapons",
+		"path": "LustrousDaybreakGreatsword",
+		"img": "/src/assets/img/weapons/bg/two-handed/swords/Lustrous-Daybreak-Greatsword.png",
+		"objectFit": false,
+		"title": "Лучезарный Большой Меч Рассвета",
+		"description": "Двуручный Меч, символ доблести и чести. Рассекает броню, режет плоть, сеет ужас. Каждый взмах, приговор. Никто не устоит перед его клинком.",
+		"price": 300
+	},
+
+	{
+		"id": "LustrousEventideGreatsword",
+		"type": "weapons",
+		"path": "LustrousEventideGreatsword",
+		"img": "/src/assets/img/weapons/bg/two-handed/swords/Lustrous-Eventide-Greatsword.png",
+		"objectFit": false,
+		"title": "Лучезарный Большой Меч Заката",
 		"description": "Двуручный Меч, символ доблести и чести. Рассекает броню, режет плоть, сеет ужас. Каждый взмах, приговор. Никто не устоит перед его клинком.",
 		"price": 300
 	}
