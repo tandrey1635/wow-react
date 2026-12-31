@@ -1565,5 +1565,133 @@
 		"dmg": 1000,
 		"speed": 2.6,
 		"price": 300
+	},
+
+	{
+		"id": "ManaforgeRaidersGammaGreatsword",
+		"type": "epic",
+		"path": "",
+		"weaponType": "Двуручный Меч",
+		"label": "Эпическое",
+		"img": "/src/assets/img/weapons/bg/two-handed/swords/Manaforge-Raiders-Gamma-Greatsword.png",
+		"model3d": "/src/assets/img/weapons/bg/two-handed/swords/model3d/Manaforge-Raiders-Gamma-Greatsword.glb",
+		"objectFit": false,
+		"title": "Большой Гамма Меч Крушителя Манагорнов",
+		"description": "",
+		"dmg": 1000,
+		"speed": 2.6,
+		"price": 300
+	},
+
+	{
+		"id": "ManaforgeRaidersDevouringGreatsword",
+		"type": "epic",
+		"path": "",
+		"weaponType": "Двуручный Меч",
+		"label": "Эпическое",
+		"img": "/src/assets/img/weapons/bg/two-handed/swords/Manaforge-Raiders-Devouring-Greatsword.png",
+		"model3d": "/src/assets/img/weapons/bg/two-handed/swords/model3d/Manaforge-Raiders-Devouring-Greatsword.glb",
+		"objectFit": false,
+		"title": "Всепожирающий Большой Меч Крушителя Манагорнов",
+		"description": "",
+		"dmg": 1000,
+		"speed": 2.6,
+		"price": 300
+	},
+
+	{
+		"id": "AstralGladiatorsGreatsword",
+		"type": "epic",
+		"path": "",
+		"weaponType": "Двуручный Меч",
+		"label": "Эпическое",
+		"img": "/src/assets/img/weapons/bg/two-handed/swords/Astral-Gladiators-Greatsword.png",
+		"model3d": "/src/assets/img/weapons/bg/two-handed/swords/model3d/Astral-Gladiators-Greatsword.glb",
+		"objectFit": false,
+		"title": "Двуручный Меч Астрального Гладиатора",
+		"description": "",
+		"dmg": 1000,
+		"speed": 2.6,
+		"price": 300
+	},
+
+	{
+		"id": "ManaforgeRaidersUmbralGreatsword",
+		"type": "epic",
+		"path": "",
+		"weaponType": "Двуручный Меч",
+		"label": "Эпическое",
+		"img": "/src/assets/img/weapons/bg/two-handed/swords/Manaforge-Raiders-Umbral-Greatsword.png",
+		"model3d": "/src/assets/img/weapons/bg/two-handed/swords/model3d/Manaforge-Raiders-Umbral-Greatsword.glb",
+		"objectFit": false,
+		"title": "Теневой Большой Меч Крушителя Манагорнов",
+		"description": "",
+		"dmg": 1000,
+		"speed": 2.6,
+		"price": 300
+	},
+
+	{
+		"id": "PhotonSabrePrime",
+		"type": "epic",
+		"path": "",
+		"weaponType": "Двуручный Меч",
+		"label": "Эпическое",
+		"img": "/src/assets/img/weapons/bg/two-handed/swords/Photon-Sabre-Prime.png",
+		"model3d": "/src/assets/img/weapons/bg/two-handed/swords/model3d/Photon-Sabre-Prime.glb",
+		"objectFit": false,
+		"title": "Фотонная Элитная Сабля",
+		"description": "",
+		"dmg": 1000,
+		"speed": 2.6,
+		"price": 300
+	},
+
+	{
+		"id": "LostCeruleanEdge",
+		"type": "epic",
+		"path": "",
+		"weaponType": "Двуручный Меч",
+		"label": "Эпическое",
+		"img": "/src/assets/img/weapons/bg/two-handed/swords/Lost-Cerulean-Edge.png",
+		"model3d": "/src/assets/img/weapons/bg/two-handed/swords/model3d/Lost-Cerulean-Edge.glb",
+		"objectFit": false,
+		"title": "Утерянное Небесно Голубое Лезвие",
+		"description": "",
+		"dmg": 1000,
+		"speed": 2.6,
+		"price": 300
+	},
+
+	{
+		"id": "Taeshalach",
+		"type": "epic",
+		"path": "",
+		"weaponType": "Двуручный Меч",
+		"label": "Эпическое",
+		"img": "/src/assets/img/weapons/bg/two-handed/swords/Taeshalach.png",
+		"model3d": "/src/assets/img/weapons/bg/two-handed/swords/model3d/Taeshalach.glb",
+		"objectFit": false,
+		"title": "Тайшалак",
+		"description": "",
+		"dmg": 1000,
+		"speed": 2.6,
+		"price": 300
+	},
+
+	{
+		"id": "FelscornedShalamayne",
+		"type": "epic",
+		"path": "",
+		"weaponType": "Двуручный Меч",
+		"label": "Эпическое",
+		"img": "/src/assets/img/weapons/bg/two-handed/swords/Felscorned-Shalamayne.png",
+		"model3d": "/src/assets/img/weapons/bg/two-handed/swords/model3d/Felscorned-Shalamayne.glb",
+		"objectFit": false,
+		"title": "Отвергнутый Скверной Шалламейн",
+		"description": "",
+		"dmg": 1000,
+		"speed": 2.6,
+		"price": 300
 	}
 ]

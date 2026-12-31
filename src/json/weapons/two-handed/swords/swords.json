@@ -1064,5 +1064,93 @@
 		"title": "Лучезарный Большой Меч Заката",
 		"description": "Двуручный Меч, символ доблести и чести. Рассекает броню, режет плоть, сеет ужас. Каждый взмах, приговор. Никто не устоит перед его клинком.",
 		"price": 300
+	},
+
+	{
+		"id": "ManaforgeRaidersGammaGreatsword",
+		"type": "weapons",
+		"path": "ManaforgeRaidersGammaGreatsword",
+		"img": "/src/assets/img/weapons/bg/two-handed/swords/Manaforge-Raiders-Gamma-Greatsword.png",
+		"objectFit": false,
+		"title": "Большой Гамма Меч Крушителя Манагорнов",
+		"description": "Двуручный Меч, символ доблести и чести. Рассекает броню, режет плоть, сеет ужас. Каждый взмах, приговор. Никто не устоит перед его клинком.",
+		"price": 300
+	},
+
+	{
+		"id": "ManaforgeRaidersDevouringGreatsword",
+		"type": "weapons",
+		"path": "ManaforgeRaidersDevouringGreatsword",
+		"img": "/src/assets/img/weapons/bg/two-handed/swords/Manaforge-Raiders-Devouring-Greatsword.png",
+		"objectFit": false,
+		"title": "Всепожирающий Большой Меч Крушителя Манагорнов",
+		"description": "Двуручный Меч, символ доблести и чести. Рассекает броню, режет плоть, сеет ужас. Каждый взмах, приговор. Никто не устоит перед его клинком.",
+		"price": 300
+	},
+
+	{
+		"id": "AstralGladiatorsGreatsword",
+		"type": "weapons",
+		"path": "AstralGladiatorsGreatsword",
+		"img": "/src/assets/img/weapons/bg/two-handed/swords/Astral-Gladiators-Greatsword.png",
+		"objectFit": false,
+		"title": "Двуручный Меч Астрального Гладиатора",
+		"description": "Двуручный Меч, символ доблести и чести. Рассекает броню, режет плоть, сеет ужас. Каждый взмах, приговор. Никто не устоит перед его клинком.",
+		"price": 300
+	},
+
+	{
+		"id": "ManaforgeRaidersUmbralGreatsword",
+		"type": "weapons",
+		"path": "ManaforgeRaidersUmbralGreatsword",
+		"img": "/src/assets/img/weapons/bg/two-handed/swords/Manaforge-Raiders-Umbral-Greatsword.png",
+		"objectFit": false,
+		"title": "Теневой Большой Меч Крушителя Манагорнов",
+		"description": "Двуручный Меч, символ доблести и чести. Рассекает броню, режет плоть, сеет ужас. Каждый взмах, приговор. Никто не устоит перед его клинком.",
+		"price": 300
+	},
+
+	{
+		"id": "PhotonSabrePrime",
+		"type": "weapons",
+		"path": "PhotonSabrePrime",
+		"img": "/src/assets/img/weapons/bg/two-handed/swords/Photon-Sabre-Prime.png",
+		"objectFit": false,
+		"title": "Фотонная Элитная Сабля",
+		"description": "Двуручный Меч, символ доблести и чести. Рассекает броню, режет плоть, сеет ужас. Каждый взмах, приговор. Никто не устоит перед его клинком.",
+		"price": 300
+	},
+
+	{
+		"id": "LostCeruleanEdge",
+		"type": "weapons",
+		"path": "LostCeruleanEdge",
+		"img": "/src/assets/img/weapons/bg/two-handed/swords/Lost-Cerulean-Edge.png",
+		"objectFit": false,
+		"title": "Утерянное Небесно Голубое Лезвие",
+		"description": "Двуручный Меч, символ доблести и чести. Рассекает броню, режет плоть, сеет ужас. Каждый взмах, приговор. Никто не устоит перед его клинком.",
+		"price": 300
+	},
+
+	{
+		"id": "Taeshalach",
+		"type": "weapons",
+		"path": "Taeshalach",
+		"img": "/src/assets/img/weapons/bg/two-handed/swords/Taeshalach.png",
+		"objectFit": false,
+		"title": "Тайшалак",
+		"description": "Двуручный Меч, символ доблести и чести. Рассекает броню, режет плоть, сеет ужас. Каждый взмах, приговор. Никто не устоит перед его клинком.",
+		"price": 300
+	},
+
+	{
+		"id": "FelscornedShalamayne",
+		"type": "weapons",
+		"path": "FelscornedShalamayne",
+		"img": "/src/assets/img/weapons/bg/two-handed/swords/Felscorned-Shalamayne.png",
+		"objectFit": false,
+		"title": "Отвергнутый Скверной Шалламейн",
+		"description": "Двуручный Меч, символ доблести и чести. Рассекает броню, режет плоть, сеет ужас. Каждый взмах, приговор. Никто не устоит перед его клинком.",
+		"price": 300
 	}
 ]
