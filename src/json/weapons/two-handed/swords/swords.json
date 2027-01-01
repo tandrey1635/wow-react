@@ -1152,5 +1152,104 @@
 		"title": "Отвергнутый Скверной Шалламейн",
 		"description": "Двуручный Меч, символ доблести и чести. Рассекает броню, режет плоть, сеет ужас. Каждый взмах, приговор. Никто не устоит перед его клинком.",
 		"price": 300
+	},
+
+	{
+		"id": "WarmongeringGladiatorsGreatswordHorde",
+		"type": "weapons",
+		"path": "WarmongeringGladiatorsGreatswordHorde",
+		"img": "/src/assets/img/weapons/bg/two-handed/swords/Warmongering-Gladiators-Greatsword-horde.png",
+		"objectFit": false,
+		"title": "Большой Меч Воинственного Гладиатора (Орда)",
+		"description": "Двуручный Меч, символ доблести и чести. Рассекает броню, режет плоть, сеет ужас. Каждый взмах, приговор. Никто не устоит перед его клинком.",
+		"price": 300
+	},
+
+	{
+		"id": "WarmongeringGladiatorsGreatswordAlliance",
+		"type": "weapons",
+		"path": "WarmongeringGladiatorsGreatswordAlliance",
+		"img": "/src/assets/img/weapons/bg/two-handed/swords/Warmongering-Gladiators-Greatsword-alliance.png",
+		"objectFit": false,
+		"title": "Большой Меч Воинственного Гладиатора (Альянс)",
+		"description": "Двуручный Меч, символ доблести и чести. Рассекает броню, режет плоть, сеет ужас. Каждый взмах, приговор. Никто не устоит перед его клинком.",
+		"price": 300
+	},
+
+	{
+		"id": "WarmongeringGladiatorsGreatswordElite",
+		"type": "weapons",
+		"path": "WarmongeringGladiatorsGreatswordElite",
+		"img": "/src/assets/img/weapons/bg/two-handed/swords/Warmongering-Gladiators-Greatsword-elite.png",
+		"objectFit": false,
+		"title": "Большой Меч Воинственного Гладиатора (Элитный)",
+		"description": "Двуручный Меч, символ доблести и чести. Рассекает броню, режет плоть, сеет ужас. Каждый взмах, приговор. Никто не устоит перед его клинком.",
+		"price": 300
+	},
+
+	{
+		"id": "Demonshear",
+		"type": "weapons",
+		"path": "Demonshear",
+		"img": "/src/assets/img/weapons/bg/two-handed/swords/Demonshear.png",
+		"objectFit": false,
+		"title": "Демонические Ножницы",
+		"description": "Двуручный Меч, символ доблести и чести. Рассекает броню, режет плоть, сеет ужас. Каждый взмах, приговор. Никто не устоит перед его клинком.",
+		"price": 300
+	},
+
+	{
+		"id": "Demonslayer",
+		"type": "weapons",
+		"path": "Demonslayer",
+		"img": "/src/assets/img/weapons/bg/two-handed/swords/Demonslayer.png",
+		"objectFit": false,
+		"title": "Демонобоец",
+		"description": "Двуручный Меч, символ доблести и чести. Рассекает броню, режет плоть, сеет ужас. Каждый взмах, приговор. Никто не устоит перед его клинком.",
+		"price": 300
+	},
+
+	{
+		"id": "LargeRenaissanceKatana",
+		"type": "weapons",
+		"path": "LargeRenaissanceKatana",
+		"img": "/src/assets/img/weapons/bg/two-handed/swords/Large-Renaissance-Katana.png",
+		"objectFit": false,
+		"title": "Большая Катана Возрождения",
+		"description": "Двуручный Меч, символ доблести и чести. Рассекает броню, режет плоть, сеет ужас. Каждый взмах, приговор. Никто не устоит перед его клинком.",
+		"price": 300
+	},
+
+	{
+		"id": "DalaranGreatsword",
+		"type": "weapons",
+		"path": "DalaranGreatsword",
+		"img": "/src/assets/img/weapons/bg/two-handed/swords/Dalaran-Greatsword.png",
+		"objectFit": false,
+		"title": "Большой Даларанский Меч",
+		"description": "Двуручный Меч, символ доблести и чести. Рассекает броню, режет плоть, сеет ужас. Каждый взмах, приговор. Никто не устоит перед его клинком.",
+		"price": 300
+	},
+
+	{
+		"id": "BurlyVrykulsGreatsword",
+		"type": "weapons",
+		"path": "BurlyVrykulsGreatsword",
+		"img": "/src/assets/img/weapons/bg/two-handed/swords/Burly-Vrykuls-Greatsword.png",
+		"objectFit": false,
+		"title": "Большой Меч Дюжего Врайкула",
+		"description": "Двуручный Меч, символ доблести и чести. Рассекает броню, режет плоть, сеет ужас. Каждый взмах, приговор. Никто не устоит перед его клинком.",
+		"price": 300
+	},
+
+	{
+		"id": "BlackbladeOfShahram",
+		"type": "weapons",
+		"path": "BlackbladeOfShahram",
+		"img": "/src/assets/img/weapons/bg/two-handed/swords/Blackblade-of-Shahram.png",
+		"objectFit": false,
+		"title": "Черный Клинок Шахрама",
+		"description": "Двуручный Меч, символ доблести и чести. Рассекает броню, режет плоть, сеет ужас. Каждый взмах, приговор. Никто не устоит перед его клинком.",
+		"price": 300
 	}
 ]

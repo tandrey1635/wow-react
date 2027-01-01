@@ -1693,5 +1693,149 @@
 		"dmg": 1000,
 		"speed": 2.6,
 		"price": 300
+	},
+
+	{
+		"id": "WarmongeringGladiatorsGreatswordHorde",
+		"type": "epic",
+		"path": "",
+		"weaponType": "Двуручный Меч",
+		"label": "Эпическое",
+		"img": "/src/assets/img/weapons/bg/two-handed/swords/Warmongering-Gladiators-Greatsword-horde.png",
+		"model3d": "/src/assets/img/weapons/bg/two-handed/swords/model3d/Warmongering-Gladiators-Greatsword-horde.glb",
+		"objectFit": false,
+		"title": "Большой Меч Воинственного Гладиатора (Орда)",
+		"description": "",
+		"dmg": 1000,
+		"speed": 2.6,
+		"price": 300
+	},
+
+	{
+		"id": "WarmongeringGladiatorsGreatswordAlliance",
+		"type": "epic",
+		"path": "",
+		"weaponType": "Двуручный Меч",
+		"label": "Эпическое",
+		"img": "/src/assets/img/weapons/bg/two-handed/swords/Warmongering-Gladiators-Greatsword-alliance.png",
+		"model3d": "/src/assets/img/weapons/bg/two-handed/swords/model3d/Warmongering-Gladiators-Greatsword-alliance.glb",
+		"objectFit": false,
+		"title": "Большой Меч Воинственного Гладиатора (Альянс)",
+		"description": "",
+		"dmg": 1000,
+		"speed": 2.6,
+		"price": 300
+	},
+
+	{
+		"id": "WarmongeringGladiatorsGreatswordElite",
+		"type": "epic",
+		"path": "",
+		"weaponType": "Двуручный Меч",
+		"label": "Эпическое",
+		"img": "/src/assets/img/weapons/bg/two-handed/swords/Warmongering-Gladiators-Greatsword-elite.png",
+		"model3d": "/src/assets/img/weapons/bg/two-handed/swords/model3d/Warmongering-Gladiators-Greatsword-elite.glb",
+		"objectFit": false,
+		"title": "Большой Меч Воинственного Гладиатора (Элитный)",
+		"description": "",
+		"dmg": 1000,
+		"speed": 2.6,
+		"price": 300
+	},
+
+	{
+		"id": "Demonshear",
+		"type": "epic",
+		"path": "",
+		"weaponType": "Двуручный Меч",
+		"label": "Эпическое",
+		"img": "/src/assets/img/weapons/bg/two-handed/swords/Demonshear.png",
+		"model3d": "/src/assets/img/weapons/bg/two-handed/swords/model3d/Demonshear.glb",
+		"objectFit": false,
+		"title": "Демонические Ножницы",
+		"description": "",
+		"dmg": 1000,
+		"speed": 2.6,
+		"price": 300
+	},
+
+	{
+		"id": "Demonslayer",
+		"type": "epic",
+		"path": "",
+		"weaponType": "Двуручный Меч",
+		"label": "Эпическое",
+		"img": "/src/assets/img/weapons/bg/two-handed/swords/Demonslayer.png",
+		"model3d": "/src/assets/img/weapons/bg/two-handed/swords/model3d/Demonslayer.glb",
+		"objectFit": false,
+		"title": "Демонобоец",
+		"description": "",
+		"dmg": 1000,
+		"speed": 2.6,
+		"price": 300
+	},
+
+	{
+		"id": "LargeRenaissanceKatana",
+		"type": "epic",
+		"path": "",
+		"weaponType": "Двуручный Меч",
+		"label": "Эпическое",
+		"img": "/src/assets/img/weapons/bg/two-handed/swords/Large-Renaissance-Katana.png",
+		"model3d": "/src/assets/img/weapons/bg/two-handed/swords/model3d/Large-Renaissance-Katana.glb",
+		"objectFit": false,
+		"title": "Большая Катана Возрождения",
+		"description": "Атакуйте острым концом меча побольше.",
+		"dmg": 1000,
+		"speed": 2.6,
+		"price": 300
+	},
+
+	{
+		"id": "DalaranGreatsword",
+		"type": "epic",
+		"path": "",
+		"weaponType": "Двуручный Меч",
+		"label": "Эпическое",
+		"img": "/src/assets/img/weapons/bg/two-handed/swords/Dalaran-Greatsword.png",
+		"model3d": "/src/assets/img/weapons/bg/two-handed/swords/model3d/Dalaran-Greatsword.glb",
+		"objectFit": false,
+		"title": "Большой Даларанский Меч",
+		"description": "Атакуйте острым концом меча побольше.",
+		"dmg": 1000,
+		"speed": 2.6,
+		"price": 300
+	},
+
+	{
+		"id": "BurlyVrykulsGreatsword",
+		"type": "epic",
+		"path": "",
+		"weaponType": "Двуручный Меч",
+		"label": "Эпическое",
+		"img": "/src/assets/img/weapons/bg/two-handed/swords/Burly-Vrykuls-Greatsword.png",
+		"model3d": "/src/assets/img/weapons/bg/two-handed/swords/model3d/Burly-Vrykuls-Greatsword.glb",
+		"objectFit": false,
+		"title": "Большой Меч Дюжего Врайкула",
+		"description": "Атакуйте острым концом меча побольше.",
+		"dmg": 1000,
+		"speed": 2.6,
+		"price": 300
+	},
+
+	{
+		"id": "BlackbladeOfShahram",
+		"type": "epic",
+		"path": "",
+		"weaponType": "Двуручный Меч",
+		"label": "Эпическое",
+		"img": "/src/assets/img/weapons/bg/two-handed/swords/Blackblade-of-Shahram.png",
+		"model3d": "/src/assets/img/weapons/bg/two-handed/swords/model3d/Blackblade-of-Shahram.glb",
+		"objectFit": false,
+		"title": "Черный Клинок Шахрама",
+		"description": "Атакуйте острым концом меча побольше.",
+		"dmg": 1000,
+		"speed": 2.6,
+		"price": 300
 	}
 ]
